@@ -1,0 +1,86 @@
+{
+  "channel_id": "special-plus-2",
+  "updated_at_utc": "2026-12-25T15:50:41.385374+00:00",
+  "total_slots": 0,
+  "total_programs": 6,
+  "total_live_vod_keys": 0,
+  "total_unique_kids": 6,
+  "slots": {},
+  "programs": {
+    "90-2004_s2_p3": {
+      "program_id": "90-2004_s2_p3",
+      "keys": [
+        {
+          "kid": "V78g_7MeT8e27nXWzAChCg",
+          "k": "OTCEa7u1SSusf88S_tAlqA",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798047000
+    },
+    "90-2004_s2_p4": {
+      "program_id": "90-2004_s2_p4",
+      "keys": [
+        {
+          "kid": "5n3bWxJiRuiIr2PocT8Lgw",
+          "k": "5XRcjoyHRtqZqS5hUlTFDQ",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798047000
+    },
+    "90-2004_s2_p5": {
+      "program_id": "90-2004_s2_p5",
+      "keys": [
+        {
+          "kid": "Yxqs5MBYQTmvFeGvOF4wog",
+          "k": "hYqkDQokSpyDh9t6NvOzNQ",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798047000
+    },
+    "90-2004_s2_p1": {
+      "program_id": "90-2004_s2_p1",
+      "keys": [
+        {
+          "kid": "X5rv40SdS32wc8rm4XudRg",
+          "k": "H-ALmI_KQcW5Gy04Iag04Q",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798047000
+    },
+    "90-2004_s2_p6": {
+      "program_id": "90-2004_s2_p6",
+      "keys": [
+        {
+          "kid": "uKcftWO6RRa0dvesD0WCTA",
+          "k": "z8KoHFjYSb6IRJHIcSHknA",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798047000
+    },
+    "90-2004_s2_p2": {
+      "program_id": "90-2004_s2_p2",
+      "keys": [
+        {
+          "kid": "xH-xfypGTdS8uOJtKNWLZw",
+          "k": "MKclh4ORQceKFNh4piFHeQ",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798047000
+    }
+  },
+  "live_vod_keys": [],
+  "kid_index": {
+    "V78g_7MeT8e27nXWzAChCg": "OTCEa7u1SSusf88S_tAlqA",
+    "5n3bWxJiRuiIr2PocT8Lgw": "5XRcjoyHRtqZqS5hUlTFDQ",
+    "Yxqs5MBYQTmvFeGvOF4wog": "hYqkDQokSpyDh9t6NvOzNQ",
+    "X5rv40SdS32wc8rm4XudRg": "H-ALmI_KQcW5Gy04Iag04Q",
+    "uKcftWO6RRa0dvesD0WCTA": "z8KoHFjYSb6IRJHIcSHknA",
+    "xH-xfypGTdS8uOJtKNWLZw": "MKclh4ORQceKFNh4piFHeQ"
+  }
+}
