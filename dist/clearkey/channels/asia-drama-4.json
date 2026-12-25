@@ -1,10 +1,10 @@
 {
   "channel_id": "asia-drama-4",
-  "updated_at_utc": "2026-12-25T15:50:41.385374+00:00",
+  "updated_at_utc": "2026-12-25T21:07:22.221677+00:00",
   "total_slots": 81,
   "total_programs": 25,
-  "total_live_vod_keys": 41,
-  "total_unique_kids": 173,
+  "total_live_vod_keys": 45,
+  "total_unique_kids": 177,
   "slots": {
     "8frxyqCPdeCYAK": {
       "slot_id": "8frxyqCPdeCYAK",
@@ -1851,13 +1851,28 @@
       "kty": "oct"
     },
     {
+      "kid": "6CTJzWeLRqi1AugdndOKpQ",
+      "k": "M0w2u7e1Q3iguhHn_a0DEw",
+      "kty": "oct"
+    },
+    {
       "kid": "6Dpzij7jSwy701XavCWZxQ",
       "k": "ANh6RMlhRNyt00qFXHYxxw",
       "kty": "oct"
     },
     {
+      "kid": "6GYFLBFBQgSTPNjxdLScMg",
+      "k": "dNMerkDXQHyGHOMZpSU9TA",
+      "kty": "oct"
+    },
+    {
       "kid": "7nmMC7QHQIi6BRH3M1z65w",
       "k": "tjNr5JIASv2_iWsNYPt-dw",
+      "kty": "oct"
+    },
+    {
+      "kid": "A3Muwn5MRO68MMVX-yRE2w",
+      "k": "eddK0G8BTgGyqMjyMdw22w",
       "kty": "oct"
     },
     {
@@ -1888,6 +1903,11 @@
     {
       "kid": "K66spBpsRBKdC7pcXkTkFg",
       "k": "vJ_zUXDcSMiGy0wpiufrNg",
+      "kty": "oct"
+    },
+    {
+      "kid": "Mmjp_YA-Qlu4M1syuOdebw",
+      "k": "jqGPLq5lTKuo2rwR-euvjQ",
       "kty": "oct"
     },
     {
@@ -2037,14 +2057,18 @@
     "1jYhebxxTFO2ABKOsdH0XQ": "J78EhLKUTQORYHJC0jRrFw",
     "3i7C-Sg0ReGbXymPPMvi-g": "LWJCRWURRG2WnxniA_TXCA",
     "6BLAcKBFQkCaUieN8CnlDQ": "B2u4dLsyRIOk6uWigsZg3Q",
+    "6CTJzWeLRqi1AugdndOKpQ": "M0w2u7e1Q3iguhHn_a0DEw",
     "6Dpzij7jSwy701XavCWZxQ": "ANh6RMlhRNyt00qFXHYxxw",
+    "6GYFLBFBQgSTPNjxdLScMg": "dNMerkDXQHyGHOMZpSU9TA",
     "7nmMC7QHQIi6BRH3M1z65w": "tjNr5JIASv2_iWsNYPt-dw",
+    "A3Muwn5MRO68MMVX-yRE2w": "eddK0G8BTgGyqMjyMdw22w",
     "BpWuDOlKTr-J7-zxv43Kew": "JZf6SVQWQBeJvQanbbnu2g",
     "Dwbfr0pmRY68ZSD6H4pd9Q": "2M7s5CmER4mm5bqRrNS7UA",
     "FiQ5FdT7TIyDRLw9Wrwwag": "L3PfjcJ-Tq-_mQQe1uY-Dg",
     "HgAkCNXHT4mgHichZUjY8g": "IEx_jodUSg6pyJnQoxZnQw",
     "J9kl_FYgTxOMHF9MJtaxFw": "scf_4GnjQVWBEyBItLwMEA",
     "K66spBpsRBKdC7pcXkTkFg": "vJ_zUXDcSMiGy0wpiufrNg",
+    "Mmjp_YA-Qlu4M1syuOdebw": "jqGPLq5lTKuo2rwR-euvjQ",
     "NMzYleK0T5ysQq-EvQHdtA": "UeRIvro4R7uGyGClmH8N0A",
     "NTm-8AGrT1mwvwgi-Hb9gQ": "BREwXwupQx-kBnOg1D1mFg",
     "NgmY4LOETl2_G3IoJtQ5UA": "u935txmkQeW9z5uJKLYVAg",
