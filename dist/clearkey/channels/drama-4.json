@@ -1,10 +1,10 @@
 {
   "channel_id": "drama-4",
-  "updated_at_utc": "2026-12-26T23:42:22.022263+00:00",
+  "updated_at_utc": "2026-12-26T23:52:22.904629+00:00",
   "total_slots": 73,
   "total_programs": 14,
-  "total_live_vod_keys": 23,
-  "total_unique_kids": 43,
+  "total_live_vod_keys": 26,
+  "total_unique_kids": 46,
   "slots": {
     "8conLsRqAApJYF": {
       "slot_id": "8conLsRqAApJYF",
@@ -1200,6 +1200,16 @@
       "kty": "oct"
     },
     {
+      "kid": "9-Fn1P67Tviw9iDyATjFCA",
+      "k": "sYmrpj2OSpWsM56nAR35Aw",
+      "kty": "oct"
+    },
+    {
+      "kid": "H1TdMr-HTgquszfpiHlwnA",
+      "k": "i1MSPX4vTeigWRGVN1xu6w",
+      "kty": "oct"
+    },
+    {
       "kid": "JEAGuB_CQ-m5sXrbtO5d8g",
       "k": "dsPV0DvBSSOl50ikJyOvEQ",
       "kty": "oct"
@@ -1247,6 +1257,11 @@
     {
       "kid": "X07cYKXTRy6Svto2VxH-uw",
       "k": "z2IE0VxkT_67UyvnUwrhyw",
+      "kty": "oct"
+    },
+    {
+      "kid": "aJKZNJAHQ0KwrFXKU497Fw",
+      "k": "kwZvPQwfTKCjYn0wwdMN6A",
       "kty": "oct"
     },
     {
@@ -1300,6 +1315,8 @@
     "3n4CkX0OSR-UJNGKKiT3Nw": "HCTN5RfIRLyCHnWVPGw4Ow",
     "5YvHmo8XTcm3iGaGhf81_Q": "90zWxxLASzu0c7FzYQwF9g",
     "7p30NxcLQdyPX4j1xByOGA": "tj17lyzdR3WnMWi_1JLx-Q",
+    "9-Fn1P67Tviw9iDyATjFCA": "sYmrpj2OSpWsM56nAR35Aw",
+    "H1TdMr-HTgquszfpiHlwnA": "i1MSPX4vTeigWRGVN1xu6w",
     "JEAGuB_CQ-m5sXrbtO5d8g": "dsPV0DvBSSOl50ikJyOvEQ",
     "LdMaqjFhQPeOdiFb0TM5_w": "6c-ZV-xNSLOSD9N503Ldpw",
     "McTIeznYT1y0KjM5A0H4VQ": "ArDLB4dyTNW3L80Ve2OdkA",
@@ -1310,6 +1327,7 @@
     "V5lR5mq9SCOlFjQgAAXV1Q": "S12M5lMmSpCxG5kdPPbeVA",
     "WvB_spZFTz6hSNM-JtLuig": "w9tt8L_pTlGDhApxuRGx3w",
     "X07cYKXTRy6Svto2VxH-uw": "z2IE0VxkT_67UyvnUwrhyw",
+    "aJKZNJAHQ0KwrFXKU497Fw": "kwZvPQwfTKCjYn0wwdMN6A",
     "e2gTekKGRTuRYzld0GdaMg": "jOV2hzUsS8uGMmh-mh-0cw",
     "eQ4IotS4TmKviPHapptQVA": "AknWbsp4TxeLoW7XIEqwwg",
     "gwetkk2qQCqi5NBleWYEEw": "kZGihQUyT3SkWyD2Z_5k7w",
