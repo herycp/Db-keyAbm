@@ -1,10 +1,10 @@
 {
   "channel_id": "hiphop",
-  "updated_at_utc": "2026-12-26T12:52:25.258787+00:00",
+  "updated_at_utc": "2026-12-26T13:02:49.914135+00:00",
   "total_slots": 2,
   "total_programs": 47,
-  "total_live_vod_keys": 136,
-  "total_unique_kids": 201,
+  "total_live_vod_keys": 137,
+  "total_unique_kids": 202,
   "slots": {
     "A5Xfp9webzUPf5": {
       "slot_id": "A5Xfp9webzUPf5",
@@ -873,6 +873,11 @@
       "kty": "oct"
     },
     {
+      "kid": "0AvYN8-SQSy0nXsV0Zl6Uw",
+      "k": "l_HShskrRuiDMkcF0qXklg",
+      "kty": "oct"
+    },
+    {
       "kid": "0H9ZuZxHRZu8eCzOGWqjnQ",
       "k": "CLqAAmv8QXql7XKz_QxWBg",
       "kty": "oct"
@@ -1546,6 +1551,7 @@
   "kid_index": {
     "-ZYYm5M_SF2Y3ricGXiNiw": "NcdoLa_fRF6XoatkqoflaQ",
     "07t_uJt5SUCvWDg_xfJ6EA": "iyGDUxwHSKGH8RAnHlmrvw",
+    "0AvYN8-SQSy0nXsV0Zl6Uw": "l_HShskrRuiDMkcF0qXklg",
     "0H9ZuZxHRZu8eCzOGWqjnQ": "CLqAAmv8QXql7XKz_QxWBg",
     "0pKF18iqRamDFt2-RF9bxA": "5_lYuc1cQiOZ2tODyzYaZg",
     "0zzZ1rKGSimTSMKZL8Stag": "IScn6SJcSV2K0YmbfHKM_A",
