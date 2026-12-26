@@ -1,7 +1,7 @@
 {
   "channel_id": "tenipuri",
-  "updated_at_utc": "2026-12-26T17:52:21.418498+00:00",
-  "total_slots": 14,
+  "updated_at_utc": "2026-12-26T18:02:45.259405+00:00",
+  "total_slots": 15,
   "total_programs": 98,
   "total_live_vod_keys": 103,
   "total_unique_kids": 213,
@@ -207,6 +207,31 @@
         {
           "kid": "Jt3sx3esQMiplrgeqAhveA",
           "k": "WnZgLl-KTiaADz-HsW91LQ",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9QBhFcEqKPNvAT": {
+      "slot_id": "9QBhFcEqKPNvAT",
+      "keys": [
+        {
+          "kid": "C-QgbXF0TAaM1OlpHKOW7g",
+          "k": "_i5AHDBSS8uXo7DUtROxmA",
+          "kty": "oct"
+        },
+        {
+          "kid": "C9NgeIbSQOigeAcYFloBaw",
+          "k": "YBaYZsk6QBGGKTsMVHmVdg",
+          "kty": "oct"
+        },
+        {
+          "kid": "PAaZSz_5Qhap5Sng5t5pig",
+          "k": "C633yvYtQmat62s74kHZSA",
+          "kty": "oct"
+        },
+        {
+          "kid": "R3FwbNcPT6ShdD2BKCQ3VQ",
+          "k": "YceTAVumRUi5NJCwu48pFQ",
           "kty": "oct"
         }
       ]
