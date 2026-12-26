@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26T16:52:32.671182+00:00",
+  "updated_at_utc": "2026-12-26T17:02:24.158545+00:00",
   "total_channels": 59,
-  "total_slots_indexed": 2634,
+  "total_slots_indexed": 2642,
   "total_programs_indexed": 2214,
   "channels": {
     "00s-anime-1": {
@@ -27,7 +27,7 @@
     },
     "abema-anime": {
       "file": "channels/abema-anime.json",
-      "slots": 101,
+      "slots": 102,
       "programs": 102,
       "live_vod_keys": 82,
       "unique_kids": 321
@@ -69,7 +69,7 @@
     },
     "anime-live2": {
       "file": "channels/anime-live2.json",
-      "slots": 26,
+      "slots": 27,
       "programs": 99,
       "live_vod_keys": 71,
       "unique_kids": 327
@@ -120,8 +120,8 @@
       "file": "channels/asia-love-comedy.json",
       "slots": 74,
       "programs": 59,
-      "live_vod_keys": 53,
-      "unique_kids": 234
+      "live_vod_keys": 57,
+      "unique_kids": 238
     },
     "asia-loveromance": {
       "file": "channels/asia-loveromance.json",
@@ -160,14 +160,14 @@
     },
     "chinese-drama": {
       "file": "channels/chinese-drama.json",
-      "slots": 98,
+      "slots": 99,
       "programs": 61,
       "live_vod_keys": 64,
       "unique_kids": 252
     },
     "conan": {
       "file": "channels/conan.json",
-      "slots": 43,
+      "slots": 44,
       "programs": 22,
       "live_vod_keys": 34,
       "unique_kids": 111
@@ -181,7 +181,7 @@
     },
     "drama": {
       "file": "channels/drama.json",
-      "slots": 86,
+      "slots": 87,
       "programs": 23,
       "live_vod_keys": 25,
       "unique_kids": 78
@@ -195,7 +195,7 @@
     },
     "drama-4": {
       "file": "channels/drama-4.json",
-      "slots": 69,
+      "slots": 70,
       "programs": 14,
       "live_vod_keys": 19,
       "unique_kids": 39
@@ -265,7 +265,7 @@
     },
     "isekai-anime-4": {
       "file": "channels/isekai-anime-4.json",
-      "slots": 11,
+      "slots": 12,
       "programs": 25,
       "live_vod_keys": 41,
       "unique_kids": 133
@@ -328,7 +328,7 @@
     },
     "news-plus": {
       "file": "channels/news-plus.json",
-      "slots": 218,
+      "slots": 219,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -716,6 +716,7 @@
     "9LvhY8KuXGBGjZ": "abema-anime",
     "9LvhY8LQQSFmGB": "abema-anime",
     "9LvhYRukV6nbxj": "abema-anime",
+    "9LvhYRvFNGs6VM": "abema-anime",
     "9LvhYRw88wYbyq": "abema-anime",
     "9LvhYjVbSwPwBu": "abema-anime",
     "9LvhYjWy6n9wD1": "abema-anime",
@@ -1025,6 +1026,7 @@
     "EoYHMBxDpkDgzj": "anime-live",
     "8cZkpQfMJR62kw": "anime-live2",
     "8cZkrXPLXoyNby": "anime-live2",
+    "9HnM9JiSC9UX7M": "anime-live2",
     "9HnMAqF15xMx1u": "anime-live2",
     "9LvhVQKgwrVr1m": "anime-live2",
     "9LvhVhuXuh7BEw": "anime-live2",
@@ -1774,6 +1776,7 @@
     "9HhvGKEEbrDGJT": "chinese-drama",
     "9HhvGceF2Zh15y": "chinese-drama",
     "9HhvGcp5ZgpbXd": "chinese-drama",
+    "9HhvrskyEZjYij": "chinese-drama",
     "9HhvwRW8nxo2bh": "chinese-drama",
     "9LvhUnyRjaK4ij": "chinese-drama",
     "9LvhUoF6dB1vvj": "chinese-drama",
@@ -1853,6 +1856,7 @@
     "91N1Y2hWn2FY15": "conan",
     "91N1YLHMjrrsEF": "conan",
     "91N1YdsChhUCTR": "conan",
+    "91N1YwT3fY5Xgb": "conan",
     "91N1bfh9SuV2CX": "conan",
     "91N2D8yQy8qJJK": "conan",
     "91N2GUPCgBTTGb": "conan",
@@ -1939,6 +1943,7 @@
     "8fwPyWem6ZtNGF": "drama",
     "8fwPyWfFyjxrns": "drama",
     "8fwQZmbemSoKTM": "drama",
+    "8fwQZmc9ecsoyy": "drama",
     "8fwQa5Azr7LA9u": "drama",
     "8fwQa5BVjHQegX": "drama",
     "8fwQaNmLh81yuh": "drama",
@@ -2197,6 +2202,7 @@
     "8coogUpSVtqfD1": "drama-4",
     "8cooh5z8Ra4KfM": "drama-4",
     "8coohzjARuoppF": "drama-4",
+    "8cooibuMEm6yoD": "drama-4",
     "8cookRPRFSbz71": "drama-4",
     "8cookRPv8cgUdd": "drama-4",
     "B9BpYzN5BUXvQw": "drama-4",
@@ -2478,6 +2484,7 @@
     "B9BpYg4ksB9xDm": "isekai-anime-3",
     "B9BpbieXFfz4RV": "isekai-anime-3",
     "B9BpccpC9NYcCo": "isekai-anime-3",
+    "91MzC7iX7Dv9K5": "isekai-anime-4",
     "91MzCinDYTxGHm": "isekai-anime-4",
     "91MzD35QBu7juZ": "isekai-anime-4",
     "91MzEEsQTJg5Z9": "isekai-anime-4",
@@ -2804,6 +2811,7 @@
     "ABqrAbQntKfjiX": "news-plus",
     "ABqrAu18qstPcb": "news-plus",
     "ABqrBBqehyASUw": "news-plus",
+    "ABqrBVQ1UTfchM": "news-plus",
     "ABqrBVjvYKhdXd": "news-plus",
     "ABqrBnptZAt6RM": "news-plus",
     "ABqrBoLG3hnxrb": "news-plus",
