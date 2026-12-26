@@ -1,10 +1,10 @@
 {
   "channel_id": "fishing",
-  "updated_at_utc": "2026-12-26T17:42:25.138335+00:00",
+  "updated_at_utc": "2026-12-26T17:52:21.418498+00:00",
   "total_slots": 0,
   "total_programs": 25,
-  "total_live_vod_keys": 33,
-  "total_unique_kids": 70,
+  "total_live_vod_keys": 34,
+  "total_unique_kids": 71,
   "slots": {},
   "programs": {
     "fv_12390_s1_p10020": {
@@ -485,6 +485,11 @@
       "kty": "oct"
     },
     {
+      "kid": "0Iy8mNYqQkml-NtRO_vZYw",
+      "k": "13dyyUSSQcm4mq2rriUUHA",
+      "kty": "oct"
+    },
+    {
       "kid": "0M7U-JHpTjWHC3hSPGltGQ",
       "k": "OYU7wvO8Q9SNApn6e6SydA",
       "kty": "oct"
@@ -647,6 +652,7 @@
   ],
   "kid_index": {
     "-4leMD7nQhWBF5snIqoGtw": "No9r9LM2ROGbzCl-RE2q2w",
+    "0Iy8mNYqQkml-NtRO_vZYw": "13dyyUSSQcm4mq2rriUUHA",
     "0M7U-JHpTjWHC3hSPGltGQ": "OYU7wvO8Q9SNApn6e6SydA",
     "2SufkzMvR6iOnQZM8_pkHA": "vJ2eadyDRvmSzZgVf9U0ZA",
     "5Br5v6CXTN61xfOfqvq7Vg": "Uipa4RPBTTaeq7cOOC0iYA",
