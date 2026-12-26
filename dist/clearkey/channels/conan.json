@@ -1,10 +1,10 @@
 {
   "channel_id": "conan",
-  "updated_at_utc": "2026-12-26T08:22:25.591734+00:00",
+  "updated_at_utc": "2026-12-26T08:32:26.170309+00:00",
   "total_slots": 38,
   "total_programs": 10,
-  "total_live_vod_keys": 39,
-  "total_unique_kids": 107,
+  "total_live_vod_keys": 40,
+  "total_unique_kids": 108,
   "slots": {
     "91MzBWZsRxUgBR": {
       "slot_id": "91MzBWZsRxUgBR",
@@ -2151,6 +2151,11 @@
       "kty": "oct"
     },
     {
+      "kid": "iw3GW_veTZSa16SzhTCcrw",
+      "k": "hb2-RYA4RSepPR56UmfhEg",
+      "kty": "oct"
+    },
+    {
       "kid": "kOy-ToPfR8ev0tXm8NPStA",
       "k": "xZDn-e_jSs-Ex4PQf1AFlA",
       "kty": "oct"
@@ -2227,6 +2232,7 @@
     "dS63AEJdT320kKY1db0TlQ": "oVA4ZVZXRiK9KUQMP9hg2w",
     "da5XkOr6SiGDScY7Ewgj4g": "lNyrsrdfQjewaovJzmJtdA",
     "gkJx39QTSbKwQI5mFgWmvQ": "qHDHd_CkQvOeVMp1X0FYzg",
+    "iw3GW_veTZSa16SzhTCcrw": "hb2-RYA4RSepPR56UmfhEg",
     "kOy-ToPfR8ev0tXm8NPStA": "xZDn-e_jSs-Ex4PQf1AFlA",
     "n32MUnXYTYebz6RycAiVOQ": "oyRtTdZbTtSL3QJHFTaFKA",
     "nCmZ-ho0R_GkqDNP1eb2Dg": "xPBriGs9QVmALus04YslSA",
