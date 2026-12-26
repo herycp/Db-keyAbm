@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26T14:22:39.991011+00:00",
+  "updated_at_utc": "2026-12-26T14:32:24.732785+00:00",
   "total_channels": 59,
-  "total_slots_indexed": 2593,
+  "total_slots_indexed": 2603,
   "total_programs_indexed": 2214,
   "channels": {
     "00s-anime-1": {
@@ -27,14 +27,14 @@
     },
     "abema-anime": {
       "file": "channels/abema-anime.json",
-      "slots": 98,
+      "slots": 99,
       "programs": 102,
-      "live_vod_keys": 79,
-      "unique_kids": 318
+      "live_vod_keys": 80,
+      "unique_kids": 319
     },
     "abema-anime-2": {
       "file": "channels/abema-anime-2.json",
-      "slots": 22,
+      "slots": 23,
       "programs": 81,
       "live_vod_keys": 120,
       "unique_kids": 280
@@ -48,14 +48,14 @@
     },
     "abema-news": {
       "file": "channels/abema-news.json",
-      "slots": 68,
+      "slots": 69,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
     },
     "abema-special": {
       "file": "channels/abema-special.json",
-      "slots": 60,
+      "slots": 61,
       "programs": 26,
       "live_vod_keys": 40,
       "unique_kids": 92
@@ -64,8 +64,8 @@
       "file": "channels/anime-live.json",
       "slots": 80,
       "programs": 84,
-      "live_vod_keys": 78,
-      "unique_kids": 457
+      "live_vod_keys": 80,
+      "unique_kids": 459
     },
     "anime-live2": {
       "file": "channels/anime-live2.json",
@@ -167,7 +167,7 @@
     },
     "conan": {
       "file": "channels/conan.json",
-      "slots": 41,
+      "slots": 42,
       "programs": 22,
       "live_vod_keys": 34,
       "unique_kids": 111
@@ -181,7 +181,7 @@
     },
     "drama": {
       "file": "channels/drama.json",
-      "slots": 84,
+      "slots": 85,
       "programs": 23,
       "live_vod_keys": 24,
       "unique_kids": 77
@@ -195,7 +195,7 @@
     },
     "drama-4": {
       "file": "channels/drama-4.json",
-      "slots": 67,
+      "slots": 68,
       "programs": 14,
       "live_vod_keys": 19,
       "unique_kids": 39
@@ -237,7 +237,7 @@
     },
     "hiphop": {
       "file": "channels/hiphop.json",
-      "slots": 2,
+      "slots": 3,
       "programs": 108,
       "live_vod_keys": 95,
       "unique_kids": 148
@@ -328,7 +328,7 @@
     },
     "news-plus": {
       "file": "channels/news-plus.json",
-      "slots": 215,
+      "slots": 216,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -358,8 +358,8 @@
       "file": "channels/pokemon-1.json",
       "slots": 27,
       "programs": 25,
-      "live_vod_keys": 33,
-      "unique_kids": 117
+      "live_vod_keys": 34,
+      "unique_kids": 118
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
@@ -398,7 +398,7 @@
     },
     "special-plus-7": {
       "file": "channels/special-plus-7.json",
-      "slots": 24,
+      "slots": 25,
       "programs": 51,
       "live_vod_keys": 60,
       "unique_kids": 231
@@ -728,6 +728,7 @@
     "9LviCw1xkY9hod": "abema-anime",
     "9LviDYBegDNNFy": "abema-anime",
     "9QBhE6R7EcYqtB": "abema-anime",
+    "9QBhFJYYT5mD43": "abema-anime",
     "9QBhFvFwUnJSjZ": "abema-anime",
     "9QBhGDez4GFNUo": "abema-anime",
     "9QBhGWwSAoiRoD": "abema-anime",
@@ -750,6 +751,7 @@
     "9LviDYX3csWnRu": "abema-anime-2",
     "9LviE9gjYYjStF": "abema-anime-2",
     "9QBhFuTEsTQRJF": "abema-anime-2",
+    "9QBhJ3XvkHNc8P": "abema-anime-2",
     "9bT4LWQr8mZWPH": "abema-anime-2",
     "AJMqdxgczTqhsD": "abema-anime-2",
     "AJMqeZhpgCtsmy": "abema-anime-2",
@@ -843,6 +845,7 @@
     "Ah7rd4cRaXhnwq": "abema-news",
     "Ah7rd4cSFntmoV": "abema-news",
     "Ah7rdNKk7c4zX9": "abema-news",
+    "Ah7rdfEGW9smU3": "abema-news",
     "Ah7rdfYAutHWm5": "abema-news",
     "Ah7rdfaAtkioSf": "abema-news",
     "Ah7rdxgeEPKimu": "abema-news",
@@ -900,6 +903,7 @@
     "9xmej9PhhGqJrK": "abema-special",
     "9xmejT6JprbsLj": "abema-special",
     "9xmematCiT8ECP": "abema-special",
+    "A24ry8e6JyGK6X": "abema-special",
     "ABqrAagwtJHLNb": "abema-special",
     "AFJezzbxchjdhq": "abema-special",
     "AFJf1cbX3C4smR": "abema-special",
@@ -1819,6 +1823,7 @@
     "91MzC7jZMdhLdm": "conan",
     "91MzCiuFHJv167": "conan",
     "91MzD2V6F9XLKH": "conan",
+    "91MzDL4wCz8fYT": "conan",
     "91MzFkjC2WvpqD": "conan",
     "91MzG4K2zMYA4P": "conan",
     "91MzrKFvfET7FV": "conan",
@@ -1954,6 +1959,7 @@
     "8fwRJDHqYn5jFV": "drama",
     "8fwRJpT2bHDuBD": "drama",
     "8fwRK82sZ7qEQP": "drama",
+    "8fwRK83NSHuiw1": "drama",
     "91MzBX1ehSuidd": "drama",
     "91MzBXQ4jsWMY3": "drama",
     "91MzCjNY6fqAGP": "drama",
@@ -2122,6 +2128,7 @@
     "8conNgvtwCUHuH": "drama-4",
     "8conNgwPpNYnRu": "drama-4",
     "8conNzWju35d8T": "drama-4",
+    "8conNzXEnDA7f5": "drama-4",
     "8conPJ6arsgxMd": "drama-4",
     "8conPbfvwYDo4B": "drama-4",
     "8conPbgRpiJHao": "drama-4",
@@ -2341,6 +2348,7 @@
     "B2fq8Lsnxgx2n3": "family-anime-3",
     "91ZoKfCRGd9y4K": "fighting-sports",
     "Ah7rcm8AynEo59": "fighting-sports",
+    "9BBvkWatYaPRa7": "hiphop",
     "A5Xfp9webzUPf5": "hiphop",
     "EoYHJm3WUW1kcP": "hiphop",
     "8cZkmys9ihsvab": "isekai-anime",
@@ -2753,6 +2761,7 @@
     "ABqr9NJbQFCV1R": "news-plus",
     "ABqr9NtxAh1bHy": "news-plus",
     "ABqr9PDt9U5bvf": "news-plus",
+    "ABqr9fnUEB1EUF": "news-plus",
     "ABqr9gCN8LbXEw": "news-plus",
     "ABqr9gSobqJxQf": "news-plus",
     "ABqr9gaGqSULKy": "news-plus",
@@ -2972,6 +2981,7 @@
     "EoYHMnrMQUyZvo": "special-plus",
     "EoYHNhW9F9fGPy": "special-plus",
     "FJXJvFbHoauwGK": "special-plus",
+    "8jGpddLVaHhNxw": "special-plus-7",
     "91MzG4fw5KFmeX": "special-plus-7",
     "9HhvCfiqEJnLtF": "special-plus-7",
     "9HhvCyHAsMyDfu": "special-plus-7",
