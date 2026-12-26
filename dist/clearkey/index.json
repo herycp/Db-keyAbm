@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26T04:32:24.612376+00:00",
+  "updated_at_utc": "2026-12-26T04:42:35.276431+00:00",
   "total_channels": 59,
-  "total_slots_indexed": 2468,
+  "total_slots_indexed": 2480,
   "total_programs_indexed": 1158,
   "channels": {
     "00s-anime-1": {
@@ -48,14 +48,14 @@
     },
     "abema-news": {
       "file": "channels/abema-news.json",
-      "slots": 59,
+      "slots": 60,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
     },
     "abema-special": {
       "file": "channels/abema-special.json",
-      "slots": 56,
+      "slots": 57,
       "programs": 16,
       "live_vod_keys": 50,
       "unique_kids": 99
@@ -97,14 +97,14 @@
     },
     "asia-drama-2": {
       "file": "channels/asia-drama-2.json",
-      "slots": 114,
+      "slots": 115,
       "programs": 38,
       "live_vod_keys": 82,
       "unique_kids": 260
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
-      "slots": 86,
+      "slots": 87,
       "programs": 25,
       "live_vod_keys": 57,
       "unique_kids": 189
@@ -181,21 +181,21 @@
     },
     "drama": {
       "file": "channels/drama.json",
-      "slots": 78,
+      "slots": 79,
       "programs": 13,
       "live_vod_keys": 34,
       "unique_kids": 90
     },
     "drama-2": {
       "file": "channels/drama-2.json",
-      "slots": 127,
+      "slots": 129,
       "programs": 7,
       "live_vod_keys": 21,
       "unique_kids": 54
     },
     "drama-4": {
       "file": "channels/drama-4.json",
-      "slots": 59,
+      "slots": 60,
       "programs": 6,
       "live_vod_keys": 25,
       "unique_kids": 39
@@ -328,7 +328,7 @@
     },
     "news-plus": {
       "file": "channels/news-plus.json",
-      "slots": 203,
+      "slots": 206,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -356,7 +356,7 @@
     },
     "pokemon-1": {
       "file": "channels/pokemon-1.json",
-      "slots": 25,
+      "slots": 26,
       "programs": 13,
       "live_vod_keys": 36,
       "unique_kids": 108
@@ -836,6 +836,7 @@
     "CHWBGT4Nk4suPM": "abema-news",
     "DjHS1jmPaHHLtf": "abema-news",
     "DjHS1jvMgVjrgP": "abema-news",
+    "DjHS2LRhnLXUdD": "abema-news",
     "DjHS2wnqmvTnwH": "abema-news",
     "DjHS3F4Fyng6VD": "abema-news",
     "DjHS3F6Fd2Wtjy": "abema-news",
@@ -867,6 +868,7 @@
     "9QBhFJCwDxdw4j": "abema-special",
     "9QBhFKCk43qbeP": "abema-special",
     "9QBhFbvUdoZNeB": "abema-special",
+    "9QBhGDRzsk1txo": "abema-special",
     "9QBhGE3M9i6qNf": "abema-special",
     "9QBhGpucdpCG5M": "abema-special",
     "9QBhH7ubAGzC7Z": "abema-special",
@@ -1209,6 +1211,7 @@
     "8v6NzNrtc3guQb": "asia-drama-2",
     "8v6NzgSjZtJEdm": "asia-drama-2",
     "8xENg9fXA2WUoH": "asia-drama-2",
+    "9B9iG8rqs9PPUT": "asia-drama-2",
     "9B9iHM9ijun72f": "asia-drama-2",
     "9HhvC4qUJ9CfYB": "asia-drama-2",
     "9HhvC512Mzf2Gw": "asia-drama-2",
@@ -1358,6 +1361,7 @@
     "9LvisjsKH4XoAX": "asia-drama-4",
     "9LvjX2v52MgfrP": "asia-drama-4",
     "9LvjX3BjuxPY4P": "asia-drama-4",
+    "9LvjYYZNWLWEEb": "asia-drama-4",
     "A5XfoYhJ1xAXCs": "asia-drama-4",
     "8fry13MHiNAQQw": "asia-historical",
     "8fry14B7CrKS6T": "asia-historical",
@@ -1870,6 +1874,7 @@
     "8fwQcVrFRzHJVu": "drama",
     "8fwQcoRbWep9CT": "drama",
     "8fwQcoS6Pptdj5": "drama",
+    "8fwQd71wMfVxxF": "drama",
     "8fwQdQbHSL2oeo": "drama",
     "8fwQdQbnKW7JBR": "drama",
     "8fwQdiB8QAe8sy": "drama",
@@ -1998,6 +2003,7 @@
     "8fwQafpWgdBC7h": "drama-2",
     "8fwQafq1ZoFgeK": "drama-2",
     "8fwQayQMeTnXLs": "drama-2",
+    "8fwQayQrXds1sV": "drama-2",
     "8fwQbGyhj8KN3R": "drama-2",
     "8fwQbGzCcJPra3": "drama-2",
     "8fwQbaZYgxvhGb": "drama-2",
@@ -2021,6 +2027,7 @@
     "8fwREZm32PKdWF": "drama-2",
     "8fwREsMNsQ1TG3": "drama-2",
     "8fwRFAvix4YHxb": "drama-2",
+    "8fwRFAwDqEcnVD": "drama-2",
     "8fwRFUWZuu9dBm": "drama-2",
     "8fwRFn6QsjkxQw": "drama-2",
     "8fwRG5gFqaNHe7": "drama-2",
@@ -2042,6 +2049,7 @@
     "8conMB1g81RdmR": "drama-4",
     "8conMB2B1BW8J3": "drama-4",
     "8conMUbX5r2xzb": "drama-4",
+    "8conMUc1y27TXD": "drama-4",
     "8conMnBN3geJDm": "drama-4",
     "8conMnBrvrinkP": "drama-4",
     "8conN5mD1XFdSw": "drama-4",
@@ -2609,6 +2617,7 @@
     "8tqzmUkJCrMTM1": "news-plus",
     "8tqzmUmnrNavvs": "news-plus",
     "8tqzmUsmKuz183": "news-plus",
+    "9Rg561j2iinhkj": "news-plus",
     "9Rg56K7v3edZ5h": "news-plus",
     "9Rg56KjGTu4pHD": "news-plus",
     "9Rg56cNLVAgsaP": "news-plus",
@@ -2655,6 +2664,7 @@
     "ABqr9gaGqSULKy": "news-plus",
     "ABqr9gnE89ry99": "news-plus",
     "ABqr9yuBnEtEHd": "news-plus",
+    "ABqr9z78xQk2xX": "news-plus",
     "ABqrAH28m4iWaT": "news-plus",
     "ABqrAHL4XKWDao": "news-plus",
     "ABqrAHWXAWfNp7": "news-plus",
@@ -2668,6 +2678,7 @@
     "ABqrCQUTSQJysM": "news-plus",
     "ABqrCQju1smtX9": "news-plus",
     "ABqrChrr7F8zxF": "news-plus",
+    "ABqrCi3JyXMpU7": "news-plus",
     "ABqrCi7HvNSvYo": "news-plus",
     "ABqrCiDGczuf2X": "news-plus",
     "ABqrD1hdeqbvAK": "news-plus",
@@ -2776,6 +2787,7 @@
     "91MzuMDnb8rCJ3": "pokemon-1",
     "91MzueodYyTXXD": "pokemon-1",
     "91MzuxPUWp4rkP": "pokemon-1",
+    "91MzvFyKUegByZ": "pokemon-1",
     "91N1ZrKzraDJ8w": "pokemon-1",
     "91N1a9uqpQpdN7": "pokemon-1",
     "91N1aTVgnFRxbH": "pokemon-1",
