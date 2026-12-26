@@ -1,7 +1,7 @@
 {
   "channel_id": "abema-news",
-  "updated_at_utc": "2026-12-26T10:22:36.982915+00:00",
-  "total_slots": 63,
+  "updated_at_utc": "2026-12-26T10:32:26.680876+00:00",
+  "total_slots": 64,
   "total_programs": 0,
   "total_live_vod_keys": 1,
   "total_unique_kids": 1,
@@ -588,6 +588,16 @@
     },
     "DjHS3Yi611uMwM": {
       "slot_id": "DjHS3Yi611uMwM",
+      "keys": [
+        {
+          "kid": "cC4qJlB_Wk2W7a7T7sMteg",
+          "k": "cPvUWPYWUZy1TKctTQOMBQ",
+          "kty": "oct"
+        }
+      ]
+    },
+    "DjHS49notm4v7R": {
+      "slot_id": "DjHS49notm4v7R",
       "keys": [
         {
           "kid": "cC4qJlB_Wk2W7a7T7sMteg",
