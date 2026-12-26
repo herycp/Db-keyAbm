@@ -1,9 +1,9 @@
 {
   "channel_id": "anime-live3",
-  "updated_at_utc": "2026-12-26T14:41:11.888022+00:00",
+  "updated_at_utc": "2026-12-26T14:42:26.224306+00:00",
   "total_slots": 10,
   "total_programs": 65,
-  "total_live_vod_keys": 106,
+  "total_live_vod_keys": 105,
   "total_unique_kids": 253,
   "slots": {
     "9HhvCyR7VYMiKR": {
@@ -855,6 +855,11 @@
         {
           "kid": "gOuMU10cT8OivsXZjqpY9A",
           "k": "fetFwd7XSGW7bK2qU6Twqg",
+          "kty": "oct"
+        },
+        {
+          "kid": "jiFBkV-8ROWiBEqXgcTSmg",
+          "k": "BVNGWvi9QOuYtXTG95uFtg",
           "kty": "oct"
         },
         {
@@ -1841,11 +1846,6 @@
       "kty": "oct"
     },
     {
-      "kid": "jiFBkV-8ROWiBEqXgcTSmg",
-      "k": "BVNGWvi9QOuYtXTG95uFtg",
-      "kty": "oct"
-    },
-    {
       "kid": "jtPb-HpOSeu6sxqE4N_5Tg",
       "k": "tq8bys1zQouu0GiS7P4xEQ",
       "kty": "oct"
@@ -2024,7 +2024,6 @@
     "iYiR9AFLR8uS5z3lfPh9-A": "Gcpx23unTpm1wDTgXopNQw",
     "iafuJYkWRyWlgxKrt5bU_A": "02whSTsiQkaZMViq6fJLrw",
     "jL1iL8a9TUmY93tWmfwtig": "MLYEsaOTRvyGk6d3Jk2IWw",
-    "jiFBkV-8ROWiBEqXgcTSmg": "BVNGWvi9QOuYtXTG95uFtg",
     "jtPb-HpOSeu6sxqE4N_5Tg": "tq8bys1zQouu0GiS7P4xEQ",
     "kjSCTkXwTeiE7GgIAAuloQ": "ERbS0SvmS_q-emMhoee09Q",
     "lU7Q0kB7SEGT2d00TffHtw": "HypIvaVEQLiK6klEPjt_ew",
@@ -2065,6 +2064,7 @@
     "VwSiX_vKTL2O5utYdpVx4A": "jCvLwL0eSP6B1KXLPTHQWA",
     "WIHY9PvuT1Wj_pIC08zHHw": "6j07UKtsTR6Rr0UbFX5YZw",
     "gOuMU10cT8OivsXZjqpY9A": "fetFwd7XSGW7bK2qU6Twqg",
+    "jiFBkV-8ROWiBEqXgcTSmg": "BVNGWvi9QOuYtXTG95uFtg",
     "prfHlLmbQ8WeufTyf_utOg": "HwXuChjeTM6LV-tvfsKQyg",
     "qTtvF1crRLCCVoP0Xuideg": "3UPh2CqmTdSDVBYexS-_1A",
     "zXBoGID5TC6I6WeTuTxmBg": "AIHrUm1CRS2xdCnIbg-ZlA",
