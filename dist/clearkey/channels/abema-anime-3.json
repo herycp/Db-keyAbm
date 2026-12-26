@@ -1,7 +1,7 @@
 {
   "channel_id": "abema-anime-3",
-  "updated_at_utc": "2026-12-26T07:22:24.819291+00:00",
-  "total_slots": 38,
+  "updated_at_utc": "2026-12-26T07:32:29.579938+00:00",
+  "total_slots": 39,
   "total_programs": 58,
   "total_live_vod_keys": 157,
   "total_unique_kids": 354,
@@ -1752,6 +1752,71 @@
         {
           "kid": "rLASS8xSTgqgfltSktACoQ",
           "k": "FZAS9-BHQ6mDOI_P1lpD3A",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9LviApFxdvaS8o": {
+      "slot_id": "9LviApFxdvaS8o",
+      "keys": [
+        {
+          "kid": "7OA5tPzoTHu0xMcX3XNU0A",
+          "k": "WCUvptIbT0iXDec5MsqhrQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "8KdcQwpYRKavV9fzskUsCg",
+          "k": "Dcr4cxo7TSytKerogR1D_g",
+          "kty": "oct"
+        },
+        {
+          "kid": "LwznphusTg-dhWTRh5zLSw",
+          "k": "W6zS1W4WS1WgLUQz5eKEsw",
+          "kty": "oct"
+        },
+        {
+          "kid": "Qkq_2I_FT5a2Pef_jsjpwg",
+          "k": "pQfnueycR4mwy539ZBb7EQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "WTNFK7HhSOOvTx7ZqD_pzQ",
+          "k": "7XamR3GUQtOf8CTqwx7elg",
+          "kty": "oct"
+        },
+        {
+          "kid": "ZXW8jGo1SISZHDxWTy5jSw",
+          "k": "EJtBz1cnTt-R19U1c58waA",
+          "kty": "oct"
+        },
+        {
+          "kid": "d3h82a18QICn14C3zuWjwg",
+          "k": "fiMNWe0WTzSgR6826ZeGgg",
+          "kty": "oct"
+        },
+        {
+          "kid": "fVzelYbLStSDazO7gim4Sw",
+          "k": "N_BAXt-ARFCRhno1TugqOA",
+          "kty": "oct"
+        },
+        {
+          "kid": "hU_AqjP8TVWfxmvy5UBRJA",
+          "k": "TaerjYKeSGqeHbvBYcSsMQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "jFQyEt78SJ2cLEDD5bDuuw",
+          "k": "4Z-Rn5fOT4-nC9JD223k2Q",
+          "kty": "oct"
+        },
+        {
+          "kid": "kM0bQQy-RDa9baPVlk3-Pw",
+          "k": "CwW3tltfS_i356hAshf-5g",
+          "kty": "oct"
+        },
+        {
+          "kid": "tRYDxkavSNuuE3p6opZqlQ",
+          "k": "aYlhq60eS_SiniUdHNGEuw",
           "kty": "oct"
         }
       ]
