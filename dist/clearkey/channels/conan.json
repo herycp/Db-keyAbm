@@ -1,7 +1,7 @@
 {
   "channel_id": "conan",
-  "updated_at_utc": "2026-12-25T21:07:22.221677+00:00",
-  "total_slots": 36,
+  "updated_at_utc": "2026-12-26T00:30:08.525562+00:00",
+  "total_slots": 37,
   "total_programs": 10,
   "total_live_vod_keys": 33,
   "total_unique_kids": 101,
@@ -697,6 +697,71 @@
         {
           "kid": "vdy41pkJS8KmoPpOyPe-Fg",
           "k": "COeyyunjR3ubcfIKtUXvYQ",
+          "kty": "oct"
+        }
+      ]
+    },
+    "91N1YLHMjrrsEF": {
+      "slot_id": "91N1YLHMjrrsEF",
+      "keys": [
+        {
+          "kid": "8r382bglRQazn-7mE-sWaQ",
+          "k": "3-u6T5ltQL2whGprTcoVeQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "CXfBiGyySHaVh7odcxKacg",
+          "k": "Z0vm2KHBQLKuRIy6GuHuKg",
+          "kty": "oct"
+        },
+        {
+          "kid": "DU1iTaXMQTahYoYU3Pdchw",
+          "k": "FOrgzVQZQz-NPFUGZ3Wo7w",
+          "kty": "oct"
+        },
+        {
+          "kid": "RJss8aB3SNmnruDEQOeBYw",
+          "k": "Ik0jqo7XQHyXpOfu6VblsQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "T9gBe3GUS_u4whe4FA2Vtw",
+          "k": "9c615nvTRay4_Dff5Wg8Iw",
+          "kty": "oct"
+        },
+        {
+          "kid": "TJGEpenJT2OHhqWdx576xQ",
+          "k": "IVECNC7IQjS38Ksg_Ql5VA",
+          "kty": "oct"
+        },
+        {
+          "kid": "V7uOIAUKSCqDxZHI2837Zg",
+          "k": "_u2Wl-cgSyC6ZOCOTielOg",
+          "kty": "oct"
+        },
+        {
+          "kid": "aTbD8zDcTpqJIR1lFjU14A",
+          "k": "uQwPnd0rRliRqaQiEIYTKg",
+          "kty": "oct"
+        },
+        {
+          "kid": "b1dCCG1RS22YmVFK3mFu7g",
+          "k": "NptzfmVDSxe_KDDgLX1r9g",
+          "kty": "oct"
+        },
+        {
+          "kid": "dS63AEJdT320kKY1db0TlQ",
+          "k": "oVA4ZVZXRiK9KUQMP9hg2w",
+          "kty": "oct"
+        },
+        {
+          "kid": "q57GFBfhSpqmB1pr_xIwTQ",
+          "k": "2CON5zIzR52zPfswx6TBeA",
+          "kty": "oct"
+        },
+        {
+          "kid": "tkRW2UWdSOSjOWvYNBQYrg",
+          "k": "O2-vyDG8T360tsemQaYV5Q",
           "kty": "oct"
         }
       ]
