@@ -1,7 +1,7 @@
 {
   "channel_id": "drama",
-  "updated_at_utc": "2026-12-26T02:12:22.759386+00:00",
-  "total_slots": 70,
+  "updated_at_utc": "2026-12-26T02:22:25.777113+00:00",
+  "total_slots": 74,
   "total_programs": 13,
   "total_live_vod_keys": 34,
   "total_unique_kids": 90,
@@ -246,12 +246,32 @@
         }
       ]
     },
+    "8fwPwzk3AYvCf1": {
+      "slot_id": "8fwPwzk3AYvCf1",
+      "keys": [
+        {
+          "kid": "bzNgiZgeT0iOTcEp7nYveg",
+          "k": "jT4PLf4aTvWeXNGeH82hxQ",
+          "kty": "oct"
+        }
+      ]
+    },
     "8fwPxJKPFDT3MZ": {
       "slot_id": "8fwPxJKPFDT3MZ",
       "keys": [
         {
           "kid": "IYS6UOTcR_SdrUNivYiykQ",
           "k": "a8sU4VqMQtWAFQzmjQ-ukw",
+          "kty": "oct"
+        }
+      ]
+    },
+    "8fwPxJKt8PXXtB": {
+      "slot_id": "8fwPxJKt8PXXtB",
+      "keys": [
+        {
+          "kid": "pLikYhoxQxu0OY65qh1Lpg",
+          "k": "xWX6zxyNTneGoLYJ_zBmOQ",
           "kty": "oct"
         }
       ]
@@ -516,6 +536,21 @@
         }
       ]
     },
+    "8fwQcoS6Pptdj5": {
+      "slot_id": "8fwQcoS6Pptdj5",
+      "keys": [
+        {
+          "kid": "0wMFHD2aS1usHK-gNROMKg",
+          "k": "DqjGP6MVSp2RRuxCdAtBgQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "W21c4gf9Sc2OKjOlJlHkBg",
+          "k": "Co44JKKHR2Gh8dxO__d41A",
+          "kty": "oct"
+        }
+      ]
+    },
     "8fwQdQbHSL2oeo": {
       "slot_id": "8fwQdQbHSL2oeo",
       "keys": [
@@ -707,6 +742,31 @@
         {
           "kid": "IYS6UOTcR_SdrUNivYiykQ",
           "k": "a8sU4VqMQtWAFQzmjQ-ukw",
+          "kty": "oct"
+        }
+      ]
+    },
+    "8fwRHJYJfGFjZy": {
+      "slot_id": "8fwRHJYJfGFjZy",
+      "keys": [
+        {
+          "kid": "AFrJ6DH3TfeMU58vKf50dw",
+          "k": "AwEK1ZfYR_y7tzmvKpQ5dA",
+          "kty": "oct"
+        },
+        {
+          "kid": "JXWaqQUsS02nw0-2PeN-oA",
+          "k": "_7AsjU1mRdqqcQzdhkd6DA",
+          "kty": "oct"
+        },
+        {
+          "kid": "XnbYQ9_NRg-RqJoBvVhpsg",
+          "k": "xQyzneTEQJCE4B9JBwsRrw",
+          "kty": "oct"
+        },
+        {
+          "kid": "r42d7TunTku5pCjBcvwuEw",
+          "k": "Z3Q5HKOySO-Q71VQaZr3gw",
           "kty": "oct"
         }
       ]
