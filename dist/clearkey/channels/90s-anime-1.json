@@ -1,7 +1,7 @@
 {
   "channel_id": "90s-anime-1",
-  "updated_at_utc": "2026-12-26T19:02:25.453296+00:00",
-  "total_slots": 125,
+  "updated_at_utc": "2026-12-26T19:12:23.855554+00:00",
+  "total_slots": 126,
   "total_programs": 29,
   "total_live_vod_keys": 47,
   "total_unique_kids": 144,
@@ -1012,6 +1012,51 @@
         {
           "kid": "H2FPCt1HSomNrgYqn0oLxQ",
           "k": "o4PMJm4yR2uBjdTZgJoPag",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9Hhvtzk4fjuUij": {
+      "slot_id": "9Hhvtzk4fjuUij",
+      "keys": [
+        {
+          "kid": "5rkFiXIfSueI_16Dg1EJMQ",
+          "k": "aAIOTcYxQwCEoC5kEAjnxg",
+          "kty": "oct"
+        },
+        {
+          "kid": "NkQQE0ZLSfaUfSqDBVZPbQ",
+          "k": "YGG2j2L3Q6GqQUaFl5q5OA",
+          "kty": "oct"
+        },
+        {
+          "kid": "UoyTkhpgR5yRsnl4UDYnOw",
+          "k": "lVL1TmHpSKOvAoCCn1xaHA",
+          "kty": "oct"
+        },
+        {
+          "kid": "cdN3pl-XTZm54DGCpYKlXw",
+          "k": "bwZDETvFTxCc_v9bUJvLng",
+          "kty": "oct"
+        },
+        {
+          "kid": "dV8fAx2AQhWIfIg7Jr1pRQ",
+          "k": "y6k_gPKDS1u4g9tgsAY_JQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "mtdaUQEJTVKN9ygEK0x2Cg",
+          "k": "t0lPOZ_STZiVTB2hQBZTog",
+          "kty": "oct"
+        },
+        {
+          "kid": "oCRUF5HNRwSM-dxYJbLDnw",
+          "k": "ix7nBg7oQKKoXiybq-U8gg",
+          "kty": "oct"
+        },
+        {
+          "kid": "wkD85uPATjOZrOQOOtMfQA",
+          "k": "irr6QbpMSo2rAcqADhKNpQ",
           "kty": "oct"
         }
       ]
