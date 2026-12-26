@@ -1,7 +1,7 @@
 {
   "channel_id": "family-anime-3",
-  "updated_at_utc": "2026-12-26T04:52:21.228181+00:00",
-  "total_slots": 20,
+  "updated_at_utc": "2026-12-26T05:02:47.202033+00:00",
+  "total_slots": 21,
   "total_programs": 26,
   "total_live_vod_keys": 75,
   "total_unique_kids": 224,
@@ -762,6 +762,16 @@
         {
           "kid": "yi9hJxuTTS-6U4kGBtTpzA",
           "k": "DEQnPNI5R1uTGmfQmoAk6g",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9HhvC4wxCtJNt7": {
+      "slot_id": "9HhvC4wxCtJNt7",
+      "keys": [
+        {
+          "kid": "iKgaZ6h7ToWbnZt0lAXp6g",
+          "k": "8TKGnCsgSsS9kvjDhRok1A",
           "kty": "oct"
         }
       ]
