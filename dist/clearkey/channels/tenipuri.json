@@ -1,7 +1,7 @@
 {
   "channel_id": "tenipuri",
-  "updated_at_utc": "2026-12-26T08:02:18.697072+00:00",
-  "total_slots": 10,
+  "updated_at_utc": "2026-12-26T08:12:30.932715+00:00",
+  "total_slots": 11,
   "total_programs": 50,
   "total_live_vod_keys": 136,
   "total_unique_kids": 198,
@@ -77,6 +77,76 @@
         {
           "kid": "xjcI-FgpTeOih_9dsHV5Pg",
           "k": "P_ZbDI0wS1mtVbcFa8UvTQ",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9QBhFJyPJpfLL7": {
+      "slot_id": "9QBhFJyPJpfLL7",
+      "keys": [
+        {
+          "kid": "0fNBFnwVSfKoG8DW0iAJUw",
+          "k": "fK1XkezLRDWy2nR6b3njHw",
+          "kty": "oct"
+        },
+        {
+          "kid": "3z1xBT5xT42fBpbsfGW4HA",
+          "k": "oSXzOu2qSX-37gshQU50tQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "4hw8GnIMStSZIi4IOBqchw",
+          "k": "7ZR7rwtxRd2YekW8xVN9pA",
+          "kty": "oct"
+        },
+        {
+          "kid": "BogfuZl1SoaRHvppvytN_g",
+          "k": "S5BxvNUITwiuBcBse1as_A",
+          "kty": "oct"
+        },
+        {
+          "kid": "JkzFC_DUTEe_oTkGniqedA",
+          "k": "HKYYpNcrRu2rtR4BeamEiA",
+          "kty": "oct"
+        },
+        {
+          "kid": "Kzpo1WYjSb-CcqrwdnEJYg",
+          "k": "XL-jxIFiSGq9fTSTLOEjnA",
+          "kty": "oct"
+        },
+        {
+          "kid": "L5IRNtqxTayiwo_PDX12FQ",
+          "k": "jT-HMaeeT2SY18OPsiEnTA",
+          "kty": "oct"
+        },
+        {
+          "kid": "Q3zP9ee1SHGMEzikq8vbBQ",
+          "k": "GsDdvlGwSTu7Hw2aFqBHzQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "RepejEu-QDmaUjhZv9Edzg",
+          "k": "lDSOli8wRDW_00B6th-IFg",
+          "kty": "oct"
+        },
+        {
+          "kid": "b_oO8fgdS1-QcuhBTY7Ymg",
+          "k": "2DEdeKgUQO2mDUvdlOOZdQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "lar9xattSmS2La7GvBG3aw",
+          "k": "3D9FjeimTray7WcIrWlw6w",
+          "kty": "oct"
+        },
+        {
+          "kid": "w9Vc419KRGuJftzt0keVCA",
+          "k": "P8TDxD3NSvaBUFcbF05hPw",
+          "kty": "oct"
+        },
+        {
+          "kid": "wS9KcqAaSfOCs3nu6eF3SQ",
+          "k": "xAgBSohcTNmKhgbqIUFrzQ",
           "kty": "oct"
         }
       ]
