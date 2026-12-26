@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26T11:22:23.749685+00:00",
+  "updated_at_utc": "2026-12-26T11:32:34.973415+00:00",
   "total_channels": 59,
-  "total_slots_indexed": 2549,
+  "total_slots_indexed": 2556,
   "total_programs_indexed": 1158,
   "channels": {
     "00s-anime-1": {
@@ -90,7 +90,7 @@
     },
     "asia-drama": {
       "file": "channels/asia-drama.json",
-      "slots": 123,
+      "slots": 124,
       "programs": 34,
       "live_vod_keys": 72,
       "unique_kids": 211
@@ -111,7 +111,7 @@
     },
     "asia-historical": {
       "file": "channels/asia-historical.json",
-      "slots": 81,
+      "slots": 82,
       "programs": 25,
       "live_vod_keys": 58,
       "unique_kids": 190
@@ -167,7 +167,7 @@
     },
     "conan": {
       "file": "channels/conan.json",
-      "slots": 39,
+      "slots": 40,
       "programs": 10,
       "live_vod_keys": 42,
       "unique_kids": 110
@@ -188,7 +188,7 @@
     },
     "drama-2": {
       "file": "channels/drama-2.json",
-      "slots": 133,
+      "slots": 134,
       "programs": 7,
       "live_vod_keys": 21,
       "unique_kids": 54
@@ -202,7 +202,7 @@
     },
     "family-anime-1": {
       "file": "channels/family-anime-1.json",
-      "slots": 74,
+      "slots": 75,
       "programs": 16,
       "live_vod_keys": 58,
       "unique_kids": 179
@@ -272,7 +272,7 @@
     },
     "k-world": {
       "file": "channels/k-world.json",
-      "slots": 115,
+      "slots": 116,
       "programs": 24,
       "live_vod_keys": 53,
       "unique_kids": 155
@@ -281,8 +281,8 @@
       "file": "channels/keirin-auto.json",
       "slots": 0,
       "programs": 1,
-      "live_vod_keys": 12,
-      "unique_kids": 24
+      "live_vod_keys": 13,
+      "unique_kids": 25
     },
     "late-night-anime": {
       "file": "channels/late-night-anime.json",
@@ -358,8 +358,8 @@
       "file": "channels/pokemon-1.json",
       "slots": 27,
       "programs": 13,
-      "live_vod_keys": 39,
-      "unique_kids": 111
+      "live_vod_keys": 40,
+      "unique_kids": 112
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
@@ -370,7 +370,7 @@
     },
     "rizin": {
       "file": "channels/rizin.json",
-      "slots": 1,
+      "slots": 2,
       "programs": 1,
       "live_vod_keys": 22,
       "unique_kids": 38
@@ -1177,6 +1177,7 @@
     "9QBhGWsrnfMFPm": "asia-drama",
     "9QBhGWxMX2mV9H": "asia-drama",
     "9QBhJLorV5P7SF": "asia-drama",
+    "9xmeh2JePDaqps": "asia-drama",
     "A5XfpT63TKz9Rh": "asia-drama",
     "AFJf4eFg5UpDv7": "asia-drama",
     "8cZkooryDn3jTM": "asia-drama-2",
@@ -1455,6 +1456,7 @@
     "9HhwXgHEkBTCWK": "asia-historical",
     "9HhwXgNY56tEU7": "asia-historical",
     "9HhwXys5i24XjV": "asia-historical",
+    "9HhwXyxP2wVZhH": "asia-historical",
     "9HhwbKGsR4gghm": "asia-historical",
     "9HhwbcriNuJ1vw": "asia-historical",
     "9Hhwbcx1hpj3tj": "asia-historical",
@@ -1801,6 +1803,7 @@
     "91Mzrcqmd54SUf": "conan",
     "91MzsE1TYkH6w1": "conan",
     "91MzsXbJWatSAB": "conan",
+    "91MzsqB9URVmPM": "conan",
     "91Mzvs16DdWb8T": "conan",
     "91N1X7wytWRYKZ": "conan",
     "91N1XRXprM2sYj": "conan",
@@ -2009,6 +2012,7 @@
     "8fwPvUJeGCVv2b": "drama-2",
     "8fwPvmsVTgxGCX": "drama-2",
     "8fwPvmszLs2kj9": "drama-2",
+    "8fwPvmtVE37FFm": "drama-2",
     "8fwPw5TLRXZbRh": "drama-2",
     "8fwPw5TqJhe5xK": "drama-2",
     "8fwPwP3BPNAves": "drama-2",
@@ -2151,6 +2155,7 @@
     "9HhvCNhJ5CauAF": "family-anime-1",
     "9HhvCgH933CEPR": "family-anime-1",
     "9HhvCgN7yempUP": "family-anime-1",
+    "9HhvCgYbXCBcqu": "family-anime-1",
     "9HhvCyryzsoZcb": "family-anime-1",
     "9HhvDHSpxiQtqm": "family-anime-1",
     "9HhvDb2fvZ2E4w": "family-anime-1",
@@ -2423,6 +2428,7 @@
     "ABqrChcmyEt5vf": "isekai-anime-4",
     "ABqrru99GqdrYP": "isekai-anime-4",
     "AFJf4wJ8YFpdmZ": "isekai-anime-4",
+    "8g5Wx7acC9Ms1y": "k-world",
     "8g5WywCCG2Jzoy": "k-world",
     "8xENeLiinw3HF5": "k-world",
     "8xENeec6qywNLF": "k-world",
@@ -2895,6 +2901,7 @@
     "ABqrq62xjJeX2w": "pokemon-2",
     "ABqrqznVcpUWiT": "pokemon-2",
     "9B9iEvh6R1kebZ": "rizin",
+    "9xmeirHAy9uaGP": "rizin",
     "8gVsxnmqiGh1Af": "special-plus",
     "8gVszc8eZWuSpf": "special-plus",
     "9CHRAFZqspYTL3": "special-plus",
