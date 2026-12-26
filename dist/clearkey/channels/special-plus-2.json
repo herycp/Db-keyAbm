@@ -1,11 +1,47 @@
 {
   "channel_id": "special-plus-2",
-  "updated_at_utc": "2026-12-26T23:22:22.694483+00:00",
-  "total_slots": 0,
+  "updated_at_utc": "2026-12-26T23:32:30.454191+00:00",
+  "total_slots": 1,
   "total_programs": 6,
   "total_live_vod_keys": 2,
   "total_unique_kids": 8,
-  "slots": {},
+  "slots": {
+    "9QBhGpwXaizyxK": {
+      "slot_id": "9QBhGpwXaizyxK",
+      "keys": [
+        {
+          "kid": "5n3bWxJiRuiIr2PocT8Lgw",
+          "k": "5XRcjoyHRtqZqS5hUlTFDQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "V78g_7MeT8e27nXWzAChCg",
+          "k": "OTCEa7u1SSusf88S_tAlqA",
+          "kty": "oct"
+        },
+        {
+          "kid": "X5rv40SdS32wc8rm4XudRg",
+          "k": "H-ALmI_KQcW5Gy04Iag04Q",
+          "kty": "oct"
+        },
+        {
+          "kid": "Yxqs5MBYQTmvFeGvOF4wog",
+          "k": "hYqkDQokSpyDh9t6NvOzNQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "uKcftWO6RRa0dvesD0WCTA",
+          "k": "z8KoHFjYSb6IRJHIcSHknA",
+          "kty": "oct"
+        },
+        {
+          "kid": "xH-xfypGTdS8uOJtKNWLZw",
+          "k": "MKclh4ORQceKFNh4piFHeQ",
+          "kty": "oct"
+        }
+      ]
+    }
+  },
   "programs": {
     "90-2004_s2_p3": {
       "program_id": "90-2004_s2_p3",
