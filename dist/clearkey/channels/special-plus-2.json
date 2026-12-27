@@ -1,7 +1,7 @@
 {
   "channel_id": "special-plus-2",
-  "updated_at_utc": "2026-12-27T16:52:22.690937+00:00",
-  "total_slots": 1,
+  "updated_at_utc": "2026-12-27T17:02:24.192548+00:00",
+  "total_slots": 2,
   "total_programs": 6,
   "total_live_vod_keys": 16,
   "total_unique_kids": 22,
@@ -37,6 +37,21 @@
         {
           "kid": "xH-xfypGTdS8uOJtKNWLZw",
           "k": "MKclh4ORQceKFNh4piFHeQ",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9xmej9K7uFwKhR": {
+      "slot_id": "9xmej9K7uFwKhR",
+      "keys": [
+        {
+          "kid": "fg36gihORiOn_ONlvocRxQ",
+          "k": "dMbogtUcRWCZjwlufp-UcA",
+          "kty": "oct"
+        },
+        {
+          "kid": "m1NmwepMS3iun2Ri1D7e2g",
+          "k": "GMJidRq6SYOn-ZgGQ5RD4Q",
           "kty": "oct"
         }
       ]
