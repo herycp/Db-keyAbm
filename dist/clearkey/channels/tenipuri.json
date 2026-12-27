@@ -1,11 +1,66 @@
 {
   "channel_id": "tenipuri",
-  "updated_at_utc": "2026-12-27T15:52:21.305155+00:00",
-  "total_slots": 18,
+  "updated_at_utc": "2026-12-27T16:02:24.428421+00:00",
+  "total_slots": 19,
   "total_programs": 151,
   "total_live_vod_keys": 84,
   "total_unique_kids": 243,
   "slots": {
+    "9HnM879TXEaBdy": {
+      "slot_id": "9HnM879TXEaBdy",
+      "keys": [
+        {
+          "kid": "7eqhCYsYQZmoeGxO0-mZxA",
+          "k": "PWxidRmGTAGYLsPbwDDgjA",
+          "kty": "oct"
+        },
+        {
+          "kid": "BSWho-bXSleahpFqleBeiQ",
+          "k": "RerAwiSXQ6CeO7HuU6VjFA",
+          "kty": "oct"
+        },
+        {
+          "kid": "KBPLNlo7RnOlgrdPXAfXRA",
+          "k": "luV8Y0ajSjGtOHPtpUuz1w",
+          "kty": "oct"
+        },
+        {
+          "kid": "PWtyY_t-TRG9SS_MGmIfEQ",
+          "k": "0mkqxNyZTrSrITkdrUD9gw",
+          "kty": "oct"
+        },
+        {
+          "kid": "R0Q0qRPTSBCnO33_ESSkAw",
+          "k": "EkJVyk3yQkyU3_pQT_0nDQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "Rpuvz_jSRu2-JOW0j4QsSA",
+          "k": "_kJ-U2n7RnSFg0v4kkyqbA",
+          "kty": "oct"
+        },
+        {
+          "kid": "b5-8HWJTRZuBZSsQTnRZgQ",
+          "k": "8RtaQjsgTtG6reexcjdx2g",
+          "kty": "oct"
+        },
+        {
+          "kid": "d1IRyvSjRKSYNA7_ODKAMQ",
+          "k": "UH80zV3QSdWYGrPOJa1g3w",
+          "kty": "oct"
+        },
+        {
+          "kid": "l7j6du4uROuquZ-fscc-MA",
+          "k": "ox0VzOkFRvWwzqyPcK4nbg",
+          "kty": "oct"
+        },
+        {
+          "kid": "slMbeEsLTd6aNlQmLs80kw",
+          "k": "_kYIwXyoSK-gpKcQlS9imw",
+          "kty": "oct"
+        }
+      ]
+    },
     "9HnMAqA7Fppjcb": {
       "slot_id": "9HnMAqA7Fppjcb",
       "keys": [
