@@ -1,10 +1,10 @@
 {
   "channel_id": "fighting-sports",
-  "updated_at_utc": "2026-12-27T03:12:30.334257+00:00",
+  "updated_at_utc": "2026-12-27T03:22:47.018853+00:00",
   "total_slots": 2,
   "total_programs": 18,
-  "total_live_vod_keys": 19,
-  "total_unique_kids": 31,
+  "total_live_vod_keys": 20,
+  "total_unique_kids": 32,
   "slots": {
     "91ZoKfCRGd9y4K": {
       "slot_id": "91ZoKfCRGd9y4K",
@@ -279,6 +279,11 @@
       "kty": "oct"
     },
     {
+      "kid": "39iPUAwxRpyEZ3UqyLPcBA",
+      "k": "sQ7nLyP6Q0my1bEvlEpPNg",
+      "kty": "oct"
+    },
+    {
       "kid": "52Q5MVzWSPOm4kCtL2kOcw",
       "k": "Ix7s6H9RSGe8f1oz2VBUvg",
       "kty": "oct"
@@ -371,6 +376,7 @@
   ],
   "kid_index": {
     "-DP8hDb_QE6wsXIOTjEeMw": "34cPip82Rq2EDKEJCrRDhA",
+    "39iPUAwxRpyEZ3UqyLPcBA": "sQ7nLyP6Q0my1bEvlEpPNg",
     "52Q5MVzWSPOm4kCtL2kOcw": "Ix7s6H9RSGe8f1oz2VBUvg",
     "8LKDWezaQG-7_QZBy_6UmQ": "Mb7N-6ZwRtWHqezE0lTM7w",
     "B9EVkdYtSYGzSNkcOlSDXg": "unyvnQRKTPqxyKGIbBgsIw",
