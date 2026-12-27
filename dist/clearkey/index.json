@@ -1,12 +1,12 @@
 {
-  "updated_at_utc": "2026-12-27T10:22:33.457098+00:00",
+  "updated_at_utc": "2026-12-27T10:32:25.809698+00:00",
   "total_channels": 61,
-  "total_slots_indexed": 2827,
+  "total_slots_indexed": 2835,
   "total_programs_indexed": 2214,
   "channels": {
     "00s-anime-1": {
       "file": "channels/00s-anime-1.json",
-      "slots": 39,
+      "slots": 40,
       "programs": 25,
       "live_vod_keys": 65,
       "unique_kids": 129
@@ -48,7 +48,7 @@
     },
     "abema-news": {
       "file": "channels/abema-news.json",
-      "slots": 81,
+      "slots": 82,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -181,21 +181,21 @@
     },
     "drama": {
       "file": "channels/drama.json",
-      "slots": 96,
+      "slots": 97,
       "programs": 23,
       "live_vod_keys": 35,
       "unique_kids": 88
     },
     "drama-2": {
       "file": "channels/drama-2.json",
-      "slots": 146,
+      "slots": 147,
       "programs": 13,
       "live_vod_keys": 21,
       "unique_kids": 58
     },
     "drama-4": {
       "file": "channels/drama-4.json",
-      "slots": 80,
+      "slots": 81,
       "programs": 14,
       "live_vod_keys": 26,
       "unique_kids": 46
@@ -328,7 +328,7 @@
     },
     "news-plus": {
       "file": "channels/news-plus.json",
-      "slots": 235,
+      "slots": 236,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -356,10 +356,10 @@
     },
     "pokemon-1": {
       "file": "channels/pokemon-1.json",
-      "slots": 30,
+      "slots": 31,
       "programs": 25,
-      "live_vod_keys": 38,
-      "unique_kids": 122
+      "live_vod_keys": 39,
+      "unique_kids": 123
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
@@ -384,10 +384,10 @@
     },
     "shinchan": {
       "file": "channels/shinchan.json",
-      "slots": 3,
+      "slots": 4,
       "programs": 0,
-      "live_vod_keys": 15,
-      "unique_kids": 15
+      "live_vod_keys": 16,
+      "unique_kids": 16
     },
     "shogi": {
       "file": "channels/shogi.json",
@@ -466,6 +466,7 @@
     "9LviADPF7zzQvB": "00s-anime-1",
     "9LviAWxbCfXFcj": "00s-anime-1",
     "9LviApYw3gD5NX": "00s-anime-1",
+    "9LviB88n1WpQbh": "00s-anime-1",
     "9LviBRi86BMFJF": "00s-anime-1",
     "9LviCwcr2CKQuV": "00s-anime-1",
     "9LviCwdLuNPuS7": "00s-anime-1",
@@ -858,6 +859,7 @@
     "9ZwwffXjZpbMBm": "abema-news",
     "9Zwwfg47qbSfxj": "abema-news",
     "9Zwwfxq9s6mmZZ": "abema-news",
+    "9ZwwgGkQu5onx7": "abema-news",
     "9ZwwgZvKpRj4hM": "abema-news",
     "9Zwwgadgy6BzwZ": "abema-news",
     "9ZwwgtB3HyMDF5": "abema-news",
@@ -2022,6 +2024,7 @@
     "8fwPusf8Rget4o": "drama",
     "8fwPusfdJrjNbR": "drama",
     "8fwPvBEyPXGDHy": "drama",
+    "8fwPvBFUGhLhpb": "drama",
     "8fwPvUpKUBo3zX": "drama",
     "8fwPvUppMMsYX9": "drama",
     "8fwPvnQAS2QPDh": "drama",
@@ -2186,6 +2189,7 @@
     "8fwPwzDs5PYaAT": "drama-2",
     "8fwPxHniGszvLP": "drama-2",
     "8fwPxHoDA45Qs1": "drama-2",
+    "8fwPxHoi3E9uPd": "drama-2",
     "8fwPxbP47tgk6B": "drama-2",
     "8fwPxtxQCZDanj": "drama-2",
     "8fwPxtxu5jJ5KM": "drama-2",
@@ -2283,6 +2287,7 @@
     "8conQCrcdZbSZm": "drama-4",
     "8conQWRTq43njh": "drama-4",
     "8conQWRxiE8HGK": "drama-4",
+    "8conQWSTbQCmnw": "drama-4",
     "8conQp1Jntf7xs": "drama-4",
     "8conQp1og4jcVV": "drama-4",
     "8conR7b9kjGTC3": "drama-4",
@@ -2973,6 +2978,7 @@
     "ABqrAH6d9oYFu9": "news-plus",
     "ABqrAHL4XKWDao": "news-plus",
     "ABqrAHWXAWfNp7": "news-plus",
+    "ABqrAbHpkyeWcP": "news-plus",
     "ABqrAbQntKfjiX": "news-plus",
     "ABqrAtSmc8PFSX": "news-plus",
     "ABqrAtgDRpUXhH": "news-plus",
@@ -3119,6 +3125,7 @@
     "91N1b4fNhved3d": "pokemon-1",
     "91N1bNFDfmFxGo": "pokemon-1",
     "91N2FGBk1XQPfM": "pokemon-1",
+    "91N2GAwGu3EPLs": "pokemon-1",
     "9Rg59xErNhKVXM": "pokemon-1",
     "9Rg5AFphLXvpkX": "pokemon-1",
     "9Rg5AZQYJNY9yh": "pokemon-1",
@@ -3172,6 +3179,7 @@
     "9B9iEvh6R1kebZ": "rizin",
     "9xmeirHAy9uaGP": "rizin",
     "9xmekfaJ2ynhGK": "shinchan",
+    "Akdcm4WpEgxtZm": "shinchan",
     "EoYHJTccebJCdd": "shinchan",
     "EoYHLaV572ZZjm": "shinchan",
     "8gVsxnmqiGh1Af": "special-plus",
