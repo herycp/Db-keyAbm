@@ -1,7 +1,7 @@
 {
   "channel_id": "drama-4",
-  "updated_at_utc": "2026-12-27T00:52:21.225067+00:00",
-  "total_slots": 74,
+  "updated_at_utc": "2026-12-27T01:02:41.241866+00:00",
+  "total_slots": 75,
   "total_programs": 14,
   "total_live_vod_keys": 26,
   "total_unique_kids": 46,
@@ -877,6 +877,26 @@
         {
           "kid": "O8qIwkCuSO-pVub4a9PZkA",
           "k": "M-JhO80bTFOWKvHdvKKMFQ",
+          "kty": "oct"
+        }
+      ]
+    },
+    "8coojD53ASKeFZ": {
+      "slot_id": "8coojD53ASKeFZ",
+      "keys": [
+        {
+          "kid": "9-Fn1P67Tviw9iDyATjFCA",
+          "k": "sYmrpj2OSpWsM56nAR35Aw",
+          "kty": "oct"
+        },
+        {
+          "kid": "H1TdMr-HTgquszfpiHlwnA",
+          "k": "i1MSPX4vTeigWRGVN1xu6w",
+          "kty": "oct"
+        },
+        {
+          "kid": "aJKZNJAHQ0KwrFXKU497Fw",
+          "k": "kwZvPQwfTKCjYn0wwdMN6A",
           "kty": "oct"
         }
       ]
