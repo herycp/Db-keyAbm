@@ -1,10 +1,10 @@
 {
   "channel_id": "rizin",
-  "updated_at_utc": "2026-12-27T11:32:26.764332+00:00",
+  "updated_at_utc": "2026-12-27T11:42:25.578724+00:00",
   "total_slots": 3,
   "total_programs": 1,
-  "total_live_vod_keys": 26,
-  "total_unique_kids": 31,
+  "total_live_vod_keys": 27,
+  "total_unique_kids": 32,
   "slots": {
     "9B9iEvh6R1kebZ": {
       "slot_id": "9B9iEvh6R1kebZ",
@@ -89,6 +89,11 @@
     {
       "kid": "H6Vt0cKASFy8Aur_3NHsbg",
       "k": "5C9iW5npSECPmmHkX7ah7Q",
+      "kty": "oct"
+    },
+    {
+      "kid": "HCrKUHLCRUKShx9Ya4cXHA",
+      "k": "-xBwsHtgSK6kdX70CKQvjA",
       "kty": "oct"
     },
     {
@@ -203,6 +208,7 @@
     "BRNP2c2NQ4qhSBX8GLzAAA": "yWB3Go5vQ66Ay8WfCAmjEA",
     "ER6ixOcCScqAOH69iexxIw": "6wWKUaLQQX2TpHv5bOwSbA",
     "H6Vt0cKASFy8Aur_3NHsbg": "5C9iW5npSECPmmHkX7ah7Q",
+    "HCrKUHLCRUKShx9Ya4cXHA": "-xBwsHtgSK6kdX70CKQvjA",
     "KBjn5jZATnmRYZPDSxCVNw": "WqQcqd0OTf60QMINvJCljg",
     "N7gzQv1_S0m6mugwsrGEMg": "oWq9mVRZS2iitp7i81CYEg",
     "NjOn3dHbRqSLnpstnDBZ2g": "s2dnAYihT1iEi8EM_ZUyRA",
