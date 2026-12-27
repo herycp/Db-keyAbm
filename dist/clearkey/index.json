@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T10:12:29.553858+00:00",
+  "updated_at_utc": "2026-12-27T10:22:33.457098+00:00",
   "total_channels": 61,
   "total_slots_indexed": 2827,
   "total_programs_indexed": 2214,
@@ -141,8 +141,8 @@
       "file": "channels/boatrace.json",
       "slots": 4,
       "programs": 0,
-      "live_vod_keys": 32,
-      "unique_kids": 34
+      "live_vod_keys": 33,
+      "unique_kids": 35
     },
     "bungosd": {
       "file": "channels/bungosd.json",
@@ -386,8 +386,8 @@
       "file": "channels/shinchan.json",
       "slots": 3,
       "programs": 0,
-      "live_vod_keys": 14,
-      "unique_kids": 14
+      "live_vod_keys": 15,
+      "unique_kids": 15
     },
     "shogi": {
       "file": "channels/shogi.json",
@@ -421,15 +421,15 @@
       "file": "channels/tenipuri.json",
       "slots": 17,
       "programs": 98,
-      "live_vod_keys": 123,
-      "unique_kids": 233
+      "live_vod_keys": 133,
+      "unique_kids": 243
     },
     "world-sports": {
       "file": "channels/world-sports.json",
       "slots": 3,
       "programs": 21,
-      "live_vod_keys": 27,
-      "unique_kids": 42
+      "live_vod_keys": 28,
+      "unique_kids": 43
     }
   },
   "slot_to_channel": {
