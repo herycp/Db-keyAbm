@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-27T04:52:21.332190+00:00",
+  "updated_at_utc": "2026-12-27T05:02:26.425586+00:00",
   "total_channels": 61,
-  "total_slots_indexed": 2769,
+  "total_slots_indexed": 2777,
   "total_programs_indexed": 2214,
   "channels": {
     "00s-anime-1": {
@@ -48,7 +48,7 @@
     },
     "abema-news": {
       "file": "channels/abema-news.json",
-      "slots": 77,
+      "slots": 78,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -167,14 +167,14 @@
     },
     "conan": {
       "file": "channels/conan.json",
-      "slots": 45,
+      "slots": 46,
       "programs": 22,
       "live_vod_keys": 44,
       "unique_kids": 121
     },
     "dailylife-anime": {
       "file": "channels/dailylife-anime.json",
-      "slots": 35,
+      "slots": 36,
       "programs": 37,
       "live_vod_keys": 108,
       "unique_kids": 267
@@ -195,7 +195,7 @@
     },
     "drama-4": {
       "file": "channels/drama-4.json",
-      "slots": 76,
+      "slots": 77,
       "programs": 14,
       "live_vod_keys": 26,
       "unique_kids": 46
@@ -314,7 +314,7 @@
     },
     "monogatari": {
       "file": "channels/monogatari.json",
-      "slots": 8,
+      "slots": 9,
       "programs": 15,
       "live_vod_keys": 61,
       "unique_kids": 61
@@ -328,7 +328,7 @@
     },
     "news-plus": {
       "file": "channels/news-plus.json",
-      "slots": 230,
+      "slots": 231,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -370,7 +370,7 @@
     },
     "poker": {
       "file": "channels/poker.json",
-      "slots": 4,
+      "slots": 5,
       "programs": 0,
       "live_vod_keys": 6,
       "unique_kids": 6
@@ -384,10 +384,10 @@
     },
     "shinchan": {
       "file": "channels/shinchan.json",
-      "slots": 1,
+      "slots": 2,
       "programs": 0,
-      "live_vod_keys": 4,
-      "unique_kids": 4
+      "live_vod_keys": 5,
+      "unique_kids": 5
     },
     "shogi": {
       "file": "channels/shogi.json",
@@ -899,6 +899,7 @@
     "Ah7reHAkNQ9uaf": "abema-news",
     "Ah7reZwK6Lr8ej": "abema-news",
     "Ah7reaSB2SVXhh": "abema-news",
+    "Ah7resc8YHdtjH": "abema-news",
     "CHWBGT4Nk4suPM": "abema-news",
     "DjHRzpWVRKc94T": "abema-news",
     "DjHS1jmPaHHLtf": "abema-news",
@@ -1937,6 +1938,7 @@
     "91N2D8yQy8qJJK": "conan",
     "91N2Dk96tp3xkf": "conan",
     "91N2GUPCgBTTGb": "conan",
+    "91N2tYqA862Ppj": "conan",
     "ABqr9yqbs1k7Cs": "conan",
     "ABqrAHRSprMSS3": "conan",
     "ABqrAb1HngxmfD": "conan",
@@ -1970,6 +1972,7 @@
     "8cZkq2CNRtCucT": "dailylife-anime",
     "8cZkqdN4MZRa4o": "dailylife-anime",
     "8cZkqvwQSDxQmM": "dailylife-anime",
+    "8cZkqvwuKQ2uHy": "dailylife-anime",
     "8cZkrEXFQ4ZjzX": "dailylife-anime",
     "8cZkrY76MuB5Dh": "dailylife-anime",
     "8cZmT6dpzchMdy": "dailylife-anime",
@@ -2284,6 +2287,7 @@
     "8coo4QNywAMDBV": "drama-4",
     "8coo4hwq8eoZMR": "drama-4",
     "8coo4hxL1pt3t3": "drama-4",
+    "8coo4hxptzxYQf": "drama-4",
     "8coo51Xg6VQtab": "drama-4",
     "8coo51YAyfVP7D": "drama-4",
     "8coo5K7X4L2Dom": "drama-4",
@@ -2812,6 +2816,7 @@
     "91MzD2rtRZVbRh": "mahjong",
     "91MzsqYweqU2Vm": "mahjong",
     "9QBhFutbPgwREF": "monogatari",
+    "9QBhGDqVJvyVBV": "monogatari",
     "AFJezPM1HXVxgo": "monogatari",
     "AFJezh5CbC6huZ": "monogatari",
     "AFJf1Jcv7BaniT": "monogatari",
@@ -2931,6 +2936,7 @@
     "ABqrAHWXAWfNp7": "news-plus",
     "ABqrAbQntKfjiX": "news-plus",
     "ABqrAtSmc8PFSX": "news-plus",
+    "ABqrAtgDRpUXhH": "news-plus",
     "ABqrAu18qstPcb": "news-plus",
     "ABqrBBqehyASUw": "news-plus",
     "ABqrBVQ1UTfchM": "news-plus",
@@ -3113,11 +3119,13 @@
     "ABqrq62xjJeX2w": "pokemon-2",
     "ABqrqznVcpUWiT": "pokemon-2",
     "8v6M4CXvCsEEXR": "poker",
+    "9B9iFDdVX1Gs4s": "poker",
     "9B9iFDxQ2gx6Zd": "poker",
     "9B9iHwvaUscUcF": "poker",
     "9B9iJrjbS4T5qq": "poker",
     "9B9iEvh6R1kebZ": "rizin",
     "9xmeirHAy9uaGP": "rizin",
+    "EoYHJTccebJCdd": "shinchan",
     "EoYHLaV572ZZjm": "shinchan",
     "8gVsxnmqiGh1Af": "special-plus",
     "8gVszc8eZWuSpf": "special-plus",
