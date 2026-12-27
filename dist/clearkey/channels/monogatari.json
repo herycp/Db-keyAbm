@@ -1,7 +1,7 @@
 {
   "channel_id": "monogatari",
-  "updated_at_utc": "2026-12-27T06:22:28.935730+00:00",
-  "total_slots": 9,
+  "updated_at_utc": "2026-12-27T06:32:42.581297+00:00",
+  "total_slots": 10,
   "total_programs": 15,
   "total_live_vod_keys": 61,
   "total_unique_kids": 61,
@@ -467,6 +467,31 @@
         {
           "kid": "woFqERFDROqWLhdFWgDOvA",
           "k": "pQADM6K1QOuAD3_yCK3vfw",
+          "kty": "oct"
+        }
+      ]
+    },
+    "AFJf42ha2bmaLo": {
+      "slot_id": "AFJf42ha2bmaLo",
+      "keys": [
+        {
+          "kid": "L0ziGw9UQOCeb_qJBIB44Q",
+          "k": "pwAya7HmQAiA1iEwuN5_Hw",
+          "kty": "oct"
+        },
+        {
+          "kid": "ONcUnrh-TwysctUZ15xiug",
+          "k": "3fKhUmWtQpC59yVOlgR72A",
+          "kty": "oct"
+        },
+        {
+          "kid": "UsYYEoJ2Ts2eTz6WJbMQBw",
+          "k": "cvyDfi0FR-emyDxbaz44lg",
+          "kty": "oct"
+        },
+        {
+          "kid": "_w7j6zaQSCaOYcax-8H0hg",
+          "k": "Y_fYHo0_TuKLcfLk3Gnz9w",
           "kty": "oct"
         }
       ]
