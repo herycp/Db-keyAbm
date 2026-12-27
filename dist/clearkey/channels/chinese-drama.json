@@ -1,10 +1,10 @@
 {
   "channel_id": "chinese-drama",
-  "updated_at_utc": "2026-12-27T18:12:23.134385+00:00",
+  "updated_at_utc": "2026-12-27T18:22:36.028712+00:00",
   "total_slots": 106,
   "total_programs": 88,
-  "total_live_vod_keys": 63,
-  "total_unique_kids": 276,
+  "total_live_vod_keys": 65,
+  "total_unique_kids": 278,
   "slots": {
     "8cZkoVKXFn1XWf": {
       "slot_id": "8cZkoVKXFn1XWf",
@@ -2999,6 +2999,11 @@
       "kty": "oct"
     },
     {
+      "kid": "0LQoQnpUQWm-mPyDZYl5_Q",
+      "k": "utXHGQdjQg-9SYlhQ1WyyQ",
+      "kty": "oct"
+    },
+    {
       "kid": "1bwLG3liR5akG0VcMJENMA",
       "k": "OfgPIDh1Tx6cOYbqCUiZYA",
       "kty": "oct"
@@ -3021,6 +3026,11 @@
     {
       "kid": "2lnrYjcLQ_GeYkdR0_rbMg",
       "k": "PAgWgek2S7OuZ7m7DQI30A",
+      "kty": "oct"
+    },
+    {
+      "kid": "2wJG7wI5SOmnTlkL1WEerA",
+      "k": "pj7nVGN1S1a_fFKvLEBTcQ",
       "kty": "oct"
     },
     {
@@ -3311,11 +3321,13 @@
   ],
   "kid_index": {
     "-tvNAHhbTquT4TvAKWGncA": "ohkBTOpOS027d-o73HuwHw",
+    "0LQoQnpUQWm-mPyDZYl5_Q": "utXHGQdjQg-9SYlhQ1WyyQ",
     "1bwLG3liR5akG0VcMJENMA": "OfgPIDh1Tx6cOYbqCUiZYA",
     "1hK8jszCTzqD2_o3laLLXA": "FJvB6tKoRZeg_smbLQd15Q",
     "2OZF5BytTuGmuySPqsDxqw": "9adlielwRveTl82_dtf-8g",
     "2Q-wcm4DSki-43q-qff73g": "-zrOUFtiR1iSbnSNEY3ezQ",
     "2lnrYjcLQ_GeYkdR0_rbMg": "PAgWgek2S7OuZ7m7DQI30A",
+    "2wJG7wI5SOmnTlkL1WEerA": "pj7nVGN1S1a_fFKvLEBTcQ",
     "3odAFuJ1TOeIQh1cCjvTqw": "Ph-CF-LmSWeSPiqRZe7KUg",
     "4TbOKOspQk6wRTofesopMQ": "FydAeDE-TiOCmO41zr5Akw",
     "518NhMnlQ0iyZ6EXXpkp9w": "t1KbphXMRZCT5aAmrv7EPA",
