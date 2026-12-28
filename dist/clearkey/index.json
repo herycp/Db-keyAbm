@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-28T22:02:31.394116+00:00",
+  "updated_at_utc": "2026-12-28T22:12:23.574328+00:00",
   "total_channels": 61,
   "total_slots_indexed": 3341,
   "total_programs_indexed": 4467,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11140,
+    "unique_kids": 11143,
     "conflicts": 0
   },
   "channels": {
@@ -62,8 +62,8 @@
       "file": "channels/abema-special.json",
       "slots": 75,
       "programs": 53,
-      "live_vod_keys": 48,
-      "unique_kids": 123
+      "live_vod_keys": 49,
+      "unique_kids": 124
     },
     "anime-live": {
       "file": "channels/anime-live.json",
@@ -279,8 +279,8 @@
       "file": "channels/k-world.json",
       "slots": 149,
       "programs": 66,
-      "live_vod_keys": 43,
-      "unique_kids": 186
+      "live_vod_keys": 44,
+      "unique_kids": 187
     },
     "keirin-auto": {
       "file": "channels/keirin-auto.json",
@@ -307,8 +307,8 @@
       "file": "channels/mahjong.json",
       "slots": 3,
       "programs": 62,
-      "live_vod_keys": 75,
-      "unique_kids": 131
+      "live_vod_keys": 76,
+      "unique_kids": 132
     },
     "mahjong-2": {
       "file": "channels/mahjong-2.json",
