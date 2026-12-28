@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28T15:22:25.130501+00:00",
+  "updated_at_utc": "2026-12-28T15:32:26.632079+00:00",
   "total_channels": 61,
-  "total_slots_indexed": 3246,
+  "total_slots_indexed": 3254,
   "total_programs_indexed": 4467,
   "channels": {
     "00s-anime-1": {
@@ -13,7 +13,7 @@
     },
     "80s-anime-1": {
       "file": "channels/80s-anime-1.json",
-      "slots": 71,
+      "slots": 72,
       "programs": 108,
       "live_vod_keys": 53,
       "unique_kids": 255
@@ -27,14 +27,14 @@
     },
     "abema-anime": {
       "file": "channels/abema-anime.json",
-      "slots": 117,
+      "slots": 118,
       "programs": 169,
       "live_vod_keys": 87,
       "unique_kids": 369
     },
     "abema-anime-2": {
       "file": "channels/abema-anime-2.json",
-      "slots": 32,
+      "slots": 33,
       "programs": 171,
       "live_vod_keys": 81,
       "unique_kids": 324
@@ -48,7 +48,7 @@
     },
     "abema-news": {
       "file": "channels/abema-news.json",
-      "slots": 98,
+      "slots": 99,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -111,7 +111,7 @@
     },
     "asia-historical": {
       "file": "channels/asia-historical.json",
-      "slots": 99,
+      "slots": 100,
       "programs": 87,
       "live_vod_keys": 47,
       "unique_kids": 236
@@ -195,7 +195,7 @@
     },
     "drama-4": {
       "file": "channels/drama-4.json",
-      "slots": 99,
+      "slots": 100,
       "programs": 26,
       "live_vod_keys": 15,
       "unique_kids": 42
@@ -300,10 +300,10 @@
     },
     "mahjong": {
       "file": "channels/mahjong.json",
-      "slots": 2,
+      "slots": 3,
       "programs": 62,
       "live_vod_keys": 64,
-      "unique_kids": 119
+      "unique_kids": 120
     },
     "mahjong-2": {
       "file": "channels/mahjong-2.json",
@@ -328,7 +328,7 @@
     },
     "news-plus": {
       "file": "channels/news-plus.json",
-      "slots": 264,
+      "slots": 265,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -483,6 +483,7 @@
     "AFJf2Cr2DFXh7u": "00s-anime-1",
     "AFJf3ihp7zSyhR": "00s-anime-1",
     "8conPbhUBceLV5": "80s-anime-1",
+    "8conPuHK9TFfiF": "80s-anime-1",
     "8coo4QPXQtcmZ9": "80s-anime-1",
     "9HhvC4efNucYfq": "80s-anime-1",
     "9HhvCNEWLkDsu1": "80s-anime-1",
@@ -714,6 +715,7 @@
     "8cZkrEWipZ8tMM": "abema-anime",
     "8cZkrXCGgQsXNf": "abema-anime",
     "8cZkrY6aE1Fox3": "abema-anime",
+    "8conLsXu7qybb5": "abema-anime",
     "8conMUhb3XCG3R": "abema-anime",
     "8conQCwgptbkZM": "abema-anime",
     "8frxzSgezccQMu": "abema-anime",
@@ -805,6 +807,7 @@
     "AFJf4vxg8H9Qbq": "abema-anime",
     "Ah7rbEST2HLhN7": "abema-anime",
     "Ah7rdyTN6kBdFd": "abema-anime",
+    "8conLsehN2t9FD": "abema-anime-2",
     "8conRRPrvRwd8B": "abema-anime-2",
     "8coo6E5v9hv4CF": "abema-anime-2",
     "9LvhUoFWkshXwD": "abema-anime-2",
@@ -893,6 +896,7 @@
     "91MzFTjfhTaWWK": "abema-news",
     "9B9iG8E3YyjLJB": "abema-news",
     "9HhvDGj95qCVg3": "abema-news",
+    "9HhvDH1aSUFevB": "abema-news",
     "9HhvDbE9hS9w5q": "abema-news",
     "9HhvDtagQ2mau5": "abema-news",
     "9HhvEVQDpMkBHZ": "abema-news",
@@ -1723,6 +1727,7 @@
     "A5Xfpkhvsju9f5": "asia-historical",
     "A5Xfq4HmqaWUtF": "asia-historical",
     "A5XgRKEfWTRS5M": "asia-historical",
+    "A5XgRcpWUJ2mJX": "asia-historical",
     "A5XgVZPz71saj9": "asia-historical",
     "A5XgVryq4rUuxK": "asia-historical",
     "A5Xh67vijjPs9R": "asia-historical",
@@ -2576,6 +2581,7 @@
     "AFJf1uhaPTHUzj": "drama-4",
     "AFJf2DHRMHtpDu": "drama-4",
     "AFJf2WsGK8W9T5": "drama-4",
+    "AFJf2pT7Gy7UgF": "drama-4",
     "AFJf3jC9HJryq9": "drama-4",
     "AFJf42mzF9UK4K": "drama-4",
     "AFJf4LMqCz5eHV": "drama-4",
@@ -3156,6 +3162,7 @@
     "B2frQJdFsGGUF1": "lovecomedy-anime",
     "91MzD2rtRZVbRh": "mahjong",
     "91MzsqYweqU2Vm": "mahjong",
+    "AFJf3j8WBtW63Z": "mahjong",
     "9QBhFutbPgwREF": "monogatari",
     "9QBhGDqVJvyVBV": "monogatari",
     "9QBhGpAtL1sRHH": "monogatari",
@@ -3333,6 +3340,7 @@
     "ABqrCi7HvNSvYo": "news-plus",
     "ABqrCiDGczuf2X": "news-plus",
     "ABqrCiHknefk4f": "news-plus",
+    "ABqrCiNEjDNApF": "news-plus",
     "ABqrCiUD6DEQs9": "news-plus",
     "ABqrD1hdeqbvAK": "news-plus",
     "ABqrD1j85GmjTd": "news-plus",
