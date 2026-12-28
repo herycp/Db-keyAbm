@@ -1,7 +1,7 @@
 {
   "channel_id": "anime-live",
-  "updated_at_utc": "2026-12-28T07:02:25.848390+00:00",
-  "total_slots": 98,
+  "updated_at_utc": "2026-12-28T07:12:29.809041+00:00",
+  "total_slots": 99,
   "total_programs": 130,
   "total_live_vod_keys": 176,
   "total_unique_kids": 583,
@@ -1782,6 +1782,71 @@
         {
           "kid": "nsv0VduXQp-l6IJq67jNkA",
           "k": "iAIwqKU4T3G6KvfIyHKq4A",
+          "kty": "oct"
+        }
+      ]
+    },
+    "8fwQd6oX6nj4W3": {
+      "slot_id": "8fwQd6oX6nj4W3",
+      "keys": [
+        {
+          "kid": "FIu0xW0bTHqT1J7nx56Cew",
+          "k": "gPgmSZ9hReSnoizgHbMcbw",
+          "kty": "oct"
+        },
+        {
+          "kid": "FYNx5dKoTPauD6YyKyLzoA",
+          "k": "B7K4l4oJS-uWvpW08pEYHA",
+          "kty": "oct"
+        },
+        {
+          "kid": "FrS5TSOgQqCDUnwGR7mvyA",
+          "k": "v6gcH5DQSVuR4zsCyBkmGw",
+          "kty": "oct"
+        },
+        {
+          "kid": "J59F8v2-RdK4hSrEv8U4fQ",
+          "k": "jsDpmM6SSdehbvdK7l-g7Q",
+          "kty": "oct"
+        },
+        {
+          "kid": "Vt6iZHBNQB-G_OSlpMJ46g",
+          "k": "fTqEQfB-SLiz84QNgy3HSg",
+          "kty": "oct"
+        },
+        {
+          "kid": "_QhayYBvTzaRqnE33b3kSg",
+          "k": "VhXV4xl-T9Wan1avLuZYoQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "haMpdf1-S-ms0wWvibd_NQ",
+          "k": "I1adrWTJSnaRRA-bEvrT3Q",
+          "kty": "oct"
+        },
+        {
+          "kid": "khDZG8VaTZ6MDqsS5O6edw",
+          "k": "ly1te1dTRFqL_79VBQSB9A",
+          "kty": "oct"
+        },
+        {
+          "kid": "mFY2vnusRqefSjVK3YbBGw",
+          "k": "usCAtYnKQKWYPsMDtWBzCg",
+          "kty": "oct"
+        },
+        {
+          "kid": "mQh4gg3uQrmiXlyY3ATiKA",
+          "k": "lG47sY7_RvisrsnoqVKMMA",
+          "kty": "oct"
+        },
+        {
+          "kid": "w1rl5YHJSAmK4E9cDVTMeQ",
+          "k": "dNAHGCbiSBuVOtCX_fbHLg",
+          "kty": "oct"
+        },
+        {
+          "kid": "xktJ--a1RaSsKbDD0HwH2g",
+          "k": "v32PGSmCQuWzzdhj1jq7nw",
           "kty": "oct"
         }
       ]
