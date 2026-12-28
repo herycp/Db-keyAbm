@@ -1,7 +1,7 @@
 {
   "channel_id": "asia-loveromance",
-  "updated_at_utc": "2026-12-28T23:22:26.189837+00:00",
-  "total_slots": 97,
+  "updated_at_utc": "2026-12-28T23:32:40.759951+00:00",
+  "total_slots": 98,
   "total_programs": 117,
   "total_live_vod_keys": 80,
   "total_unique_kids": 283,
@@ -547,6 +547,16 @@
         {
           "kid": "oY3OpeJVQtO5sUuNlMSGWg",
           "k": "oe5p29MFSNSWTFuyzrBiMQ",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9B9iFqBF78ikNT": {
+      "slot_id": "9B9iFqBF78ikNT",
+      "keys": [
+        {
+          "kid": "_xY_eYV2SBC0G3EicFm7rA",
+          "k": "kvl6uf9JQgyhe4VUNIT4Bg",
           "kty": "oct"
         }
       ]
