@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-28T20:42:28.375594+00:00",
+  "updated_at_utc": "2026-12-28T20:52:44.810259+00:00",
   "total_channels": 61,
   "total_slots_indexed": 3323,
   "total_programs_indexed": 4467,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11086,
+    "unique_kids": 11091,
     "conflicts": 0
   },
   "channels": {
@@ -62,8 +62,8 @@
       "file": "channels/abema-special.json",
       "slots": 74,
       "programs": 53,
-      "live_vod_keys": 44,
-      "unique_kids": 119
+      "live_vod_keys": 45,
+      "unique_kids": 120
     },
     "anime-live": {
       "file": "channels/anime-live.json",
@@ -237,8 +237,8 @@
       "file": "channels/fishing.json",
       "slots": 0,
       "programs": 51,
-      "live_vod_keys": 45,
-      "unique_kids": 69
+      "live_vod_keys": 46,
+      "unique_kids": 70
     },
     "hiphop": {
       "file": "channels/hiphop.json",
@@ -384,8 +384,8 @@
       "file": "channels/rizin.json",
       "slots": 3,
       "programs": 1,
-      "live_vod_keys": 24,
-      "unique_kids": 33
+      "live_vod_keys": 25,
+      "unique_kids": 34
     },
     "shinchan": {
       "file": "channels/shinchan.json",
@@ -405,8 +405,8 @@
       "file": "channels/special-plus.json",
       "slots": 47,
       "programs": 59,
-      "live_vod_keys": 36,
-      "unique_kids": 92
+      "live_vod_keys": 38,
+      "unique_kids": 94
     },
     "special-plus-2": {
       "file": "channels/special-plus-2.json",
