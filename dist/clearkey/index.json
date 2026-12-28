@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-28T18:22:26.364458+00:00",
+  "updated_at_utc": "2026-12-28T18:32:26.735173+00:00",
   "total_channels": 61,
-  "total_slots_indexed": 3291,
+  "total_slots_indexed": 3294,
   "total_programs_indexed": 4467,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 10920,
+    "unique_kids": 10923,
     "conflicts": 0
   },
   "channels": {
@@ -34,8 +34,8 @@
       "file": "channels/abema-anime.json",
       "slots": 119,
       "programs": 169,
-      "live_vod_keys": 99,
-      "unique_kids": 381
+      "live_vod_keys": 100,
+      "unique_kids": 382
     },
     "abema-anime-2": {
       "file": "channels/abema-anime-2.json",
@@ -62,8 +62,8 @@
       "file": "channels/abema-special.json",
       "slots": 74,
       "programs": 53,
-      "live_vod_keys": 42,
-      "unique_kids": 117
+      "live_vod_keys": 43,
+      "unique_kids": 118
     },
     "anime-live": {
       "file": "channels/anime-live.json",
@@ -130,7 +130,7 @@
     },
     "asia-loveromance": {
       "file": "channels/asia-loveromance.json",
-      "slots": 95,
+      "slots": 96,
       "programs": 117,
       "live_vod_keys": 78,
       "unique_kids": 281
@@ -167,8 +167,8 @@
       "file": "channels/chinese-drama.json",
       "slots": 117,
       "programs": 117,
-      "live_vod_keys": 58,
-      "unique_kids": 302
+      "live_vod_keys": 60,
+      "unique_kids": 304
     },
     "conan": {
       "file": "channels/conan.json",
@@ -319,7 +319,7 @@
     },
     "monogatari": {
       "file": "channels/monogatari.json",
-      "slots": 16,
+      "slots": 17,
       "programs": 47,
       "live_vod_keys": 58,
       "unique_kids": 84
@@ -389,7 +389,7 @@
     },
     "shinchan": {
       "file": "channels/shinchan.json",
-      "slots": 23,
+      "slots": 24,
       "programs": 0,
       "live_vod_keys": 46,
       "unique_kids": 46
@@ -1871,6 +1871,7 @@
     "9B9iv2hcQjUWzB": "asia-loveromance",
     "9B9ivLHTNa5rDM": "asia-loveromance",
     "9B9jaqPfe1Sx4F": "asia-loveromance",
+    "9B9jb8yWbr4HHR": "asia-loveromance",
     "9HhvCNCNKToD3D": "asia-loveromance",
     "9HhvCfnDHJQYGP": "asia-loveromance",
     "9HhvCyN4F91sVZ": "asia-loveromance",
@@ -3204,6 +3205,7 @@
     "AFJf1Jcv7BaniT": "monogatari",
     "AFJf1cSDuc4sUs": "monogatari",
     "AFJf1uiW6FnugK": "monogatari",
+    "AFJf1uurHyKMxj": "monogatari",
     "AFJf2DKqb56tM5": "monogatari",
     "AFJf3jDhmPcybM": "monogatari",
     "AFJf42ha2bmaLo": "monogatari",
@@ -3599,6 +3601,7 @@
     "9xmeirHAy9uaGP": "rizin",
     "9xmejkUqW6JvJT": "rizin",
     "9xmehLptypa7Sf": "shinchan",
+    "9xmeir4Hmq5a4F": "shinchan",
     "9xmeir6FGjpbbm": "shinchan",
     "9xmej9PA7fabfM": "shinchan",
     "9xmej9sZt6bCgX": "shinchan",
