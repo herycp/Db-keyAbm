@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-28T19:12:52.381311+00:00",
+  "updated_at_utc": "2026-12-28T19:22:50.928978+00:00",
   "total_channels": 61,
   "total_slots_indexed": 3310,
   "total_programs_indexed": 4467,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11033,
+    "unique_kids": 11042,
     "conflicts": 0
   },
   "channels": {
@@ -139,8 +139,8 @@
       "file": "channels/atashinchi.json",
       "slots": 51,
       "programs": 169,
-      "live_vod_keys": 167,
-      "unique_kids": 600
+      "live_vod_keys": 175,
+      "unique_kids": 608
     },
     "boatrace": {
       "file": "channels/boatrace.json",
@@ -384,8 +384,8 @@
       "file": "channels/rizin.json",
       "slots": 3,
       "programs": 1,
-      "live_vod_keys": 20,
-      "unique_kids": 29
+      "live_vod_keys": 21,
+      "unique_kids": 30
     },
     "shinchan": {
       "file": "channels/shinchan.json",
