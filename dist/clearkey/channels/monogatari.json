@@ -1,7 +1,7 @@
 {
   "channel_id": "monogatari",
-  "updated_at_utc": "2026-12-28T08:52:26.456635+00:00",
-  "total_slots": 14,
+  "updated_at_utc": "2026-12-28T09:02:27.277887+00:00",
+  "total_slots": 15,
   "total_programs": 27,
   "total_live_vod_keys": 69,
   "total_unique_kids": 84,
@@ -162,6 +162,71 @@
         {
           "kid": "uMJL2wMZQyC7cC_2hxKqiA",
           "k": "lucri4ZaTJeiexng3RFe_w",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9QBhGpAtL1sRHH": {
+      "slot_id": "9QBhGpAtL1sRHH",
+      "keys": [
+        {
+          "kid": "5s99StmDQoGvhkH93waQFg",
+          "k": "gejmDmQDSPWG5EdsDRwN7g",
+          "kty": "oct"
+        },
+        {
+          "kid": "6mTJoX5WQHW7FIW3qT8eRA",
+          "k": "Oc_fAj1_RMixCCb8l4f42w",
+          "kty": "oct"
+        },
+        {
+          "kid": "CF9_M7x-RNqTctpwtjyqHw",
+          "k": "2bcropITRkSOu_8RWks57Q",
+          "kty": "oct"
+        },
+        {
+          "kid": "IIB8_R8JR6mRA41U4vScEg",
+          "k": "2WYK5DczQJm97LTFR5QyVA",
+          "kty": "oct"
+        },
+        {
+          "kid": "LMmNavHpSHSUkQJL9W31eg",
+          "k": "P-Qc2wXLQ96xyWirt4w46Q",
+          "kty": "oct"
+        },
+        {
+          "kid": "Q5AXschaR3Smi_URh027hw",
+          "k": "43EA8pF2Q9KcQuInGDX9mQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "XBYW8IiMRxKNku8tWFrUPQ",
+          "k": "ENB8reMtRWyT3vSoeCz1JQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "ZxaUW23pTKG7_ItUbKjZNA",
+          "k": "pGoEu4UfQ4etZIzSPjt-dA",
+          "kty": "oct"
+        },
+        {
+          "kid": "_UneclZzRqeUnOTRJXV9fA",
+          "k": "2OrGVuozQ8GQyhH7iZYjAw",
+          "kty": "oct"
+        },
+        {
+          "kid": "_r48LwuXTsOv4apCZR-eCw",
+          "k": "vGpKXRRqTaWSPANnZ7XMhg",
+          "kty": "oct"
+        },
+        {
+          "kid": "vkxq7hzaQAqbueJ5n940zA",
+          "k": "sUM7gaZVR_q6sep6EloLGQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "zj-e9NdsTlqbVeKCMIizWA",
+          "k": "u2GblAZJQEOCyYL0mnSMIQ",
           "kty": "oct"
         }
       ]
