@@ -5,7 +5,10 @@ Menggabungkan:
 - replay-abema/bundles/<channel_id>.json (slot lampau per channel)
 - Playlist-abema/vod_kid_key.json (key aktif lintas channel -> dikelompokkan per channel)
 - Playlist-abema/archive/YYYYMMDD.json (arsip program lintas channel -> dikelompokkan per channel)
-Menjadi database terkelompok per channel di <out-dir>/channels/<channel_id>.json + index.json.
+Menjadi:
+- <out-dir>/channels/<channel_id>.json  (DB per channel)
+- <out-dir>/index.json                  (lookup slot/program -> channel)
+- <out-dir>/super_db.json               (MASTER KEY: kid_index flat {kid: k} gabungan semua channel)
 """
 
 from __future__ import annotations
@@ -224,6 +227,7 @@ def main() -> int:
     program_to_channel: dict[str, str] = {}
     index_channels: dict[str, Any] = {}
     expected_files: set[str] = set()
+    channel_kid_maps: dict[str, dict[str, str]] = {}
 
     for cid in sorted(db_by_ch.keys()):
         ch = db_by_ch[cid]
@@ -231,7 +235,7 @@ def main() -> int:
         programs = ch["programs"]
         live_vod = ch["live_vod_keys"]
 
-        # Bangun kid_index (prioritas: slots -> programs -> live_vod_keys)
+        # kid_index per channel. Prioritas: live_vod < programs < slots (slots menang)
         kid_map: dict[str, str] = {}
         for item in live_vod:
             kid_map[item["kid"]] = item["k"]
@@ -243,6 +247,8 @@ def main() -> int:
             slot_to_channel[sid] = cid
             for item in srec.get("keys") or []:
                 kid_map[item["kid"]] = item["k"]
+
+        channel_kid_maps[cid] = kid_map
 
         fname = safe_channel_filename(cid)
         expected_files.add(fname)
@@ -267,11 +273,62 @@ def main() -> int:
             "unique_kids": len(kid_map),
         }
 
+    # 5. SUPER DB — MASTER KEY (flat map kid -> k, gabungan semua channel)
+    master_kid_index: dict[str, str] = {}
+    master_kid_channels: dict[str, list[str]] = {}
+    master_conflicts: dict[str, dict[str, list[str]]] = {}
+
+    for cid in sorted(channel_kid_maps.keys()):
+        kid_map = channel_kid_maps[cid]
+        for kid, k in kid_map.items():
+            prev_k = master_kid_index.get(kid)
+            if prev_k is not None and prev_k != k:
+                # Konflik: kid sama, k beda antar channel
+                master_conflicts.setdefault(kid, {})
+                master_conflicts[kid].setdefault(prev_k, [])
+                for prev_cid in master_kid_channels.get(kid, []):
+                    if prev_cid not in master_conflicts[kid][prev_k]:
+                        master_conflicts[kid][prev_k].append(prev_cid)
+                master_conflicts[kid].setdefault(k, [])
+                if cid not in master_conflicts[kid][k]:
+                    master_conflicts[kid][k].append(cid)
+            # Nilai terakhir (cid terbesar menurut sorted) menang
+            master_kid_index[kid] = k
+            master_kid_channels.setdefault(kid, [])
+            if cid not in master_kid_channels[kid]:
+                master_kid_channels[kid].append(cid)
+
+    # Sort by kid -> urutan deterministik (ASCII: '-' < '0-9' < 'A-Z' < '_' < 'a-z')
+    sorted_kid_index = {kid: master_kid_index[kid] for kid in sorted(master_kid_index.keys())}
+    sorted_kid_channels = {kid: sorted(set(chs)) for kid, chs in sorted(master_kid_channels.items())}
+
+    super_db = {
+        "updated_at_utc": now_utc,
+        "total_unique_kids": len(sorted_kid_index),
+        "total_channels": len(index_channels),
+        # >>> FORMAT UTAMA: flat map kid -> k (sama seperti kid_index per-channel) <<<
+        "kid_index": sorted_kid_index,
+        # Metadata tambahan (boleh dihapus kalau mau file minimal)
+        "kid_channels": sorted_kid_channels,
+    }
+    if master_conflicts:
+        super_db["conflicts"] = {
+            kid: {k: sorted(set(chs)) for k, chs in kmap.items()}
+            for kid, kmap in master_conflicts.items()
+        }
+    atomic_write_json(out_dir / "super_db.json", super_db)
+
+    # 6. Tulis index utama (lookup + referensi super DB)
     index_doc = {
         "updated_at_utc": now_utc,
         "total_channels": len(index_channels),
         "total_slots_indexed": len(slot_to_channel),
         "total_programs_indexed": len(program_to_channel),
+        "super_db": {
+            "file": "super_db.json",
+            "unique_kids": len(sorted_kid_index),
+            "conflicts": len(master_conflicts),
+        },
         "channels": index_channels,
         "slot_to_channel": slot_to_channel,
         "program_to_channel": program_to_channel,
@@ -283,14 +340,16 @@ def main() -> int:
             "updated_at_utc": now_utc,
             "bundles_updated": bundles_updated,
             "archive_sha": processed_archives,
+            "super_db_unique_kids": len(sorted_kid_index),
         },
     )
     print(
-        f"DONE channels={len(index_channels)} slots={len(slot_to_channel)} programs={len(program_to_channel)}"
+        f"DONE channels={len(index_channels)} slots={len(slot_to_channel)} "
+        f"programs={len(program_to_channel)} super_kids={len(sorted_kid_index)} "
+        f"conflicts={len(master_conflicts)}"
     )
     return 0
 
 
 if __name__ == "__main__":
     raise SystemExit(main())
-    
