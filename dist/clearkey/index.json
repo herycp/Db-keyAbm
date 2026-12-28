@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28T01:52:23.488470+00:00",
+  "updated_at_utc": "2026-12-28T02:02:23.735352+00:00",
   "total_channels": 61,
-  "total_slots_indexed": 3048,
+  "total_slots_indexed": 3054,
   "total_programs_indexed": 3330,
   "channels": {
     "00s-anime-1": {
@@ -48,7 +48,7 @@
     },
     "abema-news": {
       "file": "channels/abema-news.json",
-      "slots": 91,
+      "slots": 92,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -57,8 +57,8 @@
       "file": "channels/abema-special.json",
       "slots": 68,
       "programs": 39,
-      "live_vod_keys": 48,
-      "unique_kids": 107
+      "live_vod_keys": 49,
+      "unique_kids": 108
     },
     "anime-live": {
       "file": "channels/anime-live.json",
@@ -160,10 +160,10 @@
     },
     "chinese-drama": {
       "file": "channels/chinese-drama.json",
-      "slots": 109,
+      "slots": 110,
       "programs": 88,
-      "live_vod_keys": 71,
-      "unique_kids": 284
+      "live_vod_keys": 74,
+      "unique_kids": 287
     },
     "conan": {
       "file": "channels/conan.json",
@@ -258,7 +258,7 @@
     },
     "isekai-anime-3": {
       "file": "channels/isekai-anime-3.json",
-      "slots": 40,
+      "slots": 41,
       "programs": 97,
       "live_vod_keys": 109,
       "unique_kids": 267
@@ -272,7 +272,7 @@
     },
     "k-world": {
       "file": "channels/k-world.json",
-      "slots": 136,
+      "slots": 137,
       "programs": 53,
       "live_vod_keys": 42,
       "unique_kids": 174
@@ -302,8 +302,8 @@
       "file": "channels/mahjong.json",
       "slots": 2,
       "programs": 50,
-      "live_vod_keys": 76,
-      "unique_kids": 112
+      "live_vod_keys": 78,
+      "unique_kids": 114
     },
     "mahjong-2": {
       "file": "channels/mahjong-2.json",
@@ -314,10 +314,10 @@
     },
     "monogatari": {
       "file": "channels/monogatari.json",
-      "slots": 13,
+      "slots": 14,
       "programs": 27,
-      "live_vod_keys": 50,
-      "unique_kids": 65
+      "live_vod_keys": 62,
+      "unique_kids": 77
     },
     "motor-sport": {
       "file": "channels/motor-sport.json",
@@ -328,7 +328,7 @@
     },
     "news-plus": {
       "file": "channels/news-plus.json",
-      "slots": 251,
+      "slots": 252,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -878,6 +878,7 @@
     "91MzEZHUGAUbUs": "abema-news",
     "91MzFTjfhTaWWK": "abema-news",
     "9HhvDGj95qCVg3": "abema-news",
+    "9HhvDbE9hS9w5q": "abema-news",
     "9HhvEVQDpMkBHZ": "abema-news",
     "9HhvEVTRkGG79q": "abema-news",
     "9HhvF6c1q5YZ9R": "abema-news",
@@ -1960,6 +1961,7 @@
     "9B9iH3XQ3TyJ23": "chinese-drama",
     "9B9iHedKFTqJrb": "chinese-drama",
     "9B9ixTKNUjojvf": "chinese-drama",
+    "9B9jdG1Ri1nAzj": "chinese-drama",
     "9HhvC4cj5oiNhu": "chinese-drama",
     "9HhvC54v1Hm7ef": "chinese-drama",
     "9HhvCNeky8NSsq": "chinese-drama",
@@ -2760,6 +2762,7 @@
     "8cZ3NcbSG6k5pb": "isekai-anime-3",
     "8j5kJhBnXKkFYj": "isekai-anime-3",
     "8j5kJzmdVAMamu": "isekai-anime-3",
+    "8j5kyoTgiSL1qy": "isekai-anime-3",
     "8v6LzG54GUchcj": "isekai-anime-3",
     "9HhvCNqpFXWHHy": "isekai-anime-3",
     "9HnMAXLJM6EXUK": "isekai-anime-3",
@@ -2875,6 +2878,7 @@
     "9xmejAHoksWDwD": "k-world",
     "9xmejTEx7iK55h": "k-world",
     "9xmekNGwT43x7h": "k-world",
+    "9xmekg2efjCa7h": "k-world",
     "9xmemaec1C6htT": "k-world",
     "A5XfkWUfFkmvKh": "k-world",
     "A5XfkX7Nm8K2pw": "k-world",
@@ -3024,6 +3028,7 @@
     "AFJezPM1HXVxgo": "monogatari",
     "AFJezh5CbC6huZ": "monogatari",
     "AFJf1Jcv7BaniT": "monogatari",
+    "AFJf1cSDuc4sUs": "monogatari",
     "AFJf1uiW6FnugK": "monogatari",
     "AFJf2DKqb56tM5": "monogatari",
     "AFJf3jDhmPcybM": "monogatari",
@@ -3135,6 +3140,7 @@
     "ABqr9NH7Cu6Kzf": "news-plus",
     "ABqr9NJbQFCV1R": "news-plus",
     "ABqr9NQ5fsi3Xd": "news-plus",
+    "ABqr9NW4Fxdws5": "news-plus",
     "ABqr9NtxAh1bHy": "news-plus",
     "ABqr9NuxVkpj4b": "news-plus",
     "ABqr9NzwKVbeLo": "news-plus",
