@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-28T22:52:25.939949+00:00",
+  "updated_at_utc": "2026-12-28T23:02:24.118427+00:00",
   "total_channels": 61,
-  "total_slots_indexed": 3344,
+  "total_slots_indexed": 3345,
   "total_programs_indexed": 4467,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11200,
+    "unique_kids": 11202,
     "conflicts": 0
   },
   "channels": {
@@ -62,8 +62,8 @@
       "file": "channels/abema-special.json",
       "slots": 75,
       "programs": 53,
-      "live_vod_keys": 49,
-      "unique_kids": 124
+      "live_vod_keys": 50,
+      "unique_kids": 125
     },
     "anime-live": {
       "file": "channels/anime-live.json",
@@ -132,8 +132,8 @@
       "file": "channels/asia-loveromance.json",
       "slots": 97,
       "programs": 117,
-      "live_vod_keys": 79,
-      "unique_kids": 282
+      "live_vod_keys": 80,
+      "unique_kids": 283
     },
     "atashinchi": {
       "file": "channels/atashinchi.json",
@@ -389,7 +389,7 @@
     },
     "shinchan": {
       "file": "channels/shinchan.json",
-      "slots": 27,
+      "slots": 28,
       "programs": 0,
       "live_vod_keys": 50,
       "unique_kids": 50
@@ -3659,6 +3659,7 @@
     "9xmekfGukrzM99": "shinchan",
     "9xmekfHRRqnefh": "shinchan",
     "9xmekfaJ2ynhGK": "shinchan",
+    "9xmekyQ9S5ny4B": "shinchan",
     "9xmemabK6vzTxB": "shinchan",
     "AkdcjFwZDVap5M": "shinchan",
     "AkdcjYUeCW9eTy": "shinchan",
