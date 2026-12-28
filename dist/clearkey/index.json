@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-28T20:52:44.810259+00:00",
+  "updated_at_utc": "2026-12-28T21:02:25.051802+00:00",
   "total_channels": 61,
-  "total_slots_indexed": 3323,
+  "total_slots_indexed": 3329,
   "total_programs_indexed": 4467,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11091,
+    "unique_kids": 11102,
     "conflicts": 0
   },
   "channels": {
@@ -39,7 +39,7 @@
     },
     "abema-anime-2": {
       "file": "channels/abema-anime-2.json",
-      "slots": 33,
+      "slots": 34,
       "programs": 171,
       "live_vod_keys": 81,
       "unique_kids": 324
@@ -60,14 +60,14 @@
     },
     "abema-special": {
       "file": "channels/abema-special.json",
-      "slots": 74,
+      "slots": 75,
       "programs": 53,
       "live_vod_keys": 45,
       "unique_kids": 120
     },
     "anime-live": {
       "file": "channels/anime-live.json",
-      "slots": 101,
+      "slots": 102,
       "programs": 214,
       "live_vod_keys": 107,
       "unique_kids": 595
@@ -188,8 +188,8 @@
       "file": "channels/drama.json",
       "slots": 115,
       "programs": 45,
-      "live_vod_keys": 25,
-      "unique_kids": 99
+      "live_vod_keys": 26,
+      "unique_kids": 100
     },
     "drama-2": {
       "file": "channels/drama-2.json",
@@ -200,7 +200,7 @@
     },
     "drama-4": {
       "file": "channels/drama-4.json",
-      "slots": 104,
+      "slots": 105,
       "programs": 26,
       "live_vod_keys": 17,
       "unique_kids": 44
@@ -221,7 +221,7 @@
     },
     "family-anime-3": {
       "file": "channels/family-anime-3.json",
-      "slots": 25,
+      "slots": 26,
       "programs": 89,
       "live_vod_keys": 39,
       "unique_kids": 263
@@ -230,8 +230,8 @@
       "file": "channels/fighting-sports.json",
       "slots": 3,
       "programs": 32,
-      "live_vod_keys": 21,
-      "unique_kids": 40
+      "live_vod_keys": 22,
+      "unique_kids": 41
     },
     "fishing": {
       "file": "channels/fishing.json",
@@ -307,8 +307,8 @@
       "file": "channels/mahjong.json",
       "slots": 3,
       "programs": 62,
-      "live_vod_keys": 66,
-      "unique_kids": 122
+      "live_vod_keys": 75,
+      "unique_kids": 131
     },
     "mahjong-2": {
       "file": "channels/mahjong-2.json",
@@ -333,7 +333,7 @@
     },
     "news-plus": {
       "file": "channels/news-plus.json",
-      "slots": 270,
+      "slots": 271,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -819,6 +819,7 @@
     "Ah7rdyTN6kBdFd": "abema-anime",
     "8conLsehN2t9FD": "abema-anime-2",
     "8conRRPrvRwd8B": "abema-anime-2",
+    "8coo1gLkbJraKH": "abema-anime-2",
     "8coo6E5v9hv4CF": "abema-anime-2",
     "9LvhUoFWkshXwD": "abema-anime-2",
     "9LvhV6qMiiJsAP": "abema-anime-2",
@@ -1037,6 +1038,7 @@
     "9xmeirbWCZhto9": "abema-special",
     "9xmej9PhhGqJrK": "abema-special",
     "9xmejT6JprbsLj": "abema-special",
+    "9xmek4ZW2mJ9Gs": "abema-special",
     "9xmek4zVTifQGX": "abema-special",
     "9xmemGmX6Bu51H": "abema-special",
     "9xmematCiT8ECP": "abema-special",
@@ -1118,6 +1120,7 @@
     "8frzPgjmsNAhe7": "anime-live",
     "8fwPuZN3djAx8f": "anime-live",
     "8fwPxJ7TsWkdRy": "anime-live",
+    "8fwPxbhJqMMxf9": "anime-live",
     "8fwQd6oX6nj4W3": "anime-live",
     "8gVswsRcmKfyX5": "anime-live",
     "91MzCReDeFTfvP": "anime-live",
@@ -2635,6 +2638,7 @@
     "AFJf4LNL6AA8p7": "drama-4",
     "AFJf4dwgApgyWf": "drama-4",
     "AFJf4wXX8fJJjq": "drama-4",
+    "AFJf4wY21qNoGT": "drama-4",
     "B9BpYzN5BUXvQw": "drama-4",
     "B9BpZttf8UM8NK": "drama-4",
     "B9BpaCaUgPtMvw": "drama-4",
@@ -2812,6 +2816,7 @@
     "8cZ1zHQUKVPEVd": "family-anime-3",
     "8cZ1ztY9p83HhH": "family-anime-3",
     "8cZ231p1jiwmcb": "family-anime-3",
+    "8frxzkjFUh8Xpj": "family-anime-3",
     "8fry1LxA1dEbmy": "family-anime-3",
     "8fry1f4MnAnTvX": "family-anime-3",
     "8fry3UKVsE49nf": "family-anime-3",
@@ -3370,6 +3375,7 @@
     "ABqrAbHpkyeWcP": "news-plus",
     "ABqrAbKpQDVJs9": "news-plus",
     "ABqrAbQntKfjiX": "news-plus",
+    "ABqrAbWmp3C8Uo": "news-plus",
     "ABqrAtEKfKynPH": "news-plus",
     "ABqrAtSmc8PFSX": "news-plus",
     "ABqrAtgDRpUXhH": "news-plus",
