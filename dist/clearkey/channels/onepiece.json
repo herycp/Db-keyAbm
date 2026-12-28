@@ -1,9 +1,9 @@
 {
   "channel_id": "onepiece",
-  "updated_at_utc": "2026-12-28T14:22:47.496895+00:00",
+  "updated_at_utc": "2026-12-28T14:32:46.817736+00:00",
   "total_slots": 0,
   "total_programs": 56,
-  "total_live_vod_keys": 34,
+  "total_live_vod_keys": 33,
   "total_unique_kids": 80,
   "slots": {},
   "programs": {
@@ -11,13 +11,8 @@
       "program_id": "__live__",
       "keys": [
         {
-          "kid": "luHzX0RDRDey3dA9ucHG9g",
-          "k": "AMngZcauSISsXabgmVmCYQ",
-          "kty": "oct"
-        },
-        {
-          "kid": "r5sOIzaeQlOQqav8FMNKxg",
-          "k": "wq9DYSmhRAOk8m40G68LGg",
+          "kid": "WIHaUq4dSM6JYglA_CWfAA",
+          "k": "dZTJUG4RRp2bKwAtIs5sEw",
           "kty": "oct"
         }
       ],
@@ -711,11 +706,6 @@
       "kty": "oct"
     },
     {
-      "kid": "WIHaUq4dSM6JYglA_CWfAA",
-      "k": "dZTJUG4RRp2bKwAtIs5sEw",
-      "kty": "oct"
-    },
-    {
       "kid": "Z-GxGKKBQLytcrcNplNrfQ",
       "k": "8B9LTt_lSCW5J2rPsxJCsw",
       "kty": "oct"
@@ -818,7 +808,6 @@
     "KKgZvgC0QIyLkfA5UpzCCg": "y5VtaT3_SIilEhhC8xBmdA",
     "PCRMfak-Tja7rbyZOp8Opg": "Vu4YilNiS-CAYe1ouoiXHw",
     "QMXYPJm1Tuq_zAgkOysBPw": "xjaryJojQXWbp2a8CmO58Q",
-    "WIHaUq4dSM6JYglA_CWfAA": "dZTJUG4RRp2bKwAtIs5sEw",
     "Z-GxGKKBQLytcrcNplNrfQ": "8B9LTt_lSCW5J2rPsxJCsw",
     "ZVfvuZWZSnmOCIzdW7c-Qg": "si8_f4mcSxKRIKkB-2OhGQ",
     "ZZ-09n3jST-4RXVRWf2jtw": "tA0qfYgNTdaBuCRL-1yR0w",
@@ -836,8 +825,7 @@
     "vLnws_htTlCIKjYDyQxTAw": "RZDhMASwSwiCrTfKzSUI8w",
     "zGMaaEMZQPCylLum2P0vZw": "PlqCT06ORt-mtRfyxjHbnw",
     "zyeqzUmRTHymr_4yA5Ksgw": "kKFSgWEbTZWWR4PHX095oA",
-    "luHzX0RDRDey3dA9ucHG9g": "AMngZcauSISsXabgmVmCYQ",
-    "r5sOIzaeQlOQqav8FMNKxg": "wq9DYSmhRAOk8m40G68LGg",
+    "WIHaUq4dSM6JYglA_CWfAA": "dZTJUG4RRp2bKwAtIs5sEw",
     "S2gsM1ARSwe-Ibp3kDa15A": "LPp15smWTNOHm2bDQ6j04A",
     "y3jQlhagQcuOY3IooRwV9A": "H3yK1BfqTNqDfrMOX6o6CQ",
     "i6AxBIcNS1CtSve5yTgErw": "9bIGMqsVSVe6njhvtKBfkA",
@@ -868,6 +856,8 @@
     "hefjL2IxRpq4Kysud7dK1g": "S7njY2weQma7Pn4331Vasg",
     "qQ-ebJtKSaqCuubBtbjBHg": "BxdJldYgTl6kpgd8Gr-ndQ",
     "UL2gNmBMTyasSq3QFz850w": "GU3bm9bXS3ODyMPjeuXAmQ",
+    "luHzX0RDRDey3dA9ucHG9g": "AMngZcauSISsXabgmVmCYQ",
+    "r5sOIzaeQlOQqav8FMNKxg": "wq9DYSmhRAOk8m40G68LGg",
     "9iKA2dejQMGm5YiANm98QA": "FaixV7zQQkKmlKAe3gnJuw",
     "sDLekfLMQhe2RazS8DgcxA": "BbTKfMdkR0imGQS1YrU2Pg",
     "B95XOKEvS1CPVZRCLaQUaQ": "hA1U63LwSMS6n_jrjIEpUw",

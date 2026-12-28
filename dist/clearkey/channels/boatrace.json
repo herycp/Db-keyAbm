@@ -1,10 +1,10 @@
 {
   "channel_id": "boatrace",
-  "updated_at_utc": "2026-12-28T14:22:47.496895+00:00",
+  "updated_at_utc": "2026-12-28T14:32:46.817736+00:00",
   "total_slots": 5,
   "total_programs": 9,
   "total_live_vod_keys": 36,
-  "total_unique_kids": 46,
+  "total_unique_kids": 42,
   "slots": {
     "8conN65XJ42sRH": {
       "slot_id": "8conN65XJ42sRH",
@@ -84,33 +84,18 @@
       "program_id": "__live__",
       "keys": [
         {
-          "kid": "-os9jIrZQDCGgjXtaaxlQQ",
-          "k": "vbT0kXp6Tma1r00YNvPyCQ",
+          "kid": "5_iugNtMRdyO2aXNHeg0jw",
+          "k": "xB8zOZksRo6niWAWiqXwag",
           "kty": "oct"
         },
         {
-          "kid": "1DMik10sS6WIWV_mc-_k_Q",
-          "k": "NAXczB28QI6UJALm32BCQw",
+          "kid": "MyCSNtcMTwy5LFWPsyQ1bg",
+          "k": "_Vnsf6WgQLKHFwXIv2UFXw",
           "kty": "oct"
         },
         {
-          "kid": "H4XEOllaTYOSY9spt3CHXw",
-          "k": "SzkZ3mnaRtKGv0nQuv1Wlg",
-          "kty": "oct"
-        },
-        {
-          "kid": "iu7etsFKTJmgi-hYr5xh_g",
-          "k": "wnWaP1VGT6yEnO5ofFde6g",
-          "kty": "oct"
-        },
-        {
-          "kid": "lmuYtOtwRLOJyJoW9gn9VA",
-          "k": "LH89iOgoRsuc0BvCvxwY3Q",
-          "kty": "oct"
-        },
-        {
-          "kid": "sCDRCyqVRci-HTuUTVCmuQ",
-          "k": "Gb4ECsL6TQm5k0rfDVLqFw",
+          "kid": "ulJj9F4nSkGVJhQKucJIwA",
+          "k": "fOfjJcq8SSyjB9Gf57ZVsw",
           "kty": "oct"
         }
       ],
@@ -404,13 +389,9 @@
     "zlAe4DSmR6WPiibLwCK8Jg": "mGKWJK6KQ7qM-QByrH9RMA",
     "ulJj9F4nSkGVJhQKucJIwA": "fOfjJcq8SSyjB9Gf57ZVsw",
     "5_iugNtMRdyO2aXNHeg0jw": "xB8zOZksRo6niWAWiqXwag",
+    "MyCSNtcMTwy5LFWPsyQ1bg": "_Vnsf6WgQLKHFwXIv2UFXw",
     "-os9jIrZQDCGgjXtaaxlQQ": "vbT0kXp6Tma1r00YNvPyCQ",
-    "1DMik10sS6WIWV_mc-_k_Q": "NAXczB28QI6UJALm32BCQw",
-    "H4XEOllaTYOSY9spt3CHXw": "SzkZ3mnaRtKGv0nQuv1Wlg",
-    "iu7etsFKTJmgi-hYr5xh_g": "wnWaP1VGT6yEnO5ofFde6g",
-    "lmuYtOtwRLOJyJoW9gn9VA": "LH89iOgoRsuc0BvCvxwY3Q",
     "QTFmOFzmRfuwaj6vBGcuTg": "lVs2fLAXQqy6cvHUveLAhg",
-    "hCA1lcEtSfu1d42xJmxj9g": "oDDtgW8JRiSooAI1Ee3uMw",
-    "MyCSNtcMTwy5LFWPsyQ1bg": "_Vnsf6WgQLKHFwXIv2UFXw"
+    "hCA1lcEtSfu1d42xJmxj9g": "oDDtgW8JRiSooAI1Ee3uMw"
   }
 }
