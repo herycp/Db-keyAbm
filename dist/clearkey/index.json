@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28T17:22:23.571377+00:00",
+  "updated_at_utc": "2026-12-28T17:32:31.746195+00:00",
   "total_channels": 61,
-  "total_slots_indexed": 3276,
+  "total_slots_indexed": 3281,
   "total_programs_indexed": 4467,
   "channels": {
     "00s-anime-1": {
@@ -27,7 +27,7 @@
     },
     "abema-anime": {
       "file": "channels/abema-anime.json",
-      "slots": 118,
+      "slots": 119,
       "programs": 169,
       "live_vod_keys": 87,
       "unique_kids": 369
@@ -90,7 +90,7 @@
     },
     "asia-drama": {
       "file": "channels/asia-drama.json",
-      "slots": 148,
+      "slots": 149,
       "programs": 110,
       "live_vod_keys": 54,
       "unique_kids": 264
@@ -99,8 +99,8 @@
       "file": "channels/asia-drama-2.json",
       "slots": 138,
       "programs": 122,
-      "live_vod_keys": 65,
-      "unique_kids": 324
+      "live_vod_keys": 66,
+      "unique_kids": 325
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
@@ -125,7 +125,7 @@
     },
     "asia-loveromance": {
       "file": "channels/asia-loveromance.json",
-      "slots": 94,
+      "slots": 95,
       "programs": 117,
       "live_vod_keys": 75,
       "unique_kids": 278
@@ -146,7 +146,7 @@
     },
     "bungosd": {
       "file": "channels/bungosd.json",
-      "slots": 6,
+      "slots": 7,
       "programs": 0,
       "live_vod_keys": 25,
       "unique_kids": 50
@@ -384,7 +384,7 @@
     },
     "shinchan": {
       "file": "channels/shinchan.json",
-      "slots": 22,
+      "slots": 23,
       "programs": 0,
       "live_vod_keys": 46,
       "unique_kids": 46
@@ -407,8 +407,8 @@
       "file": "channels/special-plus-2.json",
       "slots": 3,
       "programs": 6,
-      "live_vod_keys": 18,
-      "unique_kids": 24
+      "live_vod_keys": 26,
+      "unique_kids": 32
     },
     "special-plus-7": {
       "file": "channels/special-plus-7.json",
@@ -744,6 +744,7 @@
     "9HhvGcSjLZvnaB": "abema-anime",
     "9HnM8QaKoFBHVy": "abema-anime",
     "9HnM8iL2BnhDrf": "abema-anime",
+    "9HnMAE1TCxdjMZ": "abema-anime",
     "9LvhUnv7pDZ7mH": "abema-anime",
     "9LvhUnvchPdcHu": "abema-anime",
     "9LvhV6Vxn4ASzT": "abema-anime",
@@ -1281,6 +1282,7 @@
     "9B9iFX3Jb7VeoZ": "asia-drama",
     "9B9iFpd9Yx6z2j": "asia-drama",
     "9B9iG8CzWniKFu": "asia-drama",
+    "9B9iGRnqUdKeV5": "asia-drama",
     "9B9iGSTBV51Ywh": "asia-drama",
     "9B9iHen5F46CKh": "asia-drama",
     "9B9iJZVbMtm6Kh": "asia-drama",
@@ -1858,6 +1860,7 @@
     "9B9iHLVNgzHQEb": "asia-loveromance",
     "9B9iJYsEj83XVq": "asia-loveromance",
     "9B9iv2hcQjUWzB": "asia-loveromance",
+    "9B9ivLHTNa5rDM": "asia-loveromance",
     "9B9jaqPfe1Sx4F": "asia-loveromance",
     "9HhvCNCNKToD3D": "asia-loveromance",
     "9HhvCfnDHJQYGP": "asia-loveromance",
@@ -1973,6 +1976,7 @@
     "8conQX1T2trjKD": "boatrace",
     "8coo2tmaXL1JVM": "boatrace",
     "9QBhFusEenXSMM": "boatrace",
+    "91MzC8bQkSC1AF": "bungosd",
     "9HhvCNZSHDsg8X": "bungosd",
     "9HhvEoZ7WXh21V": "bungosd",
     "9HhvFQLPqvxNrB": "bungosd",
@@ -3594,6 +3598,7 @@
     "AkdcjYUeCW9eTy": "shinchan",
     "AkdcjZ71AuThif": "shinchan",
     "AkdcjrQQLkKpfh": "shinchan",
+    "Akdcjs3mJarXGB": "shinchan",
     "Akdck9iiLNXkL7": "shinchan",
     "AkdckUGRxaszAs": "shinchan",
     "AkdckmDv4Zi6Hd": "shinchan",
