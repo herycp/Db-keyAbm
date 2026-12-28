@@ -1,7 +1,7 @@
 {
   "channel_id": "atashinchi",
-  "updated_at_utc": "2026-12-28T11:02:24.811027+00:00",
-  "total_slots": 48,
+  "updated_at_utc": "2026-12-28T11:12:23.893926+00:00",
+  "total_slots": 49,
   "total_programs": 117,
   "total_live_vod_keys": 179,
   "total_unique_kids": 556,
@@ -6062,6 +6062,81 @@
         {
           "kid": "zid5k_J9QZGjp8FA2P3CGw",
           "k": "naNVJSjuQbm3jZX7ruCqzw",
+          "kty": "oct"
+        }
+      ]
+    },
+    "EoYHNQmzzcNBAw": {
+      "slot_id": "EoYHNQmzzcNBAw",
+      "keys": [
+        {
+          "kid": "-kMwAEovTIKAdoGuYrG-1Q",
+          "k": "VKCxJICeTN6qM-tEYi2mZQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "A2nmm1iJQ5q8QH9TZdIUIQ",
+          "k": "jmVtWaLTQ72RC2sSvWAKCw",
+          "kty": "oct"
+        },
+        {
+          "kid": "EUwWTfZATKmlRYjQfkEXRg",
+          "k": "F2vWeOPuRlqA0-Eo5VgixQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "F3oIMDDfTT6xc4mUH-1dMA",
+          "k": "7XWod2zcR3CUarGyPNz9Rg",
+          "kty": "oct"
+        },
+        {
+          "kid": "HsASnGCdTza2Qs7116zUXg",
+          "k": "TYSI0AcIQ-eR87zzCewCSg",
+          "kty": "oct"
+        },
+        {
+          "kid": "IHDCPA5YQnGpBgZXX547lg",
+          "k": "rNe-aTZXSnu0mw08z5DlCw",
+          "kty": "oct"
+        },
+        {
+          "kid": "KODTjNLDQo6yx7ucqGnOpA",
+          "k": "zUKGiJN8QqmtyJXm9GakTg",
+          "kty": "oct"
+        },
+        {
+          "kid": "OM_2p1VNTMSk1mN1owRsCw",
+          "k": "FqTQw_IRRViLBdQJNb9KHg",
+          "kty": "oct"
+        },
+        {
+          "kid": "Rcw9qjOkRsCX03UeJ9XsqA",
+          "k": "N0_CH8ioQ1KcXHZCgtjNRQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "VFDW97gNQdqDGE6Md1Farg",
+          "k": "RA6ERzpmQUqUwOVnB2at-w",
+          "kty": "oct"
+        },
+        {
+          "kid": "YNmBXfxRTIifNBUGnCtWgg",
+          "k": "cnCeU1DST9yNqUHrhSE3Ug",
+          "kty": "oct"
+        },
+        {
+          "kid": "_8w8JOiVRnyPFU2ltxKtUQ",
+          "k": "WNgM4CV1SDKQn7LL3Fycrw",
+          "kty": "oct"
+        },
+        {
+          "kid": "iRt-BYONSFysTOHkgFHNXQ",
+          "k": "gQ0rmoIFQ1mK1v8wzTGT5w",
+          "kty": "oct"
+        },
+        {
+          "kid": "iyn1s8HsSCecXrpeymgIng",
+          "k": "HR3hUWBNSny6ed-Nnh8lmw",
           "kty": "oct"
         }
       ]
