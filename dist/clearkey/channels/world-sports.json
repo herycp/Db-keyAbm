@@ -1,7 +1,7 @@
 {
   "channel_id": "world-sports",
-  "updated_at_utc": "2026-12-28T05:52:32.444824+00:00",
-  "total_slots": 3,
+  "updated_at_utc": "2026-12-28T06:02:25.995426+00:00",
+  "total_slots": 4,
   "total_programs": 30,
   "total_live_vod_keys": 29,
   "total_unique_kids": 50,
@@ -12,6 +12,16 @@
         {
           "kid": "WnnwS9TFRqeoZUYAmiL25A",
           "k": "lJs89tQmTJOm6gDcFHl6TQ",
+          "kty": "oct"
+        }
+      ]
+    },
+    "8fwPtxUmYZCpDM": {
+      "slot_id": "8fwPtxUmYZCpDM",
+      "keys": [
+        {
+          "kid": "FKgoAGfPTnqy5SlbteZWBA",
+          "k": "qfsjod2nSaekhaS_1__OSw",
           "kty": "oct"
         }
       ]

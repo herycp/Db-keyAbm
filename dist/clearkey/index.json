@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28T05:52:32.444824+00:00",
+  "updated_at_utc": "2026-12-28T06:02:25.995426+00:00",
   "total_channels": 61,
-  "total_slots_indexed": 3098,
+  "total_slots_indexed": 3105,
   "total_programs_indexed": 3330,
   "channels": {
     "00s-anime-1": {
@@ -48,7 +48,7 @@
     },
     "abema-news": {
       "file": "channels/abema-news.json",
-      "slots": 93,
+      "slots": 94,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -69,10 +69,10 @@
     },
     "anime-live2": {
       "file": "channels/anime-live2.json",
-      "slots": 31,
+      "slots": 32,
       "programs": 127,
-      "live_vod_keys": 80,
-      "unique_kids": 366
+      "live_vod_keys": 93,
+      "unique_kids": 379
     },
     "anime-live3": {
       "file": "channels/anime-live3.json",
@@ -99,12 +99,12 @@
       "file": "channels/asia-drama-2.json",
       "slots": 130,
       "programs": 92,
-      "live_vod_keys": 78,
-      "unique_kids": 309
+      "live_vod_keys": 80,
+      "unique_kids": 311
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
-      "slots": 101,
+      "slots": 102,
       "programs": 68,
       "live_vod_keys": 58,
       "unique_kids": 229
@@ -232,8 +232,8 @@
       "file": "channels/fishing.json",
       "slots": 0,
       "programs": 35,
-      "live_vod_keys": 48,
-      "unique_kids": 65
+      "live_vod_keys": 49,
+      "unique_kids": 66
     },
     "hiphop": {
       "file": "channels/hiphop.json",
@@ -272,7 +272,7 @@
     },
     "k-world": {
       "file": "channels/k-world.json",
-      "slots": 139,
+      "slots": 140,
       "programs": 53,
       "live_vod_keys": 45,
       "unique_kids": 175
@@ -328,7 +328,7 @@
     },
     "news-plus": {
       "file": "channels/news-plus.json",
-      "slots": 255,
+      "slots": 256,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -386,8 +386,8 @@
       "file": "channels/shinchan.json",
       "slots": 14,
       "programs": 0,
-      "live_vod_keys": 39,
-      "unique_kids": 39
+      "live_vod_keys": 40,
+      "unique_kids": 40
     },
     "shogi": {
       "file": "channels/shogi.json",
@@ -419,14 +419,14 @@
     },
     "tenipuri": {
       "file": "channels/tenipuri.json",
-      "slots": 21,
+      "slots": 22,
       "programs": 151,
-      "live_vod_keys": 84,
-      "unique_kids": 243
+      "live_vod_keys": 97,
+      "unique_kids": 256
     },
     "world-sports": {
       "file": "channels/world-sports.json",
-      "slots": 3,
+      "slots": 4,
       "programs": 30,
       "live_vod_keys": 29,
       "unique_kids": 50
@@ -877,6 +877,7 @@
     "AMzF9fUKg32UGf": "abema-anime-3",
     "B9Bpbi4FnYp5Jo": "abema-anime-3",
     "8conPc9K8YLKWX": "abema-news",
+    "91MzBozmzQ9d5y": "abema-news",
     "91MzEZHUGAUbUs": "abema-news",
     "91MzFTjfhTaWWK": "abema-news",
     "9B9iG8E3YyjLJB": "abema-news",
@@ -1137,6 +1138,7 @@
     "EoYHMBxDpkDgzj": "anime-live",
     "8cZkpQfMJR62kw": "anime-live2",
     "8cZkrXPLXoyNby": "anime-live2",
+    "8fwPyWxBs5amKM": "anime-live2",
     "9HnM9JiSC9UX7M": "anime-live2",
     "9HnMAqF15xMx1u": "anime-live2",
     "9LvhVQKgwrVr1m": "anime-live2",
@@ -1519,6 +1521,7 @@
     "9B9iJFinebrT43": "asia-drama-4",
     "9B9iK9zSvC4iAj": "asia-drama-4",
     "9B9ixkuCzQHkaj": "asia-drama-4",
+    "9B9jdZbGDgGBeo": "asia-drama-4",
     "9LvhUoG6A6qR2w": "asia-drama-4",
     "9LvhVQnCNn2uwV": "asia-drama-4",
     "9LvhVi6NT1wNxf": "asia-drama-4",
@@ -2898,6 +2901,7 @@
     "9QBhJePaPAnwHq": "k-world",
     "9xmehLEb1BGxUo": "k-world",
     "9xmehe7CdztiZu": "k-world",
+    "9xmehwW4AJgFTV": "k-world",
     "9xmeiEaaTBBUXy": "k-world",
     "9xmeiFPyEXUm83": "k-world",
     "9xmeiYqNtZkBWo": "k-world",
@@ -3280,6 +3284,7 @@
     "B2fq5cZmPbQj3m": "news-plus",
     "B2fq5uHpaEQC3y": "news-plus",
     "B2fq5uWmB7pVMH": "news-plus",
+    "B2fq5uiigvGnT1": "news-plus",
     "B2fq5uvAXjvn2B": "news-plus",
     "B2fq5vF5woLdwV": "news-plus",
     "B2fq5vFaiRtJKq": "news-plus",
@@ -3524,11 +3529,13 @@
     "AFJf1uwMW8m2Qw": "tenipuri",
     "AFJf2CxNbvRKnw": "tenipuri",
     "AFJf2Wn7ZaSWNs": "tenipuri",
+    "AFJf2WqovUuGij": "tenipuri",
     "AFJf3R2ptQnY1D": "tenipuri",
     "AFJf3jRbnG9EwZ": "tenipuri",
     "AFJf4w413huxuV": "tenipuri",
     "EoYHLtYEC6He2b": "tenipuri",
     "8cZkqd9HEBm54b": "world-sports",
+    "8fwPtxUmYZCpDM": "world-sports",
     "8j5kLpgQ4HvCgw": "world-sports",
     "9HhvDHdESqajmR": "world-sports"
   },
