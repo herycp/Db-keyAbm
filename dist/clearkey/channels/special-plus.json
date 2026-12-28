@@ -1,10 +1,10 @@
 {
   "channel_id": "special-plus",
-  "updated_at_utc": "2026-12-28T21:42:28.027645+00:00",
+  "updated_at_utc": "2026-12-28T21:52:28.050165+00:00",
   "total_slots": 47,
   "total_programs": 59,
-  "total_live_vod_keys": 38,
-  "total_unique_kids": 94,
+  "total_live_vod_keys": 41,
+  "total_unique_kids": 97,
   "slots": {
     "8gVsxnmqiGh1Af": {
       "slot_id": "8gVsxnmqiGh1Af",
@@ -1270,6 +1270,11 @@
       "kty": "oct"
     },
     {
+      "kid": "FzQgp9leTMah7F9e-t44jw",
+      "k": "ObBJChc9TBCctYABE3OWjg",
+      "kty": "oct"
+    },
+    {
       "kid": "GyBUvvobTpWFqcRAaAV6Bg",
       "k": "3zPvIPqfQlqFFKHvEVIPqg",
       "kty": "oct"
@@ -1320,6 +1325,11 @@
       "kty": "oct"
     },
     {
+      "kid": "PxLachKCREG37JbAVxYO3w",
+      "k": "mQNRCi8QSq-Z5n_-GrVK6A",
+      "kty": "oct"
+    },
+    {
       "kid": "U_DQkRf7Tum3ISD3c7sCXQ",
       "k": "FfnzlKWQTP-uHOZ-TvQl9A",
       "kty": "oct"
@@ -1352,6 +1362,11 @@
     {
       "kid": "deYqllhMTX2lewFLNUXeWQ",
       "k": "5ZoyywOEQWWTi_MurmDetA",
+      "kty": "oct"
+    },
+    {
+      "kid": "djwvumpMTpep8AqPkvImTw",
+      "k": "KSIwoLtMSCqTF5pV7sn9GA",
       "kty": "oct"
     },
     {
@@ -1421,6 +1436,7 @@
     "9iK4t-EhRZ-NVocKCHfztQ": "W04PRxkdR72houViKssK9Q",
     "AEhsiw5TRSmwR6XMLYGrXQ": "RcZ-Dis_TeugYANaM8HVag",
     "CARoGKGcS_aPjGMnW-obJA": "Nd5gG9WdT3-QV9fmQ54rUA",
+    "FzQgp9leTMah7F9e-t44jw": "ObBJChc9TBCctYABE3OWjg",
     "GyBUvvobTpWFqcRAaAV6Bg": "3zPvIPqfQlqFFKHvEVIPqg",
     "Hc-vBFbBSm2yAE4QJp0c-A": "7MNzaIhxTxuiBR_dvezpZA",
     "HxQ7qvD6RTSsny2ATKmt1g": "CoJaPm_dQK2S6jYwSYJxCA",
@@ -1431,6 +1447,7 @@
     "NmDIxGWtR-iKznjUrOhm6Q": "3fzOKtPzQvi5KSiotjuO_Q",
     "OnElT6xCRYGQ33WV1Kk_wQ": "NfxrI24YRs-3OYjBJinjhg",
     "PeK8p0-mSpG70BEvvZB5VQ": "L0LZSeDbRrajgRxn5ye6iQ",
+    "PxLachKCREG37JbAVxYO3w": "mQNRCi8QSq-Z5n_-GrVK6A",
     "U_DQkRf7Tum3ISD3c7sCXQ": "FfnzlKWQTP-uHOZ-TvQl9A",
     "YkedrrOtSOqrEjrlo5FrKg": "UbUkqPTWRuSW-OqydneBDw",
     "ZUq5X3sDTjqWQKvdeJ8jPA": "ZvVM4O7BSdq9aaPZ9jeqNg",
@@ -1438,6 +1455,7 @@
     "avryImOmTfeACe0lBlOxwg": "Nn_6jU1NTQmxk26gCAVnSg",
     "cLYS7MMWTxK76rh1y9QQjw": "4cGvVMNQSMy5ZS_-RTy1fQ",
     "deYqllhMTX2lewFLNUXeWQ": "5ZoyywOEQWWTi_MurmDetA",
+    "djwvumpMTpep8AqPkvImTw": "KSIwoLtMSCqTF5pV7sn9GA",
     "etLUhPZdTnGHoUiSDON-ew": "ldwMImLqRM2YZaEmv8cpjQ",
     "fg36gihORiOn_ONlvocRxQ": "dMbogtUcRWCZjwlufp-UcA",
     "h4ykaRMtQnmAqB58FNWLvA": "edtC0VqSTw65PN10T1Fpxw",

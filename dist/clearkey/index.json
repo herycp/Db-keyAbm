@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-28T21:42:28.027645+00:00",
+  "updated_at_utc": "2026-12-28T21:52:28.050165+00:00",
   "total_channels": 61,
   "total_slots_indexed": 3331,
   "total_programs_indexed": 4467,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11105,
+    "unique_kids": 11140,
     "conflicts": 0
   },
   "channels": {
@@ -13,8 +13,8 @@
       "file": "channels/00s-anime-1.json",
       "slots": 51,
       "programs": 69,
-      "live_vod_keys": 62,
-      "unique_kids": 159
+      "live_vod_keys": 68,
+      "unique_kids": 165
     },
     "80s-anime-1": {
       "file": "channels/80s-anime-1.json",
@@ -62,8 +62,8 @@
       "file": "channels/abema-special.json",
       "slots": 75,
       "programs": 53,
-      "live_vod_keys": 45,
-      "unique_kids": 120
+      "live_vod_keys": 48,
+      "unique_kids": 123
     },
     "anime-live": {
       "file": "channels/anime-live.json",
@@ -104,8 +104,8 @@
       "file": "channels/asia-drama-2.json",
       "slots": 141,
       "programs": 122,
-      "live_vod_keys": 71,
-      "unique_kids": 330
+      "live_vod_keys": 72,
+      "unique_kids": 331
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
@@ -195,15 +195,15 @@
       "file": "channels/drama-2.json",
       "slots": 165,
       "programs": 25,
-      "live_vod_keys": 17,
-      "unique_kids": 66
+      "live_vod_keys": 18,
+      "unique_kids": 67
     },
     "drama-4": {
       "file": "channels/drama-4.json",
       "slots": 105,
       "programs": 26,
-      "live_vod_keys": 17,
-      "unique_kids": 44
+      "live_vod_keys": 19,
+      "unique_kids": 46
     },
     "family-anime-1": {
       "file": "channels/family-anime-1.json",
@@ -216,8 +216,8 @@
       "file": "channels/family-anime-2.json",
       "slots": 81,
       "programs": 83,
-      "live_vod_keys": 77,
-      "unique_kids": 262
+      "live_vod_keys": 95,
+      "unique_kids": 280
     },
     "family-anime-3": {
       "file": "channels/family-anime-3.json",
@@ -377,8 +377,8 @@
       "file": "channels/poker.json",
       "slots": 32,
       "programs": 0,
-      "live_vod_keys": 32,
-      "unique_kids": 32
+      "live_vod_keys": 33,
+      "unique_kids": 33
     },
     "rizin": {
       "file": "channels/rizin.json",
@@ -405,8 +405,8 @@
       "file": "channels/special-plus.json",
       "slots": 47,
       "programs": 59,
-      "live_vod_keys": 38,
-      "unique_kids": 94
+      "live_vod_keys": 41,
+      "unique_kids": 97
     },
     "special-plus-2": {
       "file": "channels/special-plus-2.json",
