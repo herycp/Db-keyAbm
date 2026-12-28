@@ -1,10 +1,10 @@
 {
   "channel_id": "abema-anime-3",
-  "updated_at_utc": "2026-12-28T13:52:41.484593+00:00",
-  "total_slots": 48,
+  "updated_at_utc": "2026-12-28T14:02:32.459883+00:00",
+  "total_slots": 49,
   "total_programs": 160,
   "total_live_vod_keys": 195,
-  "total_unique_kids": 468,
+  "total_unique_kids": 469,
   "slots": {
     "8cZ1yMviJNgeEK": {
       "slot_id": "8cZ1yMviJNgeEK",
@@ -1172,6 +1172,16 @@
         {
           "kid": "wtM1l4BmSoa4uL1M3oEiwg",
           "k": "931vsHHWREm_h_SiUxFFgQ",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9HnM8QnjbgzzZd": {
+      "slot_id": "9HnM8QnjbgzzZd",
+      "keys": [
+        {
+          "kid": "sagFry_2RyS77YbxqowluQ",
+          "k": "2v09Z-L7RKq8egsmeLCGVg",
           "kty": "oct"
         }
       ]
@@ -5744,6 +5754,7 @@
     "mX8xZXD6TUmkA0tKokCIUg": "DhhsTanqSIS0kzN8B3mlQQ",
     "o4c8Z4UqSqyLOe0u9NLgUg": "610ik4vHQbu69sXiYnI1Lg",
     "wtM1l4BmSoa4uL1M3oEiwg": "931vsHHWREm_h_SiUxFFgQ",
+    "sagFry_2RyS77YbxqowluQ": "2v09Z-L7RKq8egsmeLCGVg",
     "3j8MdJe2RXi51tnGN9wNjQ": "dlwyReWgQ7ecSLl0Bq4L5w",
     "7JuvIw_sQ7S8mYkyIGkVow": "0jbmlwbBTIGJ-2UcvNSF2Q",
     "8LdwmEnlQXqmuczJdKFN3Q": "BIKwTMUdQbOhlXCmnpAfJg",
