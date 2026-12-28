@@ -1,7 +1,7 @@
 {
   "channel_id": "shinchan",
-  "updated_at_utc": "2026-12-28T22:22:21.905519+00:00",
-  "total_slots": 26,
+  "updated_at_utc": "2026-12-28T22:32:28.080289+00:00",
+  "total_slots": 27,
   "total_programs": 0,
   "total_live_vod_keys": 46,
   "total_unique_kids": 46,
@@ -167,6 +167,31 @@
         {
           "kid": "dipgCBiWS9GMG8FIZ4HcxQ",
           "k": "MjcHEfbCT_erXq_WceOu7g",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9xmekMp4GtnCjR": {
+      "slot_id": "9xmekMp4GtnCjR",
+      "keys": [
+        {
+          "kid": "1DouNAkZQ9aQiswNx9BDqA",
+          "k": "Eh7HTvaAQ2KecjwFjNjENg",
+          "kty": "oct"
+        },
+        {
+          "kid": "4HrW1uj7Sr-NDaTu99ML4g",
+          "k": "SE8NjWJXQdem8EhnkINDfA",
+          "kty": "oct"
+        },
+        {
+          "kid": "4XoAPYJyRPiKiPHIgOFRgg",
+          "k": "wn1NVELNQw-M9DQLo-TL_w",
+          "kty": "oct"
+        },
+        {
+          "kid": "cqfXo1xsRPK3yDw9wP3xJA",
+          "k": "qxasAxHQRX6kDnOJysyqeg",
           "kty": "oct"
         }
       ]
