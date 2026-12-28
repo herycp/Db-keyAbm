@@ -1,10 +1,10 @@
 {
   "channel_id": "pokemon-1",
-  "updated_at_utc": "2026-12-28T02:32:18.353418+00:00",
-  "total_slots": 34,
+  "updated_at_utc": "2026-12-28T02:42:26.785270+00:00",
+  "total_slots": 35,
   "total_programs": 37,
-  "total_live_vod_keys": 32,
-  "total_unique_kids": 128,
+  "total_live_vod_keys": 33,
+  "total_unique_kids": 129,
   "slots": {
     "91MzDwN3SBf6md": {
       "slot_id": "91MzDwN3SBf6md",
@@ -1346,6 +1346,16 @@
         }
       ]
     },
+    "9HhvEBiPPK7i7H": {
+      "slot_id": "9HhvEBiPPK7i7H",
+      "keys": [
+        {
+          "kid": "6MwcagsCTuKKB48F0wI_rw",
+          "k": "AbVAQdiGQxCUbEUqZL_Vhg",
+          "kty": "oct"
+        }
+      ]
+    },
     "9Rg59xErNhKVXM": {
       "slot_id": "9Rg59xErNhKVXM",
       "keys": [
@@ -2623,6 +2633,11 @@
       "kty": "oct"
     },
     {
+      "kid": "wUuLz5COTF6ojQKQlTudcg",
+      "k": "h14kj40GRFeXksCYjAOLcg",
+      "kty": "oct"
+    },
+    {
       "kid": "whamUI3IRJOOpyWsV_Ogvg",
       "k": "da8Up9v5RNeDOV9hU7gq_A",
       "kty": "oct"
@@ -2664,6 +2679,7 @@
     "rvch5s8hRveAY6c0iFIIGg": "ReDEVIxKSL6vsPaBIwW5nw",
     "sfxebi8qSvyNq-SkohHfLw": "37hwn3KIRteITSjryzkAtw",
     "wAV3nMppQhiNWm1qT_P9Gg": "4inEn8F0TAunLXEkSCvT6g",
+    "wUuLz5COTF6ojQKQlTudcg": "h14kj40GRFeXksCYjAOLcg",
     "whamUI3IRJOOpyWsV_Ogvg": "da8Up9v5RNeDOV9hU7gq_A",
     "y2HEVtxQT6ubXQzOcBjf8w": "KQgncmfLT72soXAgZXrUcA",
     "IVLW_jaoQGOVC_MPJ-0VIQ": "pkummySBRISsINh72qd8yg",
