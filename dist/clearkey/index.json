@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-28T19:42:25.078594+00:00",
+  "updated_at_utc": "2026-12-28T19:52:23.950862+00:00",
   "total_channels": 61,
   "total_slots_indexed": 3313,
   "total_programs_indexed": 4467,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11043,
+    "unique_kids": 11063,
     "conflicts": 0
   },
   "channels": {
@@ -202,8 +202,8 @@
       "file": "channels/drama-4.json",
       "slots": 103,
       "programs": 26,
-      "live_vod_keys": 16,
-      "unique_kids": 43
+      "live_vod_keys": 17,
+      "unique_kids": 44
     },
     "family-anime-1": {
       "file": "channels/family-anime-1.json",
@@ -230,22 +230,22 @@
       "file": "channels/fighting-sports.json",
       "slots": 3,
       "programs": 32,
-      "live_vod_keys": 19,
-      "unique_kids": 38
+      "live_vod_keys": 20,
+      "unique_kids": 39
     },
     "fishing": {
       "file": "channels/fishing.json",
       "slots": 0,
       "programs": 51,
-      "live_vod_keys": 44,
-      "unique_kids": 68
+      "live_vod_keys": 45,
+      "unique_kids": 69
     },
     "hiphop": {
       "file": "channels/hiphop.json",
       "slots": 4,
       "programs": 168,
-      "live_vod_keys": 68,
-      "unique_kids": 203
+      "live_vod_keys": 76,
+      "unique_kids": 211
     },
     "isekai-anime": {
       "file": "channels/isekai-anime.json",
@@ -349,8 +349,8 @@
       "file": "channels/noah.json",
       "slots": 1,
       "programs": 50,
-      "live_vod_keys": 18,
-      "unique_kids": 63
+      "live_vod_keys": 25,
+      "unique_kids": 70
     },
     "onepiece": {
       "file": "channels/onepiece.json",
@@ -384,8 +384,8 @@
       "file": "channels/rizin.json",
       "slots": 3,
       "programs": 1,
-      "live_vod_keys": 22,
-      "unique_kids": 31
+      "live_vod_keys": 23,
+      "unique_kids": 32
     },
     "shinchan": {
       "file": "channels/shinchan.json",
@@ -433,8 +433,8 @@
       "file": "channels/world-sports.json",
       "slots": 4,
       "programs": 37,
-      "live_vod_keys": 25,
-      "unique_kids": 52
+      "live_vod_keys": 26,
+      "unique_kids": 53
     }
   },
   "slot_to_channel": {
