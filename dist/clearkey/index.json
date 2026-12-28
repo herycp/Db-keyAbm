@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28T00:22:26.714541+00:00",
+  "updated_at_utc": "2026-12-28T00:32:40.542955+00:00",
   "total_channels": 61,
-  "total_slots_indexed": 3018,
+  "total_slots_indexed": 3031,
   "total_programs_indexed": 3330,
   "channels": {
     "00s-anime-1": {
@@ -27,7 +27,7 @@
     },
     "abema-anime": {
       "file": "channels/abema-anime.json",
-      "slots": 115,
+      "slots": 116,
       "programs": 135,
       "live_vod_keys": 103,
       "unique_kids": 353
@@ -62,7 +62,7 @@
     },
     "anime-live": {
       "file": "channels/anime-live.json",
-      "slots": 97,
+      "slots": 98,
       "programs": 130,
       "live_vod_keys": 164,
       "unique_kids": 571
@@ -90,7 +90,7 @@
     },
     "asia-drama": {
       "file": "channels/asia-drama.json",
-      "slots": 139,
+      "slots": 140,
       "programs": 84,
       "live_vod_keys": 60,
       "unique_kids": 247
@@ -118,14 +118,14 @@
     },
     "asia-love-comedy": {
       "file": "channels/asia-love-comedy.json",
-      "slots": 82,
+      "slots": 83,
       "programs": 82,
       "live_vod_keys": 72,
       "unique_kids": 272
     },
     "asia-loveromance": {
       "file": "channels/asia-loveromance.json",
-      "slots": 89,
+      "slots": 90,
       "programs": 70,
       "live_vod_keys": 98,
       "unique_kids": 271
@@ -153,7 +153,7 @@
     },
     "chibimaruko": {
       "file": "channels/chibimaruko.json",
-      "slots": 36,
+      "slots": 37,
       "programs": 40,
       "live_vod_keys": 52,
       "unique_kids": 193
@@ -181,7 +181,7 @@
     },
     "drama": {
       "file": "channels/drama.json",
-      "slots": 103,
+      "slots": 104,
       "programs": 34,
       "live_vod_keys": 31,
       "unique_kids": 94
@@ -195,7 +195,7 @@
     },
     "drama-4": {
       "file": "channels/drama-4.json",
-      "slots": 90,
+      "slots": 91,
       "programs": 19,
       "live_vod_keys": 22,
       "unique_kids": 41
@@ -272,7 +272,7 @@
     },
     "k-world": {
       "file": "channels/k-world.json",
-      "slots": 135,
+      "slots": 136,
       "programs": 53,
       "live_vod_keys": 41,
       "unique_kids": 174
@@ -314,7 +314,7 @@
     },
     "monogatari": {
       "file": "channels/monogatari.json",
-      "slots": 12,
+      "slots": 13,
       "programs": 27,
       "live_vod_keys": 50,
       "unique_kids": 65
@@ -328,7 +328,7 @@
     },
     "news-plus": {
       "file": "channels/news-plus.json",
-      "slots": 249,
+      "slots": 250,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -370,7 +370,7 @@
     },
     "poker": {
       "file": "channels/poker.json",
-      "slots": 17,
+      "slots": 18,
       "programs": 0,
       "live_vod_keys": 19,
       "unique_kids": 19
@@ -384,7 +384,7 @@
     },
     "shinchan": {
       "file": "channels/shinchan.json",
-      "slots": 10,
+      "slots": 11,
       "programs": 0,
       "live_vod_keys": 27,
       "unique_kids": 27
@@ -428,8 +428,8 @@
       "file": "channels/world-sports.json",
       "slots": 3,
       "programs": 30,
-      "live_vod_keys": 27,
-      "unique_kids": 48
+      "live_vod_keys": 28,
+      "unique_kids": 49
     }
   },
   "slot_to_channel": {
@@ -723,6 +723,7 @@
     "8fry4PVT1AwhuR": "abema-anime",
     "8fwPwPqopSzJQF": "abema-anime",
     "8fwPwzc6j8hAcX": "abema-anime",
+    "8fwRFVQt8qArTq": "abema-anime",
     "8j5kGaCA6gzPtb": "abema-anime",
     "8j5kGs6AgyUPzf": "abema-anime",
     "8j5kJz93XjGKUb": "abema-anime",
@@ -1072,6 +1073,7 @@
     "8frzP5a5wgx3Bm": "anime-live",
     "8frzPgjmsNAhe7": "anime-live",
     "8fwPuZN3djAx8f": "anime-live",
+    "8fwPxJ7TsWkdRy": "anime-live",
     "8gVswsRcmKfyX5": "anime-live",
     "91MzCReDeFTfvP": "anime-live",
     "91MzD2nQorv2eb": "anime-live",
@@ -1235,6 +1237,7 @@
     "9B9iGSTBV51Ywh": "asia-drama",
     "9B9iHen5F46CKh": "asia-drama",
     "9B9iJZVbMtm6Kh": "asia-drama",
+    "9B9ivKjMpPU5sd": "asia-drama",
     "9HhvCNQzQqHYzT": "asia-drama",
     "9HhvCgK66cjs99": "asia-drama",
     "9HhvCgb1Rpxxto": "asia-drama",
@@ -1684,6 +1687,7 @@
     "9B9iEviQBdokcP": "asia-love-comedy",
     "9B9iGS9FVjABeo": "asia-love-comedy",
     "9B9iGSgL636eRM": "asia-love-comedy",
+    "9B9iGkGB3shyeX": "asia-love-comedy",
     "9B9iKUP7GY5bbM": "asia-love-comedy",
     "9HhvCfdFrM91LK": "asia-love-comedy",
     "9HhvCyD6pBkLZV": "asia-love-comedy",
@@ -1762,6 +1766,7 @@
     "8cZ5Nj9CT6wePH": "asia-loveromance",
     "8v6M4Ch3Rs6b4b": "asia-loveromance",
     "9B9iEvRiDctkgw": "asia-loveromance",
+    "9B9iFE1ZBTW5v7": "asia-loveromance",
     "9B9iGSa9qW6SLP": "asia-loveromance",
     "9B9iGjHihgfZXM": "asia-loveromance",
     "9B9iHLVNgzHQEb": "asia-loveromance",
@@ -1878,6 +1883,7 @@
     "9HhvFQLPqvxNrB": "bungosd",
     "9HhvG1CetXTppo": "bungosd",
     "8cZkmyq5ZoDtTq": "chibimaruko",
+    "8cZkmyqaSyJNzT": "chibimaruko",
     "8cZknHQvXdqDh1": "chibimaruko",
     "8cZknazmVUSYvB": "chibimaruko",
     "8cZkntacTK3t9M": "chibimaruko",
@@ -2211,6 +2217,7 @@
     "9LvhXpqsbkdmHZ": "drama",
     "9LvhY9F82HBKoV": "drama",
     "9QBhGpq2RmhaYP": "drama",
+    "9QBhwdX5f3g1cT": "drama",
     "8cZkmyvcYT1P8K": "drama-2",
     "8cZkmyw7Rd5sew": "drama-2",
     "8cZknHWTWHciMV": "drama-2",
@@ -2451,6 +2458,7 @@
     "AFJf3jC9HJryq9": "drama-4",
     "AFJf42mzF9UK4K": "drama-4",
     "AFJf4LMqCz5eHV": "drama-4",
+    "AFJf4dwgApgyWf": "drama-4",
     "B9BpYzN5BUXvQw": "drama-4",
     "B9BpZttf8UM8NK": "drama-4",
     "B9BpaCaUgPtMvw": "drama-4",
@@ -2848,6 +2856,7 @@
     "9QBhJM48dDGoCs": "k-world",
     "9QBhJePaPAnwHq": "k-world",
     "9xmehLEb1BGxUo": "k-world",
+    "9xmehe7CdztiZu": "k-world",
     "9xmeiEaaTBBUXy": "k-world",
     "9xmeiFPyEXUm83": "k-world",
     "9xmeiYqNtZkBWo": "k-world",
@@ -3005,6 +3014,7 @@
     "AFJf1Jcv7BaniT": "monogatari",
     "AFJf1uiW6FnugK": "monogatari",
     "AFJf2DKqb56tM5": "monogatari",
+    "AFJf3jDhmPcybM": "monogatari",
     "AFJf42ha2bmaLo": "monogatari",
     "AFJf4deJZar8Vu": "monogatari",
     "AFJf4x2xuvs1vX": "monogatari",
@@ -3144,6 +3154,7 @@
     "ABqrBo2LxiCEhu": "news-plus",
     "ABqrBoLG3hnxrb": "news-plus",
     "ABqrC6dB8BJQGw": "news-plus",
+    "ABqrC6gAywRWA3": "news-plus",
     "ABqrC6jf3cS7i7": "news-plus",
     "ABqrC71b45rCKR": "news-plus",
     "ABqrC73aosDpiT": "news-plus",
@@ -3326,6 +3337,7 @@
     "ABqrpBHRqnpXMR": "pokemon-2",
     "ABqrq62xjJeX2w": "pokemon-2",
     "ABqrqznVcpUWiT": "pokemon-2",
+    "8conQpNohPJk55": "poker",
     "8conR828itvgrK": "poker",
     "8v6M4CXvCsEEXR": "poker",
     "9B9iFDdVX1Gs4s": "poker",
@@ -3350,6 +3362,7 @@
     "9xmej9PA7fabfM": "shinchan",
     "9xmek4X84yxTtK": "shinchan",
     "9xmekfaJ2ynhGK": "shinchan",
+    "AkdcjrQQLkKpfh": "shinchan",
     "Akdck9iiLNXkL7": "shinchan",
     "AkdckmDv4Zi6Hd": "shinchan",
     "Akdcm4WpEgxtZm": "shinchan",
