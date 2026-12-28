@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-28T20:32:36.376329+00:00",
+  "updated_at_utc": "2026-12-28T20:42:28.375594+00:00",
   "total_channels": 61,
   "total_slots_indexed": 3323,
   "total_programs_indexed": 4467,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11084,
+    "unique_kids": 11086,
     "conflicts": 0
   },
   "channels": {
@@ -300,8 +300,8 @@
       "file": "channels/lovecomedy-anime.json",
       "slots": 49,
       "programs": 79,
-      "live_vod_keys": 59,
-      "unique_kids": 224
+      "live_vod_keys": 61,
+      "unique_kids": 226
     },
     "mahjong": {
       "file": "channels/mahjong.json",
