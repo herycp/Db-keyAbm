@@ -1,10 +1,10 @@
 {
   "channel_id": "boatrace",
-  "updated_at_utc": "2026-12-28T13:22:22.672559+00:00",
+  "updated_at_utc": "2026-12-28T13:32:25.509044+00:00",
   "total_slots": 5,
   "total_programs": 3,
-  "total_live_vod_keys": 37,
-  "total_unique_kids": 44,
+  "total_live_vod_keys": 38,
+  "total_unique_kids": 45,
   "slots": {
     "8conN65XJ42sRH": {
       "slot_id": "8conN65XJ42sRH",
@@ -118,6 +118,11 @@
     }
   },
   "live_vod_keys": [
+    {
+      "kid": "1RUD0KW8QbGNffnxARlXAA",
+      "k": "z_BaxhieSEeOo369JrrW1A",
+      "kty": "oct"
+    },
     {
       "kid": "1yKX527YSUi5HPHQBI5jEQ",
       "k": "saOzx7wLT-Kl3AAA_m68ng",
@@ -305,6 +310,7 @@
     }
   ],
   "kid_index": {
+    "1RUD0KW8QbGNffnxARlXAA": "z_BaxhieSEeOo369JrrW1A",
     "1yKX527YSUi5HPHQBI5jEQ": "saOzx7wLT-Kl3AAA_m68ng",
     "2Pp9PZbQSpG-i9uwRJqsUg": "2mAyCBaFTCGTyef9blZutg",
     "5TeheyUERI6KbpKDv9dRZg": "HcBJ044OQNSIwA1XGM3z3A",
