@@ -1,9 +1,9 @@
 {
   "channel_id": "chibimaruko",
-  "updated_at_utc": "2026-12-28T14:42:24.794982+00:00",
+  "updated_at_utc": "2026-12-28T14:52:27.115250+00:00",
   "total_slots": 38,
   "total_programs": 58,
-  "total_live_vod_keys": 36,
+  "total_live_vod_keys": 35,
   "total_unique_kids": 193,
   "slots": {
     "8cZkmyq5ZoDtTq": {
@@ -2919,6 +2919,11 @@
       "program_id": "__live__",
       "keys": [
         {
+          "kid": "GTu5hadWSKizcrZb9rqt6g",
+          "k": "G2mRLArvTzWMlKPqcL0o4w",
+          "kty": "oct"
+        },
+        {
           "kid": "xn6Jq-QqQX2KXoqVC7Ke2Q",
           "k": "ZLXt0kzBTZ-z6dhFp0hsow",
           "kty": "oct"
@@ -3519,11 +3524,6 @@
       "kty": "oct"
     },
     {
-      "kid": "GTu5hadWSKizcrZb9rqt6g",
-      "k": "G2mRLArvTzWMlKPqcL0o4w",
-      "kty": "oct"
-    },
-    {
       "kid": "HG-HYQKcT8uMWlgaNx-Bxw",
       "k": "pGKInlA1TJy6PW2fedaRmQ",
       "kty": "oct"
@@ -3668,7 +3668,6 @@
     "CbB8335gS924QOSnDTpgcw": "SjG1tf5DQ-OGB7svX7vKHw",
     "DKzgDWQiRpaDBxQRrxo44g": "BDZSDoYDRNOLaLiDIcOE3A",
     "E63yccVGQ4ikG889xzN2yw": "fFOEcdOvR1axoIKhN-uGdw",
-    "GTu5hadWSKizcrZb9rqt6g": "G2mRLArvTzWMlKPqcL0o4w",
     "HG-HYQKcT8uMWlgaNx-Bxw": "pGKInlA1TJy6PW2fedaRmQ",
     "IQTwRMitRk2tYX6iWtaZFg": "f7OS-OM7RcCKugvn40Klag",
     "IRT_Fm1RQBCzTHObEPeTxw": "idk0wuWeQZ6NtiycHOX2lg",
@@ -3703,6 +3702,7 @@
     "G2Bgb2y-QumadgKzEHk8_Q": "IpLdHgfQTe-yG5kINvRCug",
     "rETSdarJRH6OEWStVBZcmQ": "kA33hljLRwihXlaBnEb3Tw",
     "XELTCfRvQRqiEmVGiiezag": "uDVcCNdjT1G2n8TqoABeUQ",
+    "GTu5hadWSKizcrZb9rqt6g": "G2mRLArvTzWMlKPqcL0o4w",
     "xn6Jq-QqQX2KXoqVC7Ke2Q": "ZLXt0kzBTZ-z6dhFp0hsow",
     "8xgHbbcMS16b52z54bX1eA": "DWTYt2h8RUekjTrMT8cWkQ",
     "TaX3rAbJQr6LN9hwmF2CeA": "cjyzgMu8SxWP-RcOxmRdKQ",

@@ -1,9 +1,9 @@
 {
   "channel_id": "90s-anime-1",
-  "updated_at_utc": "2026-12-28T14:42:24.794982+00:00",
+  "updated_at_utc": "2026-12-28T14:52:27.115250+00:00",
   "total_slots": 135,
   "total_programs": 57,
-  "total_live_vod_keys": 49,
+  "total_live_vod_keys": 48,
   "total_unique_kids": 176,
   "slots": {
     "8conMnzE9HmkQX": {
@@ -3126,6 +3126,11 @@
       "program_id": "__live__",
       "keys": [
         {
+          "kid": "DqnjnpXCTu2uaruzlyLZoA",
+          "k": "xevJ_PdhTG6qxrO3xmSFZQ",
+          "kty": "oct"
+        },
+        {
           "kid": "xGb5YgvmRr22CcCUPW9bZA",
           "k": "WcaD3tbOQPaBimknGdzdsA",
           "kty": "oct"
@@ -3643,11 +3648,6 @@
       "kty": "oct"
     },
     {
-      "kid": "DqnjnpXCTu2uaruzlyLZoA",
-      "k": "xevJ_PdhTG6qxrO3xmSFZQ",
-      "kty": "oct"
-    },
-    {
       "kid": "DyjUfUgnQhit0yFxrj27TQ",
       "k": "yeaVUw5NQjWfLg5FqA3CtQ",
       "kty": "oct"
@@ -3853,7 +3853,6 @@
     "5rkFiXIfSueI_16Dg1EJMQ": "aAIOTcYxQwCEoC5kEAjnxg",
     "771xyB73T8ubdFY1IhNdIA": "kzMQTZfpS9SaMQGeVfItuw",
     "B2UwtE2NQcWDkyDjys7NnA": "WqaDHDmgSSS52KRlwu36wA",
-    "DqnjnpXCTu2uaruzlyLZoA": "xevJ_PdhTG6qxrO3xmSFZQ",
     "DyjUfUgnQhit0yFxrj27TQ": "yeaVUw5NQjWfLg5FqA3CtQ",
     "GMa8aK4VS5OsL-GEqFFLLw": "noHEY5JmTMSNY_qxP0pQjg",
     "GPpNV_AVSXKk_2Pz6kfonw": "LMXNPCyJTneMRFVwWdROpA",
@@ -3907,6 +3906,7 @@
     "QU8RXHPARnOGAD6ozgzK6g": "4ymUL9EtSdmhfgHpZTOmuA",
     "4dVhOlqJTg-qzvdL5hN1dQ": "oxnQdpCyRsydTum_L9Oz2A",
     "ryQJIvr4QTWNbMe99QhsIw": "M0Ll7JMNSvqL4kFuGEbSMQ",
+    "DqnjnpXCTu2uaruzlyLZoA": "xevJ_PdhTG6qxrO3xmSFZQ",
     "xGb5YgvmRr22CcCUPW9bZA": "WcaD3tbOQPaBimknGdzdsA",
     "Rd5rSMTiRcGtrog8B2dRPg": "0pATUWyhSJWxeKXar9nLZg",
     "1lGGhjxnQ_Gs78DDcYkYdA": "g37AhKvHTlCtI_l1LW3A4A",
