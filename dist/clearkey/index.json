@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-28T20:22:23.984855+00:00",
+  "updated_at_utc": "2026-12-28T20:32:36.376329+00:00",
   "total_channels": 61,
-  "total_slots_indexed": 3317,
+  "total_slots_indexed": 3323,
   "total_programs_indexed": 4467,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11079,
+    "unique_kids": 11084,
     "conflicts": 0
   },
   "channels": {
@@ -95,7 +95,7 @@
     },
     "asia-drama": {
       "file": "channels/asia-drama.json",
-      "slots": 150,
+      "slots": 151,
       "programs": 110,
       "live_vod_keys": 59,
       "unique_kids": 269
@@ -165,7 +165,7 @@
     },
     "chinese-drama": {
       "file": "channels/chinese-drama.json",
-      "slots": 118,
+      "slots": 119,
       "programs": 117,
       "live_vod_keys": 63,
       "unique_kids": 307
@@ -193,7 +193,7 @@
     },
     "drama-2": {
       "file": "channels/drama-2.json",
-      "slots": 164,
+      "slots": 165,
       "programs": 25,
       "live_vod_keys": 17,
       "unique_kids": 66
@@ -277,7 +277,7 @@
     },
     "k-world": {
       "file": "channels/k-world.json",
-      "slots": 147,
+      "slots": 148,
       "programs": 66,
       "live_vod_keys": 42,
       "unique_kids": 185
@@ -298,10 +298,10 @@
     },
     "lovecomedy-anime": {
       "file": "channels/lovecomedy-anime.json",
-      "slots": 48,
+      "slots": 49,
       "programs": 79,
-      "live_vod_keys": 54,
-      "unique_kids": 219
+      "live_vod_keys": 59,
+      "unique_kids": 224
     },
     "mahjong": {
       "file": "channels/mahjong.json",
@@ -389,7 +389,7 @@
     },
     "shinchan": {
       "file": "channels/shinchan.json",
-      "slots": 25,
+      "slots": 26,
       "programs": 0,
       "live_vod_keys": 46,
       "unique_kids": 46
@@ -1302,6 +1302,7 @@
     "9B9iwEUthuJ5Z9": "asia-drama",
     "9B9jbS1G1W3rAs": "asia-drama",
     "9B9jbjb6yLfBQ3": "asia-drama",
+    "9B9jc3AwwBGWdD": "asia-drama",
     "9B9kGEhKEn2HEw": "asia-drama",
     "9B9kGYHACcdcU7": "asia-drama",
     "9HhvCNQzQqHYzT": "asia-drama",
@@ -2084,6 +2085,7 @@
     "9B9jdG1Ri1nAzj": "chinese-drama",
     "9B9jdZbGfrPWDu": "chinese-drama",
     "9B9jdsB7dgzqT5": "chinese-drama",
+    "9B9jeAkxbXcAgF": "chinese-drama",
     "9HhvC4cj5oiNhu": "chinese-drama",
     "9HhvC54v1Hm7ef": "chinese-drama",
     "9HhvCNeky8NSsq": "chinese-drama",
@@ -2531,6 +2533,7 @@
     "AFJf439mxZseab": "drama-2",
     "AFJf4LjcvQUyom": "drama-2",
     "AFJf4wuJr5heG7": "drama-2",
+    "AFJfjkbN5Mg5LB": "drama-2",
     "8conLsRqAApJYF": "drama-4",
     "8conLsSL3Lto4s": "drama-4",
     "8conMB1g81RdmR": "drama-4",
@@ -2979,6 +2982,7 @@
     "8g5Wx7acC9Ms1y": "k-world",
     "8g5WxRKSjGLVtT": "k-world",
     "8g5WxieUL97NGP": "k-world",
+    "8g5Wy2pBrWeJ79": "k-world",
     "8g5WydPVzxCL7q": "k-world",
     "8g5WywCCG2Jzoy": "k-world",
     "8g5WywKESxx6LP": "k-world",
@@ -3169,6 +3173,7 @@
     "8conMBaUHxNC39": "lovecomedy-anime",
     "8conMVAKFnyXGK": "lovecomedy-anime",
     "8coo1zGXXELd7D": "lovecomedy-anime",
+    "8coo2HrNV4wxLP": "lovecomedy-anime",
     "8frxyqoHCjU8wH": "lovecomedy-anime",
     "8frxz9P8Aa5UAT": "lovecomedy-anime",
     "8fry1Mi18kSJYX": "lovecomedy-anime",
@@ -3622,6 +3627,7 @@
     "9B9iEvh6R1kebZ": "rizin",
     "9xmeirHAy9uaGP": "rizin",
     "9xmejkUqW6JvJT": "rizin",
+    "9xmehLTVq9xmju": "shinchan",
     "9xmehLptypa7Sf": "shinchan",
     "9xmeir4Hmq5a4F": "shinchan",
     "9xmeir6FGjpbbm": "shinchan",
