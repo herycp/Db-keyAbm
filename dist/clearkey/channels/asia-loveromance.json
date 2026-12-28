@@ -1,10 +1,10 @@
 {
   "channel_id": "asia-loveromance",
-  "updated_at_utc": "2026-12-28T10:42:26.949442+00:00",
+  "updated_at_utc": "2026-12-28T10:52:39.511253+00:00",
   "total_slots": 91,
   "total_programs": 70,
-  "total_live_vod_keys": 99,
-  "total_unique_kids": 272,
+  "total_live_vod_keys": 102,
+  "total_unique_kids": 275,
   "slots": {
     "8cZ1xTXbiAdLP9": {
       "slot_id": "8cZ1xTXbiAdLP9",
@@ -2676,6 +2676,11 @@
       "kty": "oct"
     },
     {
+      "kid": "0Xw1g3ZMQf-yMEiyH5P01w",
+      "k": "RfgcZbwITKqufLrPUqdI_w",
+      "kty": "oct"
+    },
+    {
       "kid": "1EPlnVZYQaG19gZleAPWyA",
       "k": "T4mrhwfoR3OdKjXPnt9t6A",
       "kty": "oct"
@@ -2711,6 +2716,11 @@
       "kty": "oct"
     },
     {
+      "kid": "5_CPgvASSse4slK85-IdIA",
+      "k": "cfMnSbavRP6iXCKpUMlymQ",
+      "kty": "oct"
+    },
+    {
       "kid": "5wypHnxcQdehNf2WkUV7Wg",
       "k": "gGDVXAeNSeGpCZzevGlfjQ",
       "kty": "oct"
@@ -2728,6 +2738,11 @@
     {
       "kid": "73dXpI4GSo6tbmKHHPQgJQ",
       "k": "9F6hKIQjSuyaLoQW6-CIsg",
+      "kty": "oct"
+    },
+    {
+      "kid": "819UNNdKR-CltEmH3EoRwQ",
+      "k": "7NudMin-SmOooiMiXPRtUw",
       "kty": "oct"
     },
     {
@@ -3168,6 +3183,7 @@
   ],
   "kid_index": {
     "-_cPI3TTSLyb01R7rEEapA": "VhwlcRAsRD2LL2Urq8mVNg",
+    "0Xw1g3ZMQf-yMEiyH5P01w": "RfgcZbwITKqufLrPUqdI_w",
     "1EPlnVZYQaG19gZleAPWyA": "T4mrhwfoR3OdKjXPnt9t6A",
     "1QMEsrVVSs2S5lbv0Fxykg": "DLgsfXtjQbOqJnk6ak4LHQ",
     "1ZB_QcZFS4qSV9RPq13hZg": "90dAog8CTQCJzgEUYGinzg",
@@ -3175,10 +3191,12 @@
     "3cmkcz8wSwScs81Vxks5Gw": "tiLSdK_aRh-1N00NjNTkgA",
     "4me6wZ8AT2OLUs8nCPXCyA": "FehxuRDmTSyo5lVXvmlmEQ",
     "5KXCWDACSp-8HJG577WH8g": "LM49jvl5R3aj1hCD-p2Bsw",
+    "5_CPgvASSse4slK85-IdIA": "cfMnSbavRP6iXCKpUMlymQ",
     "5wypHnxcQdehNf2WkUV7Wg": "gGDVXAeNSeGpCZzevGlfjQ",
     "6nBIhUHRRr2cdcx-ulZTcw": "Cjpif4b9Rx2ya_KH0DM6Fw",
     "6yhyBCEYSsGs8Y_9Ru868A": "C1_gwZujREu6JUQm_3b5DQ",
     "73dXpI4GSo6tbmKHHPQgJQ": "9F6hKIQjSuyaLoQW6-CIsg",
+    "819UNNdKR-CltEmH3EoRwQ": "7NudMin-SmOooiMiXPRtUw",
     "9Ic7CB5kTcCQunEGoa0xiw": "oOzeyLOTQIiJoMmWNUnsUQ",
     "AuxTC9jwTFC3CurUlNyZvg": "BdzqG12rQX2WtcHXTpia2A",
     "B1fDpLdAQqWwtS5VOaNumQ": "puKsxqiNShuVpnEY6y6KYA",
