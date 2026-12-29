@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T05:12:34.102364+00:00",
+  "updated_at_utc": "2026-12-29T05:22:38.776950+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3431,
   "total_programs_indexed": 4467,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11445,
+    "unique_kids": 11456,
     "conflicts": 0
   },
   "channels": {
@@ -153,8 +153,8 @@
       "file": "channels/bungosd.json",
       "slots": 7,
       "programs": 0,
-      "live_vod_keys": 25,
-      "unique_kids": 50
+      "live_vod_keys": 36,
+      "unique_kids": 61
     },
     "chibimaruko": {
       "file": "channels/chibimaruko.json",
