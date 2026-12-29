@@ -1,7 +1,7 @@
 {
   "channel_id": "abema-anime-2",
-  "updated_at_utc": "2026-12-29T03:52:25.564158+00:00",
-  "total_slots": 34,
+  "updated_at_utc": "2026-12-29T04:03:01.270239+00:00",
+  "total_slots": 35,
   "total_programs": 171,
   "total_live_vod_keys": 93,
   "total_unique_kids": 336,
@@ -262,6 +262,66 @@
         {
           "kid": "vORDvneqTTy64Cya-GlECQ",
           "k": "DZ2YRX-PRH-3CRtrHIfyEw",
+          "kty": "oct"
+        }
+      ]
+    },
+    "8coogV2opaq1PM": {
+      "slot_id": "8coogV2opaq1PM",
+      "keys": [
+        {
+          "kid": "AYHaybeaQ7y0MuxnizDyuw",
+          "k": "tW90P2KjQTGA5kP-u88UNg",
+          "kty": "oct"
+        },
+        {
+          "kid": "G-jedC_JQBaYQfYSks5TfA",
+          "k": "XQ6MdbNqSEu294aY9tLVPA",
+          "kty": "oct"
+        },
+        {
+          "kid": "KgxfptAzRJS7X58o3Ioorg",
+          "k": "VwhPJn-6QtysEs6Ch25UpA",
+          "kty": "oct"
+        },
+        {
+          "kid": "MtX7o7TaQV2hs1uMkpLEjg",
+          "k": "rhza5deSQRe3CQZLzZTf7g",
+          "kty": "oct"
+        },
+        {
+          "kid": "RDJ9RjP2QviirTlATg8e3Q",
+          "k": "LYiqNKt9SSWP10A9CudAxA",
+          "kty": "oct"
+        },
+        {
+          "kid": "Tnk9uTNNQriY7t87iRQpVA",
+          "k": "zAjhgL62STe3b53XKoaRfQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "_0qfDXt9R-uDgvw5zmUzjA",
+          "k": "6Ybi7QnkTh63xa0EJ7PBfw",
+          "kty": "oct"
+        },
+        {
+          "kid": "mqVjfVHbQoyhy3IoMzbrrA",
+          "k": "6MR0FmTqTwqsKA-BF3_dtA",
+          "kty": "oct"
+        },
+        {
+          "kid": "vAINTTPOTgyGMRSc2YXUOA",
+          "k": "CQWQNEMZSL6rJGgrAMNXpw",
+          "kty": "oct"
+        },
+        {
+          "kid": "vDExCUfoTg6mn2V-3st2IQ",
+          "k": "krLCYzRkTyWKS1IulMlQbQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "wAfHA-zMRMGgmNrzNgTrLg",
+          "k": "Rdf7byHOTf2uZix5uDOZfA",
           "kty": "oct"
         }
       ]
