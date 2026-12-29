@@ -1,8 +1,8 @@
 {
   "channel_id": "boatrace",
-  "updated_at_utc": "2026-12-29T13:52:24.993800+00:00",
+  "updated_at_utc": "2026-12-29T14:02:29.472447+00:00",
   "total_slots": 5,
-  "total_programs": 9,
+  "total_programs": 21,
   "total_live_vod_keys": 37,
   "total_unique_kids": 43,
   "slots": {
@@ -166,6 +166,138 @@
         }
       ],
       "last_slot_end": 1798376580
+    },
+    "221-307_s1_p500": {
+      "program_id": "221-307_s1_p500",
+      "keys": [
+        {
+          "kid": "mnIN92cRQ_yhFi1l4XXQ0g",
+          "k": "sK0bAe6yQCqASb7CuoCt-g",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798461660
+    },
+    "221-307_s1_p510": {
+      "program_id": "221-307_s1_p510",
+      "keys": [
+        {
+          "kid": "CADz1RE_TfeQ8FuISvN7dQ",
+          "k": "lk1d_Z0WS_Wffe3N7Mgi9A",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798440000
+    },
+    "221-332_s1_p1": {
+      "program_id": "221-332_s1_p1",
+      "keys": [
+        {
+          "kid": "6NFzqq_vSRupfa-BqHYANA",
+          "k": "cTwdcVdEQgOaPRW4ZTTELg",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798441200
+    },
+    "221-316_s1_p46": {
+      "program_id": "221-316_s1_p46",
+      "keys": [
+        {
+          "kid": "8RSNwCTwRLOY7UjLmeuxVw",
+          "k": "fbdmnQ9hQKORoMXZRCXY7Q",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798459260
+    },
+    "221-316_s1_p40": {
+      "program_id": "221-316_s1_p40",
+      "keys": [
+        {
+          "kid": "JGh5IqXyQs-onFeEguWlMA",
+          "k": "Srcc5_CpQBO7nlt3N3XeaQ",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798450140
+    },
+    "221-316_s1_p41": {
+      "program_id": "221-316_s1_p41",
+      "keys": [
+        {
+          "kid": "vgKMep9mQ9KikDKsyrD8mA",
+          "k": "3xaLVzb5QVi9ZL35G_FzsQ",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798451940
+    },
+    "221-316_s1_p42": {
+      "program_id": "221-316_s1_p42",
+      "keys": [
+        {
+          "kid": "sHwNInMoSKGXF2abcN-pPg",
+          "k": "GQ94qGq8SnSRGLg2JHQu3w",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798453800
+    },
+    "221-316_s1_p39": {
+      "program_id": "221-316_s1_p39",
+      "keys": [
+        {
+          "kid": "9TF-GWtuSbmxdI7Un4srZA",
+          "k": "esmz4AGNSWCMrhgkn_K7cg",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798455600
+    },
+    "221-316_s1_p45": {
+      "program_id": "221-316_s1_p45",
+      "keys": [
+        {
+          "kid": "Bbvv-ngoQxOgQh9hZxwT4A",
+          "k": "1Ar2gJnMROimdwHuDW6eyg",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798457400
+    },
+    "221-311_s1_p130": {
+      "program_id": "221-311_s1_p130",
+      "keys": [
+        {
+          "kid": "sCDRCyqVRci-HTuUTVCmuQ",
+          "k": "Gb4ECsL6TQm5k0rfDVLqFw",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798463100
+    },
+    "221-314_s1_p1": {
+      "program_id": "221-314_s1_p1",
+      "keys": [
+        {
+          "kid": "hhwWUULXQYO1o4ip44eHPA",
+          "k": "7kx2nsW0R7m6hFnfECVTrw",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798465200
+    },
+    "221-311_s1_p110": {
+      "program_id": "221-311_s1_p110",
+      "keys": [
+        {
+          "kid": "1RUD0KW8QbGNffnxARlXAA",
+          "k": "z_BaxhieSEeOo369JrrW1A",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798466400
     }
   },
   "live_vod_keys": [
