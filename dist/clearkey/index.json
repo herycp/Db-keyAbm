@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T02:42:22.882919+00:00",
+  "updated_at_utc": "2026-12-29T02:52:32.919343+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3396,
   "total_programs_indexed": 4467,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11341,
+    "unique_kids": 11343,
     "conflicts": 0
   },
   "channels": {
@@ -97,8 +97,8 @@
       "file": "channels/asia-drama.json",
       "slots": 154,
       "programs": 110,
-      "live_vod_keys": 62,
-      "unique_kids": 271
+      "live_vod_keys": 63,
+      "unique_kids": 272
     },
     "asia-drama-2": {
       "file": "channels/asia-drama-2.json",
@@ -188,8 +188,8 @@
       "file": "channels/doraemon.json",
       "slots": 0,
       "programs": 0,
-      "live_vod_keys": 1,
-      "unique_kids": 1
+      "live_vod_keys": 2,
+      "unique_kids": 2
     },
     "drama": {
       "file": "channels/drama.json",
