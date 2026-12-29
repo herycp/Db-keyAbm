@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T05:22:38.776950+00:00",
+  "updated_at_utc": "2026-12-29T05:32:32.873049+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 3431,
+  "total_slots_indexed": 3436,
   "total_programs_indexed": 4467,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11456,
+    "unique_kids": 11461,
     "conflicts": 0
   },
   "channels": {
@@ -95,7 +95,7 @@
     },
     "asia-drama": {
       "file": "channels/asia-drama.json",
-      "slots": 156,
+      "slots": 157,
       "programs": 110,
       "live_vod_keys": 65,
       "unique_kids": 274
@@ -104,15 +104,15 @@
       "file": "channels/asia-drama-2.json",
       "slots": 147,
       "programs": 122,
-      "live_vod_keys": 81,
-      "unique_kids": 338
+      "live_vod_keys": 83,
+      "unique_kids": 340
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
       "slots": 111,
       "programs": 89,
-      "live_vod_keys": 54,
-      "unique_kids": 248
+      "live_vod_keys": 55,
+      "unique_kids": 249
     },
     "asia-historical": {
       "file": "channels/asia-historical.json",
@@ -151,7 +151,7 @@
     },
     "bungosd": {
       "file": "channels/bungosd.json",
-      "slots": 7,
+      "slots": 8,
       "programs": 0,
       "live_vod_keys": 36,
       "unique_kids": 61
@@ -188,19 +188,19 @@
       "file": "channels/doraemon.json",
       "slots": 2,
       "programs": 0,
-      "live_vod_keys": 4,
-      "unique_kids": 5
+      "live_vod_keys": 5,
+      "unique_kids": 6
     },
     "drama": {
       "file": "channels/drama.json",
-      "slots": 120,
+      "slots": 121,
       "programs": 45,
       "live_vod_keys": 33,
       "unique_kids": 107
     },
     "drama-2": {
       "file": "channels/drama-2.json",
-      "slots": 168,
+      "slots": 169,
       "programs": 25,
       "live_vod_keys": 21,
       "unique_kids": 70
@@ -284,7 +284,7 @@
     },
     "k-world": {
       "file": "channels/k-world.json",
-      "slots": 153,
+      "slots": 154,
       "programs": 66,
       "live_vod_keys": 50,
       "unique_kids": 190
@@ -440,8 +440,8 @@
       "file": "channels/world-sports.json",
       "slots": 4,
       "programs": 37,
-      "live_vod_keys": 28,
-      "unique_kids": 55
+      "live_vod_keys": 29,
+      "unique_kids": 56
     }
   },
   "slot_to_channel": {
@@ -1331,6 +1331,7 @@
     "9B9jbjb6yLfBQ3": "asia-drama",
     "9B9jc3AwwBGWdD": "asia-drama",
     "9B9jcLknu1sqrP": "asia-drama",
+    "9B9jceLdrrVB5Z": "asia-drama",
     "9B9kGEhKEn2HEw": "asia-drama",
     "9B9kGYHACcdcU7": "asia-drama",
     "9HhvCNQzQqHYzT": "asia-drama",
@@ -2048,6 +2049,7 @@
     "9HhvEoZ7WXh21V": "bungosd",
     "9HhvFQLPqvxNrB": "bungosd",
     "9HhvG1CetXTppo": "bungosd",
+    "9LvhV7PGfyLrYX": "bungosd",
     "9LvhWcoc5zqKmq": "bungosd",
     "9LvhXXuZ36JexX": "bungosd",
     "8cZkmyq5ZoDtTq": "chibimaruko",
@@ -2427,6 +2429,7 @@
     "9QBhxqrTWQ7LX9": "drama",
     "9QBhy9SJUEifkK": "drama",
     "9QBhyT29S5KzyV": "drama",
+    "9QBiZhy36xExAb": "drama",
     "9QBid3Npozs78s": "drama",
     "9QBidx8MhWh6pP": "drama",
     "8cZkmyvcYT1P8K": "drama-2",
@@ -2596,6 +2599,7 @@
     "AFJf4LjcvQUyom": "drama-2",
     "AFJf4wuJr5heG7": "drama-2",
     "AFJffWS3UoDvgP": "drama-2",
+    "AFJfg7bjQUSb8j": "drama-2",
     "AFJfjkbN5Mg5LB": "drama-2",
     "8conLsRqAApJYF": "drama-4",
     "8conLsSL3Lto4s": "drama-4",
@@ -3131,6 +3135,7 @@
     "9QBhJM48dDGoCs": "k-world",
     "9QBhJePaPAnwHq": "k-world",
     "9xmehKyQakXshh": "k-world",
+    "9xmehL2YE2LFRq": "k-world",
     "9xmehLEb1BGxUo": "k-world",
     "9xmehe7CdztiZu": "k-world",
     "9xmehwW4AJgFTV": "k-world",
