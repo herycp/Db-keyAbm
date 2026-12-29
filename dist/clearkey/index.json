@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T13:12:45.061975+00:00",
+  "updated_at_utc": "2026-12-29T13:22:24.627750+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3556,
   "total_programs_indexed": 4467,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11763,
+    "unique_kids": 11817,
     "conflicts": 0
   },
   "channels": {
@@ -34,8 +34,8 @@
       "file": "channels/abema-anime.json",
       "slots": 120,
       "programs": 169,
-      "live_vod_keys": 124,
-      "unique_kids": 406
+      "live_vod_keys": 125,
+      "unique_kids": 407
     },
     "abema-anime-2": {
       "file": "channels/abema-anime-2.json",
@@ -48,8 +48,8 @@
       "file": "channels/abema-anime-3.json",
       "slots": 50,
       "programs": 208,
-      "live_vod_keys": 145,
-      "unique_kids": 469
+      "live_vod_keys": 197,
+      "unique_kids": 520
     },
     "abema-news": {
       "file": "channels/abema-news.json",
@@ -125,8 +125,8 @@
       "file": "channels/asia-love-comedy.json",
       "slots": 93,
       "programs": 102,
-      "live_vod_keys": 79,
-      "unique_kids": 304
+      "live_vod_keys": 80,
+      "unique_kids": 305
     },
     "asia-loveromance": {
       "file": "channels/asia-loveromance.json",
@@ -370,8 +370,8 @@
       "file": "channels/pokemon-1.json",
       "slots": 63,
       "programs": 49,
-      "live_vod_keys": 41,
-      "unique_kids": 149
+      "live_vod_keys": 42,
+      "unique_kids": 150
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
