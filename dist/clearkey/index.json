@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T17:52:21.832927+00:00",
+  "updated_at_utc": "2026-12-29T18:02:26.172554+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 3617,
+  "total_slots_indexed": 3620,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11914,
+    "unique_kids": 11920,
     "conflicts": 0
   },
   "channels": {
@@ -76,8 +76,8 @@
       "file": "channels/anime-live2.json",
       "slots": 36,
       "programs": 192,
-      "live_vod_keys": 82,
-      "unique_kids": 428
+      "live_vod_keys": 86,
+      "unique_kids": 432
     },
     "anime-live3": {
       "file": "channels/anime-live3.json",
@@ -116,7 +116,7 @@
     },
     "asia-historical": {
       "file": "channels/asia-historical.json",
-      "slots": 110,
+      "slots": 111,
       "programs": 106,
       "live_vod_keys": 43,
       "unique_kids": 256
@@ -132,8 +132,8 @@
       "file": "channels/asia-loveromance.json",
       "slots": 102,
       "programs": 145,
-      "live_vod_keys": 57,
-      "unique_kids": 304
+      "live_vod_keys": 58,
+      "unique_kids": 305
     },
     "atashinchi": {
       "file": "channels/atashinchi.json",
@@ -284,9 +284,9 @@
     },
     "k-world": {
       "file": "channels/k-world.json",
-      "slots": 160,
+      "slots": 161,
       "programs": 88,
-      "live_vod_keys": 47,
+      "live_vod_keys": 48,
       "unique_kids": 199
     },
     "keirin-auto": {
@@ -382,10 +382,10 @@
     },
     "poker": {
       "file": "channels/poker.json",
-      "slots": 49,
+      "slots": 50,
       "programs": 16,
-      "live_vod_keys": 33,
-      "unique_kids": 47
+      "live_vod_keys": 34,
+      "unique_kids": 48
     },
     "rizin": {
       "file": "channels/rizin.json",
@@ -1792,6 +1792,7 @@
     "8v6NPW3UtLGcko": "asia-historical",
     "8v6NPodKrAswyy": "asia-historical",
     "8v6P3hZrBw2PNX": "asia-historical",
+    "8xENgTNuo9pMqy": "asia-historical",
     "9HhvC4u8HdWLNB": "asia-historical",
     "9HhvC4zRcYwNKy": "asia-historical",
     "9HhvCNUyFU7fbM": "asia-historical",
@@ -3331,6 +3332,7 @@
     "AkdcjFWEA2B66j": "k-world",
     "AkdcjriJsy7wXm": "k-world",
     "AkdckARcdEmL79": "k-world",
+    "AkdckTQ9YF6q8b": "k-world",
     "Akdcm4poxvDBzX": "k-world",
     "EoYHKNCJCcf4fy": "k-world",
     "EoYHKyhnCSxH7V": "k-world",
@@ -3883,6 +3885,7 @@
     "8j5kLD1zVApxoq": "poker",
     "8j5kLWzFNuz65V": "poker",
     "8v6M4CXvCsEEXR": "poker",
+    "8xENdjdVkaLiL7": "poker",
     "9B9iFDdVX1Gs4s": "poker",
     "9B9iFDxQ2gx6Zd": "poker",
     "9B9iFEJM8N33FD": "poker",
