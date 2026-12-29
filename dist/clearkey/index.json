@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T01:02:33.920290+00:00",
+  "updated_at_utc": "2026-12-29T01:12:24.177147+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3367,
   "total_programs_indexed": 4467,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11314,
+    "unique_kids": 11315,
     "conflicts": 0
   },
   "channels": {
@@ -97,7 +97,7 @@
       "file": "channels/asia-drama.json",
       "slots": 153,
       "programs": 110,
-      "live_vod_keys": 61,
+      "live_vod_keys": 62,
       "unique_kids": 271
     },
     "asia-drama-2": {
@@ -314,8 +314,8 @@
       "file": "channels/mahjong.json",
       "slots": 3,
       "programs": 62,
-      "live_vod_keys": 79,
-      "unique_kids": 135
+      "live_vod_keys": 80,
+      "unique_kids": 136
     },
     "mahjong-2": {
       "file": "channels/mahjong-2.json",
