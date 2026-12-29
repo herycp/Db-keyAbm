@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T15:22:26.001120+00:00",
+  "updated_at_utc": "2026-12-29T15:32:30.522157+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 3585,
+  "total_slots_indexed": 3589,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11866,
+    "unique_kids": 11867,
     "conflicts": 0
   },
   "channels": {
@@ -60,7 +60,7 @@
     },
     "abema-special": {
       "file": "channels/abema-special.json",
-      "slots": 77,
+      "slots": 78,
       "programs": 64,
       "live_vod_keys": 46,
       "unique_kids": 134
@@ -102,14 +102,14 @@
     },
     "asia-drama-2": {
       "file": "channels/asia-drama-2.json",
-      "slots": 154,
+      "slots": 155,
       "programs": 155,
       "live_vod_keys": 67,
       "unique_kids": 350
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
-      "slots": 116,
+      "slots": 117,
       "programs": 112,
       "live_vod_keys": 43,
       "unique_kids": 258
@@ -130,7 +130,7 @@
     },
     "asia-loveromance": {
       "file": "channels/asia-loveromance.json",
-      "slots": 100,
+      "slots": 101,
       "programs": 145,
       "live_vod_keys": 56,
       "unique_kids": 303
@@ -286,8 +286,8 @@
       "file": "channels/k-world.json",
       "slots": 159,
       "programs": 88,
-      "live_vod_keys": 45,
-      "unique_kids": 198
+      "live_vod_keys": 46,
+      "unique_kids": 199
     },
     "keirin-auto": {
       "file": "channels/keirin-auto.json",
@@ -1104,6 +1104,7 @@
     "B9BpYgTh3bbU3H": "abema-special",
     "B9BpYyd911UMgb": "abema-special",
     "CHWBFEcwL54TpT": "abema-special",
+    "CHWBGk4GxcqEg7": "abema-special",
     "CtNHNyE9WDGqxK": "abema-special",
     "CtNHQBY2i3UhH9": "abema-special",
     "EoYHK4kwUy36oq": "abema-special",
@@ -1542,6 +1543,7 @@
     "9B9izGEapfrS6s": "asia-drama-2",
     "9B9izH59dwcBrf": "asia-drama-2",
     "9B9jaXBUVYmPHy": "asia-drama-2",
+    "9B9jaY23JpX93m": "asia-drama-2",
     "9B9jb8MARDz3kK": "asia-drama-2",
     "9B9jbjWrLuCiCf": "asia-drama-2",
     "9B9jemLo67DXwm": "asia-drama-2",
@@ -1664,6 +1666,7 @@
     "9B9iJrxgee9KCB": "asia-drama-4",
     "9B9iK9zSvC4iAj": "asia-drama-4",
     "9B9iKAYXcUkeRM": "asia-drama-4",
+    "9B9iKU8NaKMyeX": "asia-drama-4",
     "9B9ixkuCzQHkaj": "asia-drama-4",
     "9B9iy4V3xEu5ou": "asia-drama-4",
     "9B9iyN4tv5WR35": "asia-drama-4",
@@ -1982,6 +1985,7 @@
     "9B9jb8yWbr4HHR": "asia-loveromance",
     "9B9jbSZMZgfcWb": "asia-loveromance",
     "9B9kFwfZq82iMV": "asia-loveromance",
+    "9B9kGFFQnxe3af": "asia-loveromance",
     "9HhvCNCNKToD3D": "asia-loveromance",
     "9HhvCfnDHJQYGP": "asia-loveromance",
     "9HhvCyN4F91sVZ": "asia-loveromance",
