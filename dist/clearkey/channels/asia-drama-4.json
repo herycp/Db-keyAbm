@@ -1,7 +1,7 @@
 {
   "channel_id": "asia-drama-4",
-  "updated_at_utc": "2026-12-29T22:22:24.723241+00:00",
-  "total_slots": 119,
+  "updated_at_utc": "2026-12-29T22:32:30.655478+00:00",
+  "total_slots": 120,
   "total_programs": 112,
   "total_live_vod_keys": 53,
   "total_unique_kids": 268,
@@ -582,6 +582,41 @@
         {
           "kid": "kVymzI4kRAuOz34yCqnBIA",
           "k": "3CBZewmzQRWDL4y9tHFeJw",
+          "kty": "oct"
+        }
+      ]
+    },
+    "8xENfFrgrMkBpT": {
+      "slot_id": "8xENfFrgrMkBpT",
+      "keys": [
+        {
+          "kid": "1Q6w03PoQZOactSRd2ZTZQ",
+          "k": "L9a1VXHqR2qs8VptV6JZzg",
+          "kty": "oct"
+        },
+        {
+          "kid": "FMamSFlcT4WxiX2wdAci-w",
+          "k": "3aa66kEbTMSbu6XQgAak0Q",
+          "kty": "oct"
+        },
+        {
+          "kid": "GIAd5oBuR9OXiNNdQlQWVw",
+          "k": "SMbipb9FSRWgCEbZn6WxIg",
+          "kty": "oct"
+        },
+        {
+          "kid": "RZieoSqPTxa9mdDUqy6C6w",
+          "k": "gHWqVJv0RXSGLeAwcwNSTw",
+          "kty": "oct"
+        },
+        {
+          "kid": "Y-QXgd55T5qEWIW7TuxT-g",
+          "k": "ePqKkgSVSA6-I6HOnl77sQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "v7stqj7oS1KV9K7pUvsiFA",
+          "k": "o0qI365STGqL008XJdIdeQ",
           "kty": "oct"
         }
       ]
