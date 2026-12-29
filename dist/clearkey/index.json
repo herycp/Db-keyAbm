@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T16:52:29.478841+00:00",
+  "updated_at_utc": "2026-12-29T17:02:28.819609+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 3604,
+  "total_slots_indexed": 3613,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11901,
+    "unique_kids": 11906,
     "conflicts": 0
   },
   "channels": {
@@ -34,7 +34,7 @@
       "file": "channels/abema-anime.json",
       "slots": 122,
       "programs": 218,
-      "live_vod_keys": 90,
+      "live_vod_keys": 102,
       "unique_kids": 409
     },
     "abema-anime-2": {
@@ -95,7 +95,7 @@
     },
     "asia-drama": {
       "file": "channels/asia-drama.json",
-      "slots": 162,
+      "slots": 163,
       "programs": 134,
       "live_vod_keys": 50,
       "unique_kids": 284
@@ -104,7 +104,7 @@
       "file": "channels/asia-drama-2.json",
       "slots": 156,
       "programs": 155,
-      "live_vod_keys": 70,
+      "live_vod_keys": 74,
       "unique_kids": 352
     },
     "asia-drama-4": {
@@ -123,14 +123,14 @@
     },
     "asia-love-comedy": {
       "file": "channels/asia-love-comedy.json",
-      "slots": 96,
+      "slots": 97,
       "programs": 134,
-      "live_vod_keys": 60,
-      "unique_kids": 307
+      "live_vod_keys": 65,
+      "unique_kids": 312
     },
     "asia-loveromance": {
       "file": "channels/asia-loveromance.json",
-      "slots": 101,
+      "slots": 102,
       "programs": 145,
       "live_vod_keys": 57,
       "unique_kids": 304
@@ -165,14 +165,14 @@
     },
     "chinese-drama": {
       "file": "channels/chinese-drama.json",
-      "slots": 127,
+      "slots": 128,
       "programs": 144,
       "live_vod_keys": 56,
       "unique_kids": 328
     },
     "conan": {
       "file": "channels/conan.json",
-      "slots": 55,
+      "slots": 56,
       "programs": 53,
       "live_vod_keys": 35,
       "unique_kids": 145
@@ -207,7 +207,7 @@
     },
     "drama-4": {
       "file": "channels/drama-4.json",
-      "slots": 120,
+      "slots": 121,
       "programs": 32,
       "live_vod_keys": 15,
       "unique_kids": 49
@@ -237,14 +237,14 @@
       "file": "channels/fighting-sports.json",
       "slots": 4,
       "programs": 35,
-      "live_vod_keys": 14,
+      "live_vod_keys": 15,
       "unique_kids": 42
     },
     "fishing": {
       "file": "channels/fishing.json",
       "slots": 0,
       "programs": 58,
-      "live_vod_keys": 35,
+      "live_vod_keys": 38,
       "unique_kids": 71
     },
     "hiphop": {
@@ -277,7 +277,7 @@
     },
     "isekai-anime-4": {
       "file": "channels/isekai-anime-4.json",
-      "slots": 14,
+      "slots": 15,
       "programs": 73,
       "live_vod_keys": 29,
       "unique_kids": 169
@@ -286,7 +286,7 @@
       "file": "channels/k-world.json",
       "slots": 160,
       "programs": 88,
-      "live_vod_keys": 46,
+      "live_vod_keys": 47,
       "unique_kids": 199
     },
     "keirin-auto": {
@@ -326,7 +326,7 @@
     },
     "monogatari": {
       "file": "channels/monogatari.json",
-      "slots": 21,
+      "slots": 22,
       "programs": 66,
       "live_vod_keys": 56,
       "unique_kids": 102
@@ -340,7 +340,7 @@
     },
     "news-plus": {
       "file": "channels/news-plus.json",
-      "slots": 290,
+      "slots": 291,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -349,7 +349,7 @@
       "file": "channels/njpw.json",
       "slots": 2,
       "programs": 152,
-      "live_vod_keys": 75,
+      "live_vod_keys": 76,
       "unique_kids": 197
     },
     "noah": {
@@ -440,7 +440,7 @@
       "file": "channels/world-sports.json",
       "slots": 4,
       "programs": 46,
-      "live_vod_keys": 25,
+      "live_vod_keys": 26,
       "unique_kids": 57
     }
   },
@@ -1361,6 +1361,7 @@
     "9B9ivvu3k4gkKy": "asia-drama",
     "9B9iwEUthuJ5Z9": "asia-drama",
     "9B9iwY4jfjuQnK": "asia-drama",
+    "9B9jb9GEJVkXgT": "asia-drama",
     "9B9jbS1G1W3rAs": "asia-drama",
     "9B9jbjb6yLfBQ3": "asia-drama",
     "9B9jc3AwwBGWdD": "asia-drama",
@@ -1889,6 +1890,7 @@
     "9B9iH3r21iKJsh": "asia-love-comedy",
     "9B9iHMRryYve6s": "asia-love-comedy",
     "9B9iHf1hwPXyL3": "asia-love-comedy",
+    "9B9iHxbYuE9JZD": "asia-love-comedy",
     "9B9iJreYhhRx4P": "asia-love-comedy",
     "9B9iKUP7GY5bbM": "asia-love-comedy",
     "9B9iwYxEH9gQib": "asia-love-comedy",
@@ -1990,6 +1992,7 @@
     "9B9jbSZMZgfcWb": "asia-loveromance",
     "9B9kFwfZq82iMV": "asia-loveromance",
     "9B9kGFFQnxe3af": "asia-loveromance",
+    "9B9kw3wU2EcUej": "asia-loveromance",
     "9HhvCNCNKToD3D": "asia-loveromance",
     "9HhvCfnDHJQYGP": "asia-loveromance",
     "9HhvCyN4F91sVZ": "asia-loveromance",
@@ -2199,6 +2202,7 @@
     "9B9iJZNr8yfJY7": "chinese-drama",
     "9B9iJrxh6pGdmH": "chinese-drama",
     "9B9iKAYY4esxzT": "chinese-drama",
+    "9B9iKTsD24rvYF": "chinese-drama",
     "9B9ixTKNUjojvf": "chinese-drama",
     "9B9ixkuDSaR59q": "chinese-drama",
     "9B9iy4V4QR2QP1": "chinese-drama",
@@ -2289,6 +2293,7 @@
     "A5XfmirKHc1M9q": "chinese-drama",
     "8j5kJgYqpbquAf": "conan",
     "8j5kJz8gnSTEPq": "conan",
+    "8j5kKHiXkH4Zd1": "conan",
     "8j5kyVEu3spLEj": "conan",
     "8j5kynpk1iRfTu": "conan",
     "91MzBWZsRxUgBR": "conan",
@@ -2779,6 +2784,7 @@
     "8cookRPv8cgUdd": "drama-4",
     "AFJezPnMaGEprs": "drama-4",
     "AFJezPoMLcPov7": "drama-4",
+    "AFJezhPCJT199H": "drama-4",
     "AFJezzx3VwTVKD": "drama-4",
     "AFJezzxYP7Xyqq": "drama-4",
     "AFJf1JXtTn4pYP": "drama-4",
@@ -3165,6 +3171,7 @@
     "9LvhUo8yLTg9fm": "isekai-anime-4",
     "9LvhVhs2pZXjkB": "isekai-anime-4",
     "9LvhWKLFwv8Mqh": "isekai-anime-4",
+    "9LvhZ3AxNfRZgj": "isekai-anime-4",
     "ABqrC6T63ZfRUK": "isekai-anime-4",
     "ABqrCQ2w1QGkhV": "isekai-anime-4",
     "ABqrChcmyEt5vf": "isekai-anime-4",
@@ -3435,6 +3442,7 @@
     "9QBhGDqVJvyVBV": "monogatari",
     "9QBhGpAtL1sRHH": "monogatari",
     "AFJezPM1HXVxgo": "monogatari",
+    "AFJezgoBHF9aSK": "monogatari",
     "AFJezh5CbC6huZ": "monogatari",
     "AFJf1Jcv7BaniT": "monogatari",
     "AFJf1cSDuc4sUs": "monogatari",
@@ -3711,6 +3719,7 @@
     "B2fq6X9LddgtAs": "news-plus",
     "B2fq6pTFMupUWB": "news-plus",
     "B2fq6pVEtc8Scf": "news-plus",
+    "B2fq6pdU1iYhKd": "news-plus",
     "B2fq6pfhsRt6Go": "news-plus",
     "B2fq77cCS9cscs": "news-plus",
     "B2fq77gg9dFe5u": "news-plus",

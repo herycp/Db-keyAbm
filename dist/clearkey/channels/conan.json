@@ -1,7 +1,7 @@
 {
   "channel_id": "conan",
-  "updated_at_utc": "2026-12-29T16:52:29.478841+00:00",
-  "total_slots": 55,
+  "updated_at_utc": "2026-12-29T17:02:28.819609+00:00",
+  "total_slots": 56,
   "total_programs": 53,
   "total_live_vod_keys": 35,
   "total_unique_kids": 145,
@@ -63,6 +63,21 @@
     },
     "8j5kJz8gnSTEPq": {
       "slot_id": "8j5kJz8gnSTEPq",
+      "keys": [
+        {
+          "kid": "IVdBDIdyR4qe6OTBCfcw6Q",
+          "k": "Cb4zFsSKQEeo_tL6HOlU5A",
+          "kty": "oct"
+        },
+        {
+          "kid": "pheTfKV-Qnim5EqCXZtIjQ",
+          "k": "eEekLIu7TumkDJaFdkeGAw",
+          "kty": "oct"
+        }
+      ]
+    },
+    "8j5kKHiXkH4Zd1": {
+      "slot_id": "8j5kKHiXkH4Zd1",
       "keys": [
         {
           "kid": "IVdBDIdyR4qe6OTBCfcw6Q",
