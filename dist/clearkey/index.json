@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T14:42:31.016868+00:00",
+  "updated_at_utc": "2026-12-29T14:52:25.390240+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3574,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11840,
+    "unique_kids": 11852,
     "conflicts": 0
   },
   "channels": {
@@ -34,8 +34,8 @@
       "file": "channels/abema-anime.json",
       "slots": 121,
       "programs": 218,
-      "live_vod_keys": 89,
-      "unique_kids": 408
+      "live_vod_keys": 90,
+      "unique_kids": 409
     },
     "abema-anime-2": {
       "file": "channels/abema-anime-2.json",
@@ -97,8 +97,8 @@
       "file": "channels/asia-drama.json",
       "slots": 161,
       "programs": 134,
-      "live_vod_keys": 46,
-      "unique_kids": 281
+      "live_vod_keys": 48,
+      "unique_kids": 283
     },
     "asia-drama-2": {
       "file": "channels/asia-drama-2.json",
@@ -125,7 +125,7 @@
       "file": "channels/asia-love-comedy.json",
       "slots": 94,
       "programs": 134,
-      "live_vod_keys": 60,
+      "live_vod_keys": 59,
       "unique_kids": 306
     },
     "asia-loveromance": {
@@ -139,7 +139,7 @@
       "file": "channels/atashinchi.json",
       "slots": 53,
       "programs": 221,
-      "live_vod_keys": 124,
+      "live_vod_keys": 123,
       "unique_kids": 608
     },
     "boatrace": {
@@ -209,7 +209,7 @@
       "file": "channels/drama-4.json",
       "slots": 119,
       "programs": 32,
-      "live_vod_keys": 16,
+      "live_vod_keys": 15,
       "unique_kids": 49
     },
     "family-anime-1": {
@@ -363,15 +363,15 @@
       "file": "channels/onepiece.json",
       "slots": 0,
       "programs": 65,
-      "live_vod_keys": 33,
-      "unique_kids": 96
+      "live_vod_keys": 41,
+      "unique_kids": 104
     },
     "pokemon-1": {
       "file": "channels/pokemon-1.json",
       "slots": 64,
       "programs": 62,
-      "live_vod_keys": 31,
-      "unique_kids": 152
+      "live_vod_keys": 32,
+      "unique_kids": 153
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
