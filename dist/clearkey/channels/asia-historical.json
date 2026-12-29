@@ -1,10 +1,10 @@
 {
   "channel_id": "asia-historical",
-  "updated_at_utc": "2026-12-29T13:32:51.861421+00:00",
+  "updated_at_utc": "2026-12-29T13:42:27.084741+00:00",
   "total_slots": 109,
   "total_programs": 87,
-  "total_live_vod_keys": 62,
-  "total_unique_kids": 251,
+  "total_live_vod_keys": 65,
+  "total_unique_kids": 254,
   "slots": {
     "8fry13MHiNAQQw": {
       "slot_id": "8fry13MHiNAQQw",
@@ -2873,6 +2873,11 @@
       "kty": "oct"
     },
     {
+      "kid": "7zr6qdGPTUKPqnjGZmqZcA",
+      "k": "TbXVJJWDQNOFmHpk5_4T_w",
+      "kty": "oct"
+    },
+    {
       "kid": "8OPfNQvtRCGIrO7TzVcJ0Q",
       "k": "jBTMgEOfSdqknO0NK7cj_A",
       "kty": "oct"
@@ -2900,6 +2905,11 @@
     {
       "kid": "DtG8l9pgSze_AtIPWV_2Xg",
       "k": "8qaEKjS8SJO563_AWgX2gQ",
+      "kty": "oct"
+    },
+    {
+      "kid": "H6fQp2eXQJi_cVKYUQFL1Q",
+      "k": "sq1DzakURFKvmEj9N3HbQw",
       "kty": "oct"
     },
     {
@@ -3043,6 +3053,11 @@
       "kty": "oct"
     },
     {
+      "kid": "cwDR6CkVS2ymdoWCUHhpig",
+      "k": "lbhAwqtSTe2AEmcWPI_6ew",
+      "kty": "oct"
+    },
+    {
       "kid": "dhFWVx1AR-C2UeyORh6a2g",
       "k": "4p07tU1ETNWc3M_OcdATXA",
       "kty": "oct"
@@ -3160,12 +3175,14 @@
     "4uOovNexTWC8B0MYjW74kg": "k9g5D6ciSKad6jPioptn0Q",
     "55MEZvmiS-iReovcUWt1MA": "sWYnbzfWQE-rHCVITQMdQg",
     "7j2Wxr4cSo2L3F8yoaQ3UA": "Km3MZ2r5T3WCuxWcLofq4A",
+    "7zr6qdGPTUKPqnjGZmqZcA": "TbXVJJWDQNOFmHpk5_4T_w",
     "8OPfNQvtRCGIrO7TzVcJ0Q": "jBTMgEOfSdqknO0NK7cj_A",
     "9Xodey0wRgWdUUgIDuUcUA": "lF7KlMeyRhWPfXOmc5lgKg",
     "9hrr55CFT8yHOxN4il9_kA": "xlG85LALREWtmTC5mN0FCA",
     "ABaOWC4SRjySCvq4_YazXg": "iU3l9tauRDOiy680D3DuDg",
     "DpYBroE7RD2efH39ZVAQgw": "uI6o8aKfRiujTADQx1HPdA",
     "DtG8l9pgSze_AtIPWV_2Xg": "8qaEKjS8SJO563_AWgX2gQ",
+    "H6fQp2eXQJi_cVKYUQFL1Q": "sq1DzakURFKvmEj9N3HbQw",
     "HOAT13LjTDmyC27ThsZBjA": "kTsyvkJhTj2832FwRfCCfg",
     "HSQPQvWTRuG29QFzzUWs5w": "nS-dGwEnSRaV0cZ5_dVO4A",
     "HrRdjA-pTNq_jkgVTjcn_w": "d3h5_eXeSVCAe1GrDRiGEQ",
@@ -3194,6 +3211,7 @@
     "_iaTLsrxReSnvcgafHl27A": "QCvVUmiQTESbmgiivuaiiw",
     "_ogpuDm0SUeREiR4WX7vCw": "OCkMJKqgQ161HL1NrYg5sg",
     "cQzR56y9TFm0Upam_GERLQ": "ZVVOSr9UTVyR639SSv0SQA",
+    "cwDR6CkVS2ymdoWCUHhpig": "lbhAwqtSTe2AEmcWPI_6ew",
     "dhFWVx1AR-C2UeyORh6a2g": "4p07tU1ETNWc3M_OcdATXA",
     "e7oUOMJFSJy1Ahzfd9M_mw": "D9yK8ySFTUarULrTazEtIQ",
     "eRefRCXERUaxfcSVmPrtGw": "N-aoCN_OS9ezhAh32Sm2-A",
