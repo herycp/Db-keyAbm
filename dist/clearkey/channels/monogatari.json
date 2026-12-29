@@ -1,7 +1,7 @@
 {
   "channel_id": "monogatari",
-  "updated_at_utc": "2026-12-29T08:22:45.775047+00:00",
-  "total_slots": 18,
+  "updated_at_utc": "2026-12-29T08:32:40.901971+00:00",
+  "total_slots": 19,
   "total_programs": 47,
   "total_live_vod_keys": 76,
   "total_unique_kids": 102,
@@ -662,6 +662,41 @@
         {
           "kid": "woFqERFDROqWLhdFWgDOvA",
           "k": "pQADM6K1QOuAD3_yCK3vfw",
+          "kty": "oct"
+        }
+      ]
+    },
+    "AFJf2WNDtaMqjm": {
+      "slot_id": "AFJf2WNDtaMqjm",
+      "keys": [
+        {
+          "kid": "Wu7wxr9yQ-SgflwC_06nag",
+          "k": "zH61rN69R9SmmBCQ6p1U8Q",
+          "kty": "oct"
+        },
+        {
+          "kid": "Yuk1WkIPTBqiekZJPYMwog",
+          "k": "3IZa2-6TQ2229d42nltjXg",
+          "kty": "oct"
+        },
+        {
+          "kid": "gSGXMMehSGG0vDzzRTjCZg",
+          "k": "I6tEhHy0THC7tg1xW2NMTg",
+          "kty": "oct"
+        },
+        {
+          "kid": "je1Y0W9fRWilN9ERMskF5Q",
+          "k": "Efmu-tQ6QgeyOezCkhbSEQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "n-jI0ct5QJqln80oLAH2Ig",
+          "k": "RJYEG-F4Qvab8opOze-a0Q",
+          "kty": "oct"
+        },
+        {
+          "kid": "n4hDLXXoQduA-gIpP1JuWA",
+          "k": "K-4r5AS1SO-OjextgIt3Yw",
           "kty": "oct"
         }
       ]
