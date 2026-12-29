@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T12:42:42.914182+00:00",
+  "updated_at_utc": "2026-12-29T12:52:46.803606+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3540,
   "total_programs_indexed": 4467,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11730,
+    "unique_kids": 11758,
     "conflicts": 0
   },
   "channels": {
@@ -69,8 +69,8 @@
       "file": "channels/anime-live.json",
       "slots": 104,
       "programs": 214,
-      "live_vod_keys": 132,
-      "unique_kids": 620
+      "live_vod_keys": 156,
+      "unique_kids": 644
     },
     "anime-live2": {
       "file": "channels/anime-live2.json",
@@ -83,15 +83,15 @@
       "file": "channels/anime-live3.json",
       "slots": 15,
       "programs": 161,
-      "live_vod_keys": 104,
-      "unique_kids": 339
+      "live_vod_keys": 117,
+      "unique_kids": 352
     },
     "anime-special-2": {
       "file": "channels/anime-special-2.json",
       "slots": 33,
       "programs": 112,
-      "live_vod_keys": 74,
-      "unique_kids": 314
+      "live_vod_keys": 87,
+      "unique_kids": 327
     },
     "asia-drama": {
       "file": "channels/asia-drama.json",
@@ -104,8 +104,8 @@
       "file": "channels/asia-drama-2.json",
       "slots": 153,
       "programs": 122,
-      "live_vod_keys": 90,
-      "unique_kids": 347
+      "live_vod_keys": 92,
+      "unique_kids": 349
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
@@ -419,8 +419,8 @@
       "file": "channels/special-plus-2.json",
       "slots": 5,
       "programs": 6,
-      "live_vod_keys": 27,
-      "unique_kids": 33
+      "live_vod_keys": 33,
+      "unique_kids": 39
     },
     "special-plus-7": {
       "file": "channels/special-plus-7.json",
