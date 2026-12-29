@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T00:22:45.672177+00:00",
+  "updated_at_utc": "2026-12-29T00:32:29.348819+00:00",
   "total_channels": 61,
-  "total_slots_indexed": 3358,
+  "total_slots_indexed": 3365,
   "total_programs_indexed": 4467,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11288,
+    "unique_kids": 11289,
     "conflicts": 0
   },
   "channels": {
@@ -95,7 +95,7 @@
     },
     "asia-drama": {
       "file": "channels/asia-drama.json",
-      "slots": 152,
+      "slots": 153,
       "programs": 110,
       "live_vod_keys": 61,
       "unique_kids": 271
@@ -123,14 +123,14 @@
     },
     "asia-love-comedy": {
       "file": "channels/asia-love-comedy.json",
-      "slots": 90,
+      "slots": 91,
       "programs": 102,
       "live_vod_keys": 76,
       "unique_kids": 301
     },
     "asia-loveromance": {
       "file": "channels/asia-loveromance.json",
-      "slots": 98,
+      "slots": 99,
       "programs": 117,
       "live_vod_keys": 96,
       "unique_kids": 299
@@ -158,7 +158,7 @@
     },
     "chibimaruko": {
       "file": "channels/chibimaruko.json",
-      "slots": 39,
+      "slots": 40,
       "programs": 58,
       "live_vod_keys": 51,
       "unique_kids": 209
@@ -200,7 +200,7 @@
     },
     "drama-4": {
       "file": "channels/drama-4.json",
-      "slots": 106,
+      "slots": 107,
       "programs": 26,
       "live_vod_keys": 19,
       "unique_kids": 46
@@ -333,7 +333,7 @@
     },
     "news-plus": {
       "file": "channels/news-plus.json",
-      "slots": 273,
+      "slots": 274,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -375,7 +375,7 @@
     },
     "poker": {
       "file": "channels/poker.json",
-      "slots": 34,
+      "slots": 35,
       "programs": 0,
       "live_vod_keys": 35,
       "unique_kids": 35
@@ -433,8 +433,8 @@
       "file": "channels/world-sports.json",
       "slots": 4,
       "programs": 37,
-      "live_vod_keys": 26,
-      "unique_kids": 53
+      "live_vod_keys": 27,
+      "unique_kids": 54
     }
   },
   "slot_to_channel": {
@@ -1307,6 +1307,7 @@
     "9B9ivdKCnE5R6o": "asia-drama",
     "9B9ivvu3k4gkKy": "asia-drama",
     "9B9iwEUthuJ5Z9": "asia-drama",
+    "9B9iwY4jfjuQnK": "asia-drama",
     "9B9jbS1G1W3rAs": "asia-drama",
     "9B9jbjb6yLfBQ3": "asia-drama",
     "9B9jc3AwwBGWdD": "asia-drama",
@@ -1805,6 +1806,7 @@
     "9B9iKUP7GY5bbM": "asia-love-comedy",
     "9B9iwYxEH9gQib": "asia-love-comedy",
     "9B9iwrY5EzHjwm": "asia-love-comedy",
+    "9B9ixA7vCpu5Aw": "asia-love-comedy",
     "9B9jcMeHWReqnf": "asia-love-comedy",
     "9B9jcfE8UGGB1q": "asia-love-comedy",
     "9HhvCfdFrM91LK": "asia-love-comedy",
@@ -1949,6 +1951,7 @@
     "9LvisT5pB5dVKV": "asia-loveromance",
     "9Lvit4FW6kr9mq": "asia-loveromance",
     "9LvjYFmsQMbvPZ": "asia-loveromance",
+    "9QBhFujFQ2qs3M": "asia-loveromance",
     "9QBhGDQYErdanT": "asia-loveromance",
     "9QBhH8F4BCJA2j": "asia-loveromance",
     "9QBhHRxNVBbhKV": "asia-loveromance",
@@ -2044,6 +2047,7 @@
     "8cZmWRXGM8WJFy": "chibimaruko",
     "8cZmX2gxGoixiK": "chibimaruko",
     "8j5kKu5d9EMrF1": "chibimaruko",
+    "8j5kLCfU74yBUB": "chibimaruko",
     "8j5kzhmgNWLHK5": "chibimaruko",
     "B2fq4ze3kXwviK": "chibimaruko",
     "B2fq5JDtiNZFwV": "chibimaruko",
@@ -2642,6 +2646,7 @@
     "AFJezzxYP7Xyqq": "drama-4",
     "AFJf1JXtTn4pYP": "drama-4",
     "AFJf1c7jRcg9mZ": "drama-4",
+    "AFJf1c8EJnkeJB": "drama-4",
     "AFJf1uhaPTHUzj": "drama-4",
     "AFJf2DHRMHtpDu": "drama-4",
     "AFJf2WsGK8W9T5": "drama-4",
@@ -3347,6 +3352,7 @@
     "9Rg58RsuFuxBcK": "news-plus",
     "9Rg58SGJrBuVDy": "news-plus",
     "9Rg58ShDBxqjuZ": "news-plus",
+    "9Rg5935qicfCSB": "news-plus",
     "9Rg593Q1FApBZq": "news-plus",
     "9Rg593gSazS5Gs": "news-plus",
     "9Rg5944MJ6JtMu": "news-plus",
@@ -3632,6 +3638,7 @@
     "8conQpNohPJk55": "poker",
     "8conQpgkpAUQnj": "poker",
     "8conR828itvgrK": "poker",
+    "8conR8Ccq9zdwD": "poker",
     "8j5kGsw8eMjzKy": "poker",
     "8j5kJztaNhubHR": "poker",
     "8j5kKJEV5rUUJK": "poker",
