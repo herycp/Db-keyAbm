@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T13:02:25.823522+00:00",
+  "updated_at_utc": "2026-12-29T13:12:45.061975+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3556,
   "total_programs_indexed": 4467,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11758,
+    "unique_kids": 11763,
     "conflicts": 0
   },
   "channels": {
@@ -167,8 +167,8 @@
       "file": "channels/chinese-drama.json",
       "slots": 125,
       "programs": 117,
-      "live_vod_keys": 78,
-      "unique_kids": 322
+      "live_vod_keys": 81,
+      "unique_kids": 325
     },
     "conan": {
       "file": "channels/conan.json",
@@ -370,15 +370,15 @@
       "file": "channels/pokemon-1.json",
       "slots": 63,
       "programs": 49,
-      "live_vod_keys": 40,
-      "unique_kids": 148
+      "live_vod_keys": 41,
+      "unique_kids": 149
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
       "slots": 30,
       "programs": 104,
-      "live_vod_keys": 138,
-      "unique_kids": 271
+      "live_vod_keys": 139,
+      "unique_kids": 272
     },
     "poker": {
       "file": "channels/poker.json",
