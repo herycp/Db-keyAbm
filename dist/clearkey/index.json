@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T17:22:21.859245+00:00",
+  "updated_at_utc": "2026-12-29T17:32:41.123830+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 3613,
+  "total_slots_indexed": 3617,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11908,
+    "unique_kids": 11911,
     "conflicts": 0
   },
   "channels": {
@@ -32,7 +32,7 @@
     },
     "abema-anime": {
       "file": "channels/abema-anime.json",
-      "slots": 122,
+      "slots": 123,
       "programs": 218,
       "live_vod_keys": 102,
       "unique_kids": 409
@@ -60,7 +60,7 @@
     },
     "abema-special": {
       "file": "channels/abema-special.json",
-      "slots": 78,
+      "slots": 79,
       "programs": 64,
       "live_vod_keys": 46,
       "unique_kids": 134
@@ -95,7 +95,7 @@
     },
     "asia-drama": {
       "file": "channels/asia-drama.json",
-      "slots": 163,
+      "slots": 164,
       "programs": 134,
       "live_vod_keys": 51,
       "unique_kids": 285
@@ -193,7 +193,7 @@
     },
     "drama": {
       "file": "channels/drama.json",
-      "slots": 128,
+      "slots": 129,
       "programs": 56,
       "live_vod_keys": 25,
       "unique_kids": 110
@@ -412,8 +412,8 @@
       "file": "channels/special-plus.json",
       "slots": 49,
       "programs": 67,
-      "live_vod_keys": 41,
-      "unique_kids": 108
+      "live_vod_keys": 44,
+      "unique_kids": 111
     },
     "special-plus-2": {
       "file": "channels/special-plus-2.json",
@@ -775,6 +775,7 @@
     "9HhvGcSjLZvnaB": "abema-anime",
     "9HnM8QaKoFBHVy": "abema-anime",
     "9HnM8iL2BnhDrf": "abema-anime",
+    "9HnMADSb6346es": "abema-anime",
     "9HnMAE1TCxdjMZ": "abema-anime",
     "9LvhUnv7pDZ7mH": "abema-anime",
     "9LvhUnvchPdcHu": "abema-anime",
@@ -1073,6 +1074,7 @@
     "9QBhHRpQarMo7V": "abema-special",
     "9rFfFUUtdq3kbq": "abema-special",
     "9xmehLrLaFjNfZ": "abema-special",
+    "9xmehdvBc4fgVm": "abema-special",
     "9xmeirAGacqKT5": "abema-special",
     "9xmeirbWCZhto9": "abema-special",
     "9xmej9PhhGqJrK": "abema-special",
@@ -1347,6 +1349,7 @@
     "9B9iFX3Jb7VeoZ": "asia-drama",
     "9B9iFXt7qwofYK": "asia-drama",
     "9B9iFpd9Yx6z2j": "asia-drama",
+    "9B9iFqTxonQzmV": "asia-drama",
     "9B9iG8CzWniKFu": "asia-drama",
     "9B9iGRnqUdKeV5": "asia-drama",
     "9B9iGSTBV51Ywh": "asia-drama",
@@ -2503,6 +2506,7 @@
     "9QBhE6aveQJ62T": "drama",
     "9QBhEQAmcEuRFd": "drama",
     "9QBhF1LTXv85hy": "drama",
+    "9QBhFJvJVkjQw9": "drama",
     "9QBhGpq2RmhaYP": "drama",
     "9QBhH8QsPcJumZ": "drama",
     "9QBhHRziMSvEzj": "drama",
