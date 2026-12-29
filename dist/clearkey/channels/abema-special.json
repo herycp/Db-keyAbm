@@ -1,10 +1,10 @@
 {
   "channel_id": "abema-special",
-  "updated_at_utc": "2026-12-29T06:52:24.354235+00:00",
+  "updated_at_utc": "2026-12-29T07:02:48.580840+00:00",
   "total_slots": 75,
   "total_programs": 53,
-  "total_live_vod_keys": 56,
-  "total_unique_kids": 131,
+  "total_live_vod_keys": 57,
+  "total_unique_kids": 132,
   "slots": {
     "8conMUs3opfc5D": {
       "slot_id": "8conMUs3opfc5D",
@@ -1744,6 +1744,11 @@
       "kty": "oct"
     },
     {
+      "kid": "_udtgxP9QX6NyET8RYVXdA",
+      "k": "FAUjnlMtRvuaH7GIinD-Mg",
+      "kty": "oct"
+    },
+    {
       "kid": "aT3U7b3aTmOxQzOWV4HFRg",
       "k": "s_YUiucYRz2fmbtKln-PgA",
       "kty": "oct"
@@ -1909,6 +1914,7 @@
     "YxlB7guqSw-97nCNaHFKGg": "7uSEfym4TbK4whOkmQkxhA",
     "ZWDn1AHVTgaEyrRGJ5TB8Q": "e87IUNTITPyjQpQ_-vyWqQ",
     "_b01TYyGRoqPWmItLIYElg": "rKybowFSSxSKzV9cRy_a_w",
+    "_udtgxP9QX6NyET8RYVXdA": "FAUjnlMtRvuaH7GIinD-Mg",
     "aT3U7b3aTmOxQzOWV4HFRg": "s_YUiucYRz2fmbtKln-PgA",
     "bNq-pUIQRXSamIpxjiL-ZA": "DVsynWpDR5mj6Hr6Zkr2mQ",
     "bkjE-Q3gR1etcwcpVQ2VBQ": "QqWOJyFGSWis67fb52ncGA",
