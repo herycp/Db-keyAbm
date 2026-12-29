@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T19:52:29.203759+00:00",
+  "updated_at_utc": "2026-12-29T20:02:27.310451+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 3649,
+  "total_slots_indexed": 3655,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12103,
+    "unique_kids": 12114,
     "conflicts": 0
   },
   "channels": {
@@ -179,10 +179,10 @@
     },
     "dailylife-anime": {
       "file": "channels/dailylife-anime.json",
-      "slots": 45,
+      "slots": 46,
       "programs": 133,
-      "live_vod_keys": 71,
-      "unique_kids": 303
+      "live_vod_keys": 76,
+      "unique_kids": 308
     },
     "doraemon": {
       "file": "channels/doraemon.json",
@@ -207,10 +207,10 @@
     },
     "drama-4": {
       "file": "channels/drama-4.json",
-      "slots": 123,
+      "slots": 124,
       "programs": 32,
-      "live_vod_keys": 16,
-      "unique_kids": 50
+      "live_vod_keys": 17,
+      "unique_kids": 51
     },
     "family-anime-1": {
       "file": "channels/family-anime-1.json",
@@ -270,7 +270,7 @@
     },
     "isekai-anime-3": {
       "file": "channels/isekai-anime-3.json",
-      "slots": 47,
+      "slots": 48,
       "programs": 160,
       "live_vod_keys": 61,
       "unique_kids": 291
@@ -298,10 +298,10 @@
     },
     "late-night-anime": {
       "file": "channels/late-night-anime.json",
-      "slots": 47,
+      "slots": 48,
       "programs": 135,
-      "live_vod_keys": 102,
-      "unique_kids": 295
+      "live_vod_keys": 107,
+      "unique_kids": 300
     },
     "lovecomedy-anime": {
       "file": "channels/lovecomedy-anime.json",
@@ -340,7 +340,7 @@
     },
     "news-plus": {
       "file": "channels/news-plus.json",
-      "slots": 293,
+      "slots": 294,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -396,7 +396,7 @@
     },
     "shinchan": {
       "file": "channels/shinchan.json",
-      "slots": 42,
+      "slots": 43,
       "programs": 8,
       "live_vod_keys": 69,
       "unique_kids": 69
@@ -2392,6 +2392,7 @@
     "8cZmXLo9bB9WHm": "dailylife-anime",
     "8cZmXLoeUMDzpP": "dailylife-anime",
     "8conMngCWjrthV": "dailylife-anime",
+    "8conNPqtSR5Z9q": "dailylife-anime",
     "8coo2tx6hrSezj": "dailylife-anime",
     "9LvhVhdedGGY3h": "dailylife-anime",
     "9LvhW1YR1AHjCB": "dailylife-anime",
@@ -2811,6 +2812,7 @@
     "AFJezzxYP7Xyqq": "drama-4",
     "AFJezzy3GHcUNT": "drama-4",
     "AFJf1JXtTn4pYP": "drama-4",
+    "AFJf1JYtE8Dobd": "drama-4",
     "AFJf1c7jRcg9mZ": "drama-4",
     "AFJf1c8EJnkeJB": "drama-4",
     "AFJf1uhaPTHUzj": "drama-4",
@@ -3166,6 +3168,7 @@
     "8j5kKbwKQqaFEF": "isekai-anime-3",
     "8j5kKuXANgBaTR": "isekai-anime-3",
     "8j5kLD71LWnugb": "isekai-anime-3",
+    "8j5kLWgrJMQEum": "isekai-anime-3",
     "8j5kyoTgiSL1qy": "isekai-anime-3",
     "8j5kzQdNe7YgJK": "isekai-anime-3",
     "8j5m11o4ZnmLkf": "isekai-anime-3",
@@ -3368,6 +3371,7 @@
     "8conPJ1Vc88jfM": "late-night-anime",
     "8conPbbLZxk4tX": "late-night-anime",
     "8conPuBBXoMQ7h": "late-night-anime",
+    "8conQCm2VdxjLs": "late-night-anime",
     "8coo4QHPoEiVxb": "late-night-anime",
     "8coo4hsEm5KqBm": "late-night-anime",
     "8frxzkmthgVPV1": "late-night-anime",
@@ -3592,6 +3596,7 @@
     "ABqr956fiE87af": "news-plus",
     "ABqr957RG6nVwV": "news-plus",
     "ABqr95Gt2QFqyH": "news-plus",
+    "ABqr95JsZ6Zp5m": "news-plus",
     "ABqr9NF7gCnMtB": "news-plus",
     "ABqr9NH7Cu6Kzf": "news-plus",
     "ABqr9NJbQFCV1R": "news-plus",
@@ -3940,6 +3945,7 @@
     "9xmeir4Hmq5a4F": "shinchan",
     "9xmeir6FGjpbbm": "shinchan",
     "9xmej9PA7fabfM": "shinchan",
+    "9xmej9eAmTFqrP": "shinchan",
     "9xmej9sZt6bCgX": "shinchan",
     "9xmejTprUZW8kX": "shinchan",
     "9xmek4X84yxTtK": "shinchan",
