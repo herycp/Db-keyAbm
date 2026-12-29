@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T19:32:26.261270+00:00",
+  "updated_at_utc": "2026-12-29T19:42:36.059134+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3649,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12102,
+    "unique_kids": 12103,
     "conflicts": 0
   },
   "channels": {
@@ -391,8 +391,8 @@
       "file": "channels/rizin.json",
       "slots": 3,
       "programs": 1,
-      "live_vod_keys": 18,
-      "unique_kids": 29
+      "live_vod_keys": 19,
+      "unique_kids": 30
     },
     "shinchan": {
       "file": "channels/shinchan.json",
