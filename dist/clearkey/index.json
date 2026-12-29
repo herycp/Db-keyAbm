@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T15:02:32.968102+00:00",
+  "updated_at_utc": "2026-12-29T15:12:26.940790+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3585,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11862,
+    "unique_kids": 11863,
     "conflicts": 0
   },
   "channels": {
@@ -62,7 +62,7 @@
       "file": "channels/abema-special.json",
       "slots": 77,
       "programs": 64,
-      "live_vod_keys": 44,
+      "live_vod_keys": 45,
       "unique_kids": 134
     },
     "anime-live": {
@@ -132,8 +132,8 @@
       "file": "channels/asia-loveromance.json",
       "slots": 100,
       "programs": 145,
-      "live_vod_keys": 55,
-      "unique_kids": 302
+      "live_vod_keys": 56,
+      "unique_kids": 303
     },
     "atashinchi": {
       "file": "channels/atashinchi.json",
