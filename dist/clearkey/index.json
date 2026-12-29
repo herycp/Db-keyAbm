@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T21:42:38.593352+00:00",
+  "updated_at_utc": "2026-12-29T21:52:23.834200+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3669,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12143,
+    "unique_kids": 12173,
     "conflicts": 0
   },
   "channels": {
@@ -13,8 +13,8 @@
       "file": "channels/00s-anime-1.json",
       "slots": 59,
       "programs": 93,
-      "live_vod_keys": 63,
-      "unique_kids": 183
+      "live_vod_keys": 69,
+      "unique_kids": 189
     },
     "80s-anime-1": {
       "file": "channels/80s-anime-1.json",
@@ -62,8 +62,8 @@
       "file": "channels/abema-special.json",
       "slots": 80,
       "programs": 64,
-      "live_vod_keys": 46,
-      "unique_kids": 134
+      "live_vod_keys": 47,
+      "unique_kids": 135
     },
     "anime-live": {
       "file": "channels/anime-live.json",
@@ -104,8 +104,8 @@
       "file": "channels/asia-drama-2.json",
       "slots": 157,
       "programs": 155,
-      "live_vod_keys": 78,
-      "unique_kids": 356
+      "live_vod_keys": 80,
+      "unique_kids": 358
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
@@ -118,8 +118,8 @@
       "file": "channels/asia-historical.json",
       "slots": 112,
       "programs": 106,
-      "live_vod_keys": 44,
-      "unique_kids": 257
+      "live_vod_keys": 45,
+      "unique_kids": 258
     },
     "asia-love-comedy": {
       "file": "channels/asia-love-comedy.json",
@@ -202,15 +202,15 @@
       "file": "channels/drama-2.json",
       "slots": 175,
       "programs": 31,
-      "live_vod_keys": 17,
-      "unique_kids": 72
+      "live_vod_keys": 18,
+      "unique_kids": 73
     },
     "drama-4": {
       "file": "channels/drama-4.json",
       "slots": 125,
       "programs": 32,
-      "live_vod_keys": 17,
-      "unique_kids": 51
+      "live_vod_keys": 19,
+      "unique_kids": 53
     },
     "family-anime-1": {
       "file": "channels/family-anime-1.json",
@@ -223,8 +223,8 @@
       "file": "channels/family-anime-2.json",
       "slots": 85,
       "programs": 115,
-      "live_vod_keys": 99,
-      "unique_kids": 304
+      "live_vod_keys": 117,
+      "unique_kids": 322
     },
     "family-anime-3": {
       "file": "channels/family-anime-3.json",
