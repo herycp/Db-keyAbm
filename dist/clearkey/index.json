@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T14:12:27.839574+00:00",
+  "updated_at_utc": "2026-12-29T14:22:44.380228+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3573,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11833,
+    "unique_kids": 11836,
     "conflicts": 0
   },
   "channels": {
@@ -237,7 +237,7 @@
       "file": "channels/fighting-sports.json",
       "slots": 4,
       "programs": 35,
-      "live_vod_keys": 13,
+      "live_vod_keys": 14,
       "unique_kids": 42
     },
     "fishing": {
@@ -349,7 +349,7 @@
       "file": "channels/njpw.json",
       "slots": 2,
       "programs": 152,
-      "live_vod_keys": 71,
+      "live_vod_keys": 73,
       "unique_kids": 195
     },
     "noah": {
@@ -370,15 +370,15 @@
       "file": "channels/pokemon-1.json",
       "slots": 64,
       "programs": 62,
-      "live_vod_keys": 30,
-      "unique_kids": 151
+      "live_vod_keys": 31,
+      "unique_kids": 152
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
       "slots": 30,
       "programs": 151,
-      "live_vod_keys": 97,
-      "unique_kids": 273
+      "live_vod_keys": 98,
+      "unique_kids": 274
     },
     "poker": {
       "file": "channels/poker.json",
@@ -398,8 +398,8 @@
       "file": "channels/shinchan.json",
       "slots": 37,
       "programs": 8,
-      "live_vod_keys": 68,
-      "unique_kids": 68
+      "live_vod_keys": 69,
+      "unique_kids": 69
     },
     "shogi": {
       "file": "channels/shogi.json",
