@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T19:22:31.158776+00:00",
+  "updated_at_utc": "2026-12-29T19:32:26.261270+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 3645,
+  "total_slots_indexed": 3649,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12101,
+    "unique_kids": 12102,
     "conflicts": 0
   },
   "channels": {
@@ -60,7 +60,7 @@
     },
     "abema-special": {
       "file": "channels/abema-special.json",
-      "slots": 79,
+      "slots": 80,
       "programs": 64,
       "live_vod_keys": 46,
       "unique_kids": 134
@@ -95,7 +95,7 @@
     },
     "asia-drama": {
       "file": "channels/asia-drama.json",
-      "slots": 164,
+      "slots": 165,
       "programs": 134,
       "live_vod_keys": 57,
       "unique_kids": 291
@@ -193,7 +193,7 @@
     },
     "drama": {
       "file": "channels/drama.json",
-      "slots": 129,
+      "slots": 130,
       "programs": 56,
       "live_vod_keys": 26,
       "unique_kids": 111
@@ -314,8 +314,8 @@
       "file": "channels/mahjong.json",
       "slots": 3,
       "programs": 107,
-      "live_vod_keys": 52,
-      "unique_kids": 138
+      "live_vod_keys": 53,
+      "unique_kids": 139
     },
     "mahjong-2": {
       "file": "channels/mahjong-2.json",
@@ -396,7 +396,7 @@
     },
     "shinchan": {
       "file": "channels/shinchan.json",
-      "slots": 41,
+      "slots": 42,
       "programs": 8,
       "live_vod_keys": 69,
       "unique_kids": 69
@@ -1085,6 +1085,7 @@
     "9xmejT6JprbsLj": "abema-special",
     "9xmek4ZW2mJ9Gs": "abema-special",
     "9xmek4zVTifQGX": "abema-special",
+    "9xmekMgbFGw1yq": "abema-special",
     "9xmemGmX6Bu51H": "abema-special",
     "9xmematCiT8ECP": "abema-special",
     "A24ry8e6JyGK6X": "abema-special",
@@ -1368,6 +1369,7 @@
     "9B9ivKjMpPU5sd": "asia-drama",
     "9B9ivLaB5Dn6cP": "asia-drama",
     "9B9ivdKCnE5R6o": "asia-drama",
+    "9B9iveA234PRqZ": "asia-drama",
     "9B9ivvu3k4gkKy": "asia-drama",
     "9B9iwEUthuJ5Z9": "asia-drama",
     "9B9iwY4jfjuQnK": "asia-drama",
@@ -2532,6 +2534,7 @@
     "9QBhuCrpqWsrKh": "drama",
     "9QBhuWSfoMVBYs": "drama",
     "9QBhup2WmC6Wn3": "drama",
+    "9QBhv7cMj2hr1D": "drama",
     "9QBhwdX5f3g1cT": "drama",
     "9QBhww6vctHLqd": "drama",
     "9QBhxEgmaitg4o": "drama",
@@ -3948,6 +3951,7 @@
     "9xmekyQ9S5ny4B": "shinchan",
     "9xmemHGwkMQywm": "shinchan",
     "9xmema7Tx5HXEw": "shinchan",
+    "9xmemaTtEjzX2f": "shinchan",
     "9xmemaZLb8Ty8B": "shinchan",
     "9xmemabK6vzTxB": "shinchan",
     "Akdci2guru7VpT": "shinchan",
