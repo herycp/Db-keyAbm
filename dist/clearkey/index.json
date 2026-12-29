@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T15:42:25.721427+00:00",
+  "updated_at_utc": "2026-12-29T15:52:46.103956+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3589,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11871,
+    "unique_kids": 11889,
     "conflicts": 0
   },
   "channels": {
@@ -104,7 +104,7 @@
       "file": "channels/asia-drama-2.json",
       "slots": 155,
       "programs": 155,
-      "live_vod_keys": 67,
+      "live_vod_keys": 68,
       "unique_kids": 350
     },
     "asia-drama-4": {
@@ -160,15 +160,15 @@
       "file": "channels/chibimaruko.json",
       "slots": 41,
       "programs": 72,
-      "live_vod_keys": 35,
-      "unique_kids": 209
+      "live_vod_keys": 51,
+      "unique_kids": 225
     },
     "chinese-drama": {
       "file": "channels/chinese-drama.json",
       "slots": 126,
       "programs": 144,
-      "live_vod_keys": 53,
-      "unique_kids": 325
+      "live_vod_keys": 54,
+      "unique_kids": 326
     },
     "conan": {
       "file": "channels/conan.json",
@@ -244,7 +244,7 @@
       "file": "channels/fishing.json",
       "slots": 0,
       "programs": 58,
-      "live_vod_keys": 33,
+      "live_vod_keys": 35,
       "unique_kids": 71
     },
     "hiphop": {
@@ -356,7 +356,7 @@
       "file": "channels/noah.json",
       "slots": 1,
       "programs": 59,
-      "live_vod_keys": 23,
+      "live_vod_keys": 24,
       "unique_kids": 72
     },
     "onepiece": {
@@ -370,8 +370,8 @@
       "file": "channels/pokemon-1.json",
       "slots": 64,
       "programs": 62,
-      "live_vod_keys": 33,
-      "unique_kids": 154
+      "live_vod_keys": 34,
+      "unique_kids": 155
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
@@ -412,7 +412,7 @@
       "file": "channels/special-plus.json",
       "slots": 49,
       "programs": 67,
-      "live_vod_keys": 40,
+      "live_vod_keys": 41,
       "unique_kids": 108
     },
     "special-plus-2": {
