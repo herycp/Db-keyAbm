@@ -1,7 +1,7 @@
 {
   "channel_id": "tenipuri",
-  "updated_at_utc": "2026-12-29T07:22:30.842612+00:00",
-  "total_slots": 24,
+  "updated_at_utc": "2026-12-29T07:32:24.167152+00:00",
+  "total_slots": 25,
   "total_programs": 166,
   "total_live_vod_keys": 66,
   "total_unique_kids": 269,
@@ -1167,6 +1167,76 @@
         {
           "kid": "slMbeEsLTd6aNlQmLs80kw",
           "k": "_kYIwXyoSK-gpKcQlS9imw",
+          "kty": "oct"
+        }
+      ]
+    },
+    "AFJf2oundA458K": {
+      "slot_id": "AFJf2oundA458K",
+      "keys": [
+        {
+          "kid": "4DGxoIehTTadMa108qJL1Q",
+          "k": "_n6ZsI_tTvOH1ecFFJ-nog",
+          "kty": "oct"
+        },
+        {
+          "kid": "CaGmtJP3T4uOHGowuHc1hA",
+          "k": "i2UOZH0NRICHWvZJWQODkg",
+          "kty": "oct"
+        },
+        {
+          "kid": "CtJGC7zYQCO-GQRrPiC77w",
+          "k": "bZ9z4FSPQlW6-g-MG_rkKA",
+          "kty": "oct"
+        },
+        {
+          "kid": "GJpiP_6rQCeu709Ev_XncQ",
+          "k": "03cJwP0kTXSubPa1B02VDQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "O2owL7g1R56ZsV8EBopR6Q",
+          "k": "KQXpgmTxT024DFx4Bd0__Q",
+          "kty": "oct"
+        },
+        {
+          "kid": "QO8s2oXzRLiL_80WTms3pA",
+          "k": "R-fdAqGmT5iYDhhY7-H2IQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "UUtnLvniSjmSaN7EwPgWtQ",
+          "k": "FFMwxQv6R_iObeQR4a5CCA",
+          "kty": "oct"
+        },
+        {
+          "kid": "UYc2nBh6T_KZWVhxHeQGNQ",
+          "k": "sCs9ltcrQ9-a1fVsDu9EmQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "Z40Paue6ToahYTcZsVoPyQ",
+          "k": "sfqIYbzkR8mq_BJXN470jA",
+          "kty": "oct"
+        },
+        {
+          "kid": "ZJ19WmjITxiWtPhMqJnV-w",
+          "k": "cNQ2RiKTQmOndPUKpRLBRA",
+          "kty": "oct"
+        },
+        {
+          "kid": "rl64jVcVSVWkziJNd7gR5A",
+          "k": "U67L9Lf-RrKgwFnAi0Umqg",
+          "kty": "oct"
+        },
+        {
+          "kid": "w5gna-DNRtWWsM982hgxtA",
+          "k": "8c79j-HXS8K4n5DOBAn9rA",
+          "kty": "oct"
+        },
+        {
+          "kid": "yBu2U7rLRGiNtLsJI1wAaQ",
+          "k": "Gw0Pb7prTIuzTXkVtx2wgA",
           "kty": "oct"
         }
       ]
