@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T06:42:28.783851+00:00",
+  "updated_at_utc": "2026-12-29T06:52:24.354235+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3449,
   "total_programs_indexed": 4467,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11508,
+    "unique_kids": 11553,
     "conflicts": 0
   },
   "channels": {
@@ -62,8 +62,8 @@
       "file": "channels/abema-special.json",
       "slots": 75,
       "programs": 53,
-      "live_vod_keys": 54,
-      "unique_kids": 129
+      "live_vod_keys": 56,
+      "unique_kids": 131
     },
     "anime-live": {
       "file": "channels/anime-live.json",
@@ -104,15 +104,15 @@
       "file": "channels/asia-drama-2.json",
       "slots": 148,
       "programs": 122,
-      "live_vod_keys": 83,
-      "unique_kids": 340
+      "live_vod_keys": 85,
+      "unique_kids": 342
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
       "slots": 112,
       "programs": 89,
-      "live_vod_keys": 55,
-      "unique_kids": 249
+      "live_vod_keys": 57,
+      "unique_kids": 251
     },
     "asia-historical": {
       "file": "channels/asia-historical.json",
@@ -223,8 +223,8 @@
       "file": "channels/family-anime-2.json",
       "slots": 82,
       "programs": 83,
-      "live_vod_keys": 95,
-      "unique_kids": 280
+      "live_vod_keys": 113,
+      "unique_kids": 298
     },
     "family-anime-3": {
       "file": "channels/family-anime-3.json",
@@ -258,8 +258,8 @@
       "file": "channels/isekai-anime.json",
       "slots": 43,
       "programs": 110,
-      "live_vod_keys": 94,
-      "unique_kids": 291
+      "live_vod_keys": 106,
+      "unique_kids": 303
     },
     "isekai-anime-2": {
       "file": "channels/isekai-anime-2.json",
@@ -300,8 +300,8 @@
       "file": "channels/late-night-anime.json",
       "slots": 45,
       "programs": 88,
-      "live_vod_keys": 105,
-      "unique_kids": 275
+      "live_vod_keys": 113,
+      "unique_kids": 283
     },
     "lovecomedy-anime": {
       "file": "channels/lovecomedy-anime.json",
@@ -384,8 +384,8 @@
       "file": "channels/poker.json",
       "slots": 41,
       "programs": 0,
-      "live_vod_keys": 40,
-      "unique_kids": 40
+      "live_vod_keys": 41,
+      "unique_kids": 41
     },
     "rizin": {
       "file": "channels/rizin.json",
