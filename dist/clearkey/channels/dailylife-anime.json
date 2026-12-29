@@ -1,9 +1,9 @@
 {
   "channel_id": "dailylife-anime",
-  "updated_at_utc": "2026-12-29T14:22:44.380228+00:00",
+  "updated_at_utc": "2026-12-29T14:32:32.434730+00:00",
   "total_slots": 45,
   "total_programs": 133,
-  "total_live_vod_keys": 72,
+  "total_live_vod_keys": 71,
   "total_unique_kids": 303,
   "slots": {
     "8cZkmzMvoW7bLj": {
@@ -3431,6 +3431,11 @@
           "kty": "oct"
         },
         {
+          "kid": "XAROrMLCRhaLNuA8oqdePA",
+          "k": "7xpHchA8R_aip2gyuQkFcw",
+          "kty": "oct"
+        },
+        {
           "kid": "ndZT-_jfT0SC16KYJnYNzg",
           "k": "rATxL2XbRwqB8CA0VF3iww",
           "kty": "oct"
@@ -4844,11 +4849,6 @@
       "kty": "oct"
     },
     {
-      "kid": "XAROrMLCRhaLNuA8oqdePA",
-      "k": "7xpHchA8R_aip2gyuQkFcw",
-      "kty": "oct"
-    },
-    {
       "kid": "Xvd_JaLpS1GZ22-BKxXrXw",
       "k": "LOeGXpqUS2WvZyp4hLt3iw",
       "kty": "oct"
@@ -5033,7 +5033,6 @@
     "VJGVkgsDTPCO8e902cKjIg": "MeRPjp6CTDuffHSPGe5WOg",
     "VRkZDQU9SR2PeOeey_yYkQ": "2J7IpTBTRQWltMNvVLyp2g",
     "WZQ-xAkJT-eb9nJmUBGVog": "KQ4HxIdaQa2FhOM7OGLD7Q",
-    "XAROrMLCRhaLNuA8oqdePA": "7xpHchA8R_aip2gyuQkFcw",
     "Xvd_JaLpS1GZ22-BKxXrXw": "LOeGXpqUS2WvZyp4hLt3iw",
     "YVazRngBQF2zdw3GdgfPEw": "-mfelvenRhOCpUgDvPRoMA",
     "YihTWTMHQsuzJKc2BB1dVw": "JBw8fhMPSdKc5ESvRHhOWg",
@@ -5087,6 +5086,7 @@
     "E2GmAsmyS3KI5NBcKxEmAA": "9JDqkLIbQoa2LKBdvYIHGQ",
     "uwMmNC4wRT6P6UNp3SzCwA": "ox0ajX9rRTetwIBmQCDYpw",
     "Jr5dyBWETBeNjsnd3umWSg": "GJ5zd-ijRUaM8OIwq9oMsw",
+    "XAROrMLCRhaLNuA8oqdePA": "7xpHchA8R_aip2gyuQkFcw",
     "ndZT-_jfT0SC16KYJnYNzg": "rATxL2XbRwqB8CA0VF3iww",
     "7uyh4oeDTRiXT7xGpvYLqA": "MMAf9TMISNynwDWzhD6rRA",
     "4JJyUApwT2iBRGTwivQMSw": "LU0XssLaSGCQ1Wu2eBvIUA",

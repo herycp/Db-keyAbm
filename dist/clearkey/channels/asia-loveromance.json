@@ -1,9 +1,9 @@
 {
   "channel_id": "asia-loveromance",
-  "updated_at_utc": "2026-12-29T14:22:44.380228+00:00",
+  "updated_at_utc": "2026-12-29T14:32:32.434730+00:00",
   "total_slots": 100,
   "total_programs": 145,
-  "total_live_vod_keys": 56,
+  "total_live_vod_keys": 55,
   "total_unique_kids": 302,
   "slots": {
     "8cZ1xTXbiAdLP9": {
@@ -2471,6 +2471,11 @@
           "kty": "oct"
         },
         {
+          "kid": "oH61LSRoRrmfBIbjs1KtkA",
+          "k": "MfXS7S0ASEOr6STz3kG7PQ",
+          "kty": "oct"
+        },
+        {
           "kid": "szOccuWOR6-uMdJMmv83Xw",
           "k": "UbKHEwwjS3utItBqOt8qZQ",
           "kty": "oct"
@@ -4031,11 +4036,6 @@
       "kty": "oct"
     },
     {
-      "kid": "oH61LSRoRrmfBIbjs1KtkA",
-      "k": "MfXS7S0ASEOr6STz3kG7PQ",
-      "kty": "oct"
-    },
-    {
       "kid": "oY3OpeJVQtO5sUuNlMSGWg",
       "k": "oe5p29MFSNSWTFuyzrBiMQ",
       "kty": "oct"
@@ -4140,7 +4140,6 @@
     "iS0cXcACT7-9jBHUSpUEzg": "heEnzeidTaqDGh9pMeBZgQ",
     "jtmxROi6TCqhd3SEouqswg": "ZTbUII7QSmGAd9XSbsxczg",
     "mrFc5E1PTDKxjJgeQin5xQ": "ah5GnR09QyeRsqb6Ppz0JA",
-    "oH61LSRoRrmfBIbjs1KtkA": "MfXS7S0ASEOr6STz3kG7PQ",
     "oY3OpeJVQtO5sUuNlMSGWg": "oe5p29MFSNSWTFuyzrBiMQ",
     "pGOzALllS32xaIxq2Q2bZA": "gjCVyw7aRm6qel5CJDLMTQ",
     "q9FhtZTRSlGfxv1tVb8YMg": "Ph4a9KE-Tn6TL4UilYh1sA",
@@ -4216,6 +4215,7 @@
     "ievYYaluQ9C_XxWctIOHCA": "1jL5KNoQQK-kR6Wk39shiA",
     "lXblqwT0QdKH8sSK4Cgq5A": "9nS2n5xpTJiTN-5agWK1ng",
     "n_2c-7PhS8uBiVRLRqCA7A": "AbIePsLoTByFbIAn_enu3w",
+    "oH61LSRoRrmfBIbjs1KtkA": "MfXS7S0ASEOr6STz3kG7PQ",
     "szOccuWOR6-uMdJMmv83Xw": "UbKHEwwjS3utItBqOt8qZQ",
     "tLAJFY9HT0OnGA1yI5UuhQ": "MWg-ScNrR_SFjucihhYHHQ",
     "wHRm8CC5T8SugtBfWmrPFw": "z7hWjLgsSdy-LA4jOl5XAg",
