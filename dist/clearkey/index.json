@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T00:42:26.294148+00:00",
-  "total_channels": 61,
+  "updated_at_utc": "2026-12-29T00:52:40.890825+00:00",
+  "total_channels": 62,
   "total_slots_indexed": 3365,
   "total_programs_indexed": 4467,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11289,
+    "unique_kids": 11311,
     "conflicts": 0
   },
   "channels": {
@@ -13,8 +13,8 @@
       "file": "channels/00s-anime-1.json",
       "slots": 52,
       "programs": 69,
-      "live_vod_keys": 68,
-      "unique_kids": 165
+      "live_vod_keys": 74,
+      "unique_kids": 171
     },
     "80s-anime-1": {
       "file": "channels/80s-anime-1.json",
@@ -27,8 +27,8 @@
       "file": "channels/90s-anime-1.json",
       "slots": 136,
       "programs": 57,
-      "live_vod_keys": 60,
-      "unique_kids": 188
+      "live_vod_keys": 72,
+      "unique_kids": 200
     },
     "abema-anime": {
       "file": "channels/abema-anime.json",
@@ -184,6 +184,13 @@
       "live_vod_keys": 66,
       "unique_kids": 291
     },
+    "doraemon": {
+      "file": "channels/doraemon.json",
+      "slots": 0,
+      "programs": 0,
+      "live_vod_keys": 1,
+      "unique_kids": 1
+    },
     "drama": {
       "file": "channels/drama.json",
       "slots": 117,
@@ -195,15 +202,15 @@
       "file": "channels/drama-2.json",
       "slots": 166,
       "programs": 25,
-      "live_vod_keys": 19,
-      "unique_kids": 68
+      "live_vod_keys": 20,
+      "unique_kids": 69
     },
     "drama-4": {
       "file": "channels/drama-4.json",
       "slots": 107,
       "programs": 26,
-      "live_vod_keys": 19,
-      "unique_kids": 46
+      "live_vod_keys": 20,
+      "unique_kids": 47
     },
     "family-anime-1": {
       "file": "channels/family-anime-1.json",
@@ -377,8 +384,8 @@
       "file": "channels/poker.json",
       "slots": 35,
       "programs": 0,
-      "live_vod_keys": 35,
-      "unique_kids": 35
+      "live_vod_keys": 36,
+      "unique_kids": 36
     },
     "rizin": {
       "file": "channels/rizin.json",
