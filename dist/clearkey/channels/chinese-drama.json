@@ -1,7 +1,7 @@
 {
   "channel_id": "chinese-drama",
-  "updated_at_utc": "2026-12-29T20:22:31.009907+00:00",
-  "total_slots": 129,
+  "updated_at_utc": "2026-12-29T20:32:30.948725+00:00",
+  "total_slots": 130,
   "total_programs": 144,
   "total_live_vod_keys": 61,
   "total_unique_kids": 333,
@@ -972,6 +972,21 @@
         {
           "kid": "deCXaZmXQuaTDi_FQD1R-g",
           "k": "-3kbdR0ZS1mIDGHAgeM5MQ",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9B9jf5FKUcongP": {
+      "slot_id": "9B9jf5FKUcongP",
+      "keys": [
+        {
+          "kid": "nUtzZiBBSPaF0mXdBV_qcw",
+          "k": "4Om7jyB1Q6-PwfagCVs4mg",
+          "kty": "oct"
+        },
+        {
+          "kid": "wTPHTw5rSUqrArspH38tpA",
+          "k": "Mv9JWeIuRUmWySBvn3Yx-Q",
           "kty": "oct"
         }
       ]
