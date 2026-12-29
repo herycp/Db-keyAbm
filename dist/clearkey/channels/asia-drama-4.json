@@ -1,10 +1,10 @@
 {
   "channel_id": "asia-drama-4",
-  "updated_at_utc": "2026-12-29T11:42:25.378752+00:00",
+  "updated_at_utc": "2026-12-29T11:52:25.484929+00:00",
   "total_slots": 115,
   "total_programs": 89,
-  "total_live_vod_keys": 60,
-  "total_unique_kids": 254,
+  "total_live_vod_keys": 63,
+  "total_unique_kids": 257,
   "slots": {
     "8frxyqCPdeCYAK": {
       "slot_id": "8frxyqCPdeCYAK",
@@ -2945,6 +2945,11 @@
       "kty": "oct"
     },
     {
+      "kid": "2NIBaLXTSoudH26giE3JDg",
+      "k": "DKx2VG-oRGSptw85xEv1bA",
+      "kty": "oct"
+    },
+    {
       "kid": "53h85YFqRwC_Ugc2SsSS1A",
       "k": "QdlHicsJS4agDitg4SjEZw",
       "kty": "oct"
@@ -2997,6 +3002,11 @@
     {
       "kid": "ByLf_lGXTRSHqaM-ic0gHA",
       "k": "bDwk6Z5nS62RZTveaGC6rA",
+      "kty": "oct"
+    },
+    {
+      "kid": "CXz_bBRTS-qlkaEmgKFPkg",
+      "k": "T6Y_L1pZRjmoi0-V2qYiXQ",
       "kty": "oct"
     },
     {
@@ -3190,6 +3200,11 @@
       "kty": "oct"
     },
     {
+      "kid": "ompLKITSQF-9qnMkbc4NtQ",
+      "k": "NPAw-BBiSguqkGYeBDWnkg",
+      "kty": "oct"
+    },
+    {
       "kid": "qrgbSuNqQKeofoErIZuClQ",
       "k": "N6vZh5beTAO3QOXqOFkhxw",
       "kty": "oct"
@@ -3238,6 +3253,7 @@
   "kid_index": {
     "-9ObgL8RSTOi0u4tut-a3Q": "bJWuGUWhQT-34XF0F1Ri9A",
     "13tHhDJKRI6p_ySXtDUjgA": "qalTKgjzRbyIJRLvZROD6Q",
+    "2NIBaLXTSoudH26giE3JDg": "DKx2VG-oRGSptw85xEv1bA",
     "53h85YFqRwC_Ugc2SsSS1A": "QdlHicsJS4agDitg4SjEZw",
     "63S50WrTSwyU8SL03WF8Uw": "umIjmjfsR5q_NmJ3M5tDLg",
     "6HPVdZOoRDSRtPnPVtOhig": "Oa8eZ1f4T-yc5AWvcFlO_g",
@@ -3249,6 +3265,7 @@
     "BLzQyO8DTGiw-2YXztPqAA": "VxsrYTJdTeerYl7-99ISqg",
     "BlGvrxmCSue9gr3te-fyRQ": "8iyroUfhSES6atKxRNQmtA",
     "ByLf_lGXTRSHqaM-ic0gHA": "bDwk6Z5nS62RZTveaGC6rA",
+    "CXz_bBRTS-qlkaEmgKFPkg": "T6Y_L1pZRjmoi0-V2qYiXQ",
     "DkeaQasPQFyQa-ZfFciBzQ": "jkNw3hNkTBuTIzuqnPbsmg",
     "E0Y9avOGRUO0lIakEIqRUw": "mXz5KstiQqyAP2F-MZCOUA",
     "F5nx1EpTS3eFdY_vYpFVwg": "cBh697nvSQyH_VSxkvn4mQ",
@@ -3287,6 +3304,7 @@
     "nnXPBISNS5aGWLWK6zmmrA": "WW8_9yNZQ0ec8JDvxJNoqg",
     "npERWtn8ToSpB9uKXcW9SQ": "XxeWk3zMTIi7nNl2Gc2hKA",
     "omhbdBOrTZG_RSwyr31EWQ": "LfzJvn9CQ1uFc_p-3Y2A_Q",
+    "ompLKITSQF-9qnMkbc4NtQ": "NPAw-BBiSguqkGYeBDWnkg",
     "qrgbSuNqQKeofoErIZuClQ": "N6vZh5beTAO3QOXqOFkhxw",
     "rHjfFLQ9SwWeL1CPvirl1w": "MMZ1P1bmQoOAXQl6Bp-tRg",
     "sxnuiHbeSR2ZeowZXzySiQ": "1cN15JvjQKG2fNxR-PpCiA",

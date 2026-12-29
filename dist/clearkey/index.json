@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-29T11:42:25.378752+00:00",
+  "updated_at_utc": "2026-12-29T11:52:25.484929+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3528,
   "total_programs_indexed": 4467,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 11716,
+    "unique_kids": 11725,
     "conflicts": 0
   },
   "channels": {
@@ -76,8 +76,8 @@
       "file": "channels/anime-live2.json",
       "slots": 35,
       "programs": 153,
-      "live_vod_keys": 102,
-      "unique_kids": 416
+      "live_vod_keys": 114,
+      "unique_kids": 428
     },
     "anime-live3": {
       "file": "channels/anime-live3.json",
@@ -97,8 +97,8 @@
       "file": "channels/asia-drama.json",
       "slots": 160,
       "programs": 110,
-      "live_vod_keys": 71,
-      "unique_kids": 280
+      "live_vod_keys": 73,
+      "unique_kids": 281
     },
     "asia-drama-2": {
       "file": "channels/asia-drama-2.json",
@@ -111,8 +111,8 @@
       "file": "channels/asia-drama-4.json",
       "slots": 115,
       "programs": 89,
-      "live_vod_keys": 60,
-      "unique_kids": 254
+      "live_vod_keys": 63,
+      "unique_kids": 257
     },
     "asia-historical": {
       "file": "channels/asia-historical.json",
@@ -188,8 +188,8 @@
       "file": "channels/doraemon.json",
       "slots": 4,
       "programs": 0,
-      "live_vod_keys": 11,
-      "unique_kids": 12
+      "live_vod_keys": 12,
+      "unique_kids": 13
     },
     "drama": {
       "file": "channels/drama.json",
@@ -314,8 +314,8 @@
       "file": "channels/mahjong.json",
       "slots": 3,
       "programs": 62,
-      "live_vod_keys": 81,
-      "unique_kids": 137
+      "live_vod_keys": 83,
+      "unique_kids": 139
     },
     "mahjong-2": {
       "file": "channels/mahjong-2.json",
@@ -384,8 +384,8 @@
       "file": "channels/poker.json",
       "slots": 46,
       "programs": 0,
-      "live_vod_keys": 45,
-      "unique_kids": 45
+      "live_vod_keys": 46,
+      "unique_kids": 46
     },
     "rizin": {
       "file": "channels/rizin.json",
