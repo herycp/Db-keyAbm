@@ -1,10 +1,10 @@
 {
   "channel_id": "keirin-auto",
-  "updated_at_utc": "2026-12-30T23:12:39.624343+00:00",
+  "updated_at_utc": "2026-12-30T23:22:29.905729+00:00",
   "total_slots": 0,
   "total_programs": 1,
-  "total_live_vod_keys": 10,
-  "total_unique_kids": 15,
+  "total_live_vod_keys": 11,
+  "total_unique_kids": 16,
   "slots": {},
   "programs": {
     "__live__": {
@@ -56,6 +56,11 @@
       "kty": "oct"
     },
     {
+      "kid": "HeqHLWR9S9OcvM8JbwWj5Q",
+      "k": "ZzERPR9hTOWjojo0Yfr8UQ",
+      "kty": "oct"
+    },
+    {
       "kid": "N7MC7qRcRiioQJSt5ljlLw",
       "k": "Vv2adLSARgel02xRnXknQQ",
       "kty": "oct"
@@ -95,6 +100,7 @@
     "8BuPqJeARq6UV5VheZzreA": "UtmKFW6ASTmr_ImVzxGD-w",
     "FjnhgwRHTF-EEHeIFnJo8A": "pwbVADqHRXaIJ7WkB_S7xg",
     "H8pjAQbRRTqBCh8CNFZCrQ": "xgSapPB9Rmuwd6sNLa-MyA",
+    "HeqHLWR9S9OcvM8JbwWj5Q": "ZzERPR9hTOWjojo0Yfr8UQ",
     "N7MC7qRcRiioQJSt5ljlLw": "Vv2adLSARgel02xRnXknQQ",
     "PB4ojrQwTQKEK6o1-1ISQA": "WxZO2fFpTdib0aY-QWhHbg",
     "Ug4KvlA8RI6Pi1iiGwAv5Q": "EeB97YXxT4SQnwKoslXd_g",
