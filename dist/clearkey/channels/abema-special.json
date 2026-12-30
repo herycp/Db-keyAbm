@@ -1,7 +1,7 @@
 {
   "channel_id": "abema-special",
-  "updated_at_utc": "2026-12-30T16:02:27.090648+00:00",
-  "total_slots": 84,
+  "updated_at_utc": "2026-12-30T16:12:23.401841+00:00",
+  "total_slots": 85,
   "total_programs": 79,
   "total_live_vod_keys": 47,
   "total_unique_kids": 155,
@@ -482,6 +482,16 @@
         {
           "kid": "xQBHiFUnTyKpUx7zj6amCg",
           "k": "4da3BrNaRh2Qhxs_SU9Bng",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9xmejTUnc3BqTD": {
+      "slot_id": "9xmejTUnc3BqTD",
+      "keys": [
+        {
+          "kid": "jxX2jQprQ-2keMHRsDGh2g",
+          "k": "9j5yEBidQ2G1SskJCLTONg",
           "kty": "oct"
         }
       ]
