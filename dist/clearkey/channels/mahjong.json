@@ -1,10 +1,10 @@
 {
   "channel_id": "mahjong",
-  "updated_at_utc": "2026-12-30T15:22:31.536911+00:00",
-  "total_slots": 3,
+  "updated_at_utc": "2026-12-30T15:32:48.541420+00:00",
+  "total_slots": 4,
   "total_programs": 123,
   "total_live_vod_keys": 31,
-  "total_unique_kids": 146,
+  "total_unique_kids": 147,
   "slots": {
     "91MzD2rtRZVbRh": {
       "slot_id": "91MzD2rtRZVbRh",
@@ -22,6 +22,16 @@
         {
           "kid": "fWqetY9BQ_yogKfZLzpVDA",
           "k": "bB2BcJvURIui2Gjs9zl84Q",
+          "kty": "oct"
+        }
+      ]
+    },
+    "AFJf3R3qfPtn3Z": {
+      "slot_id": "AFJf3R3qfPtn3Z",
+      "keys": [
+        {
+          "kid": "eA7zTWrqQSKH0Ox04R3_kw",
+          "k": "1VPqR3FFQ4eL_UpA1j5G3A",
           "kty": "oct"
         }
       ]
@@ -1870,6 +1880,7 @@
     "HuLUC0V8RdC3Sst8m8aX0A": "foTgulk3TAiy6A3nvRkjgw",
     "5QX8LhWLQ9CXZKYjwquF8A": "Ih3y_NOgRVG1KrjScK2brg",
     "fWqetY9BQ_yogKfZLzpVDA": "bB2BcJvURIui2Gjs9zl84Q",
+    "eA7zTWrqQSKH0Ox04R3_kw": "1VPqR3FFQ4eL_UpA1j5G3A",
     "Vg485tdZSUGJB0GU7mDDnA": "8wLfLCf_SgW_QvER1rf2Ug"
   }
 }
