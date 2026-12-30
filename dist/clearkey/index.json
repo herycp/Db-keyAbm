@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T05:52:20.558151+00:00",
+  "updated_at_utc": "2026-12-30T06:02:32.197997+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 3782,
+  "total_slots_indexed": 3786,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12534,
+    "unique_kids": 12535,
     "conflicts": 0
   },
   "channels": {
@@ -53,7 +53,7 @@
     },
     "abema-news": {
       "file": "channels/abema-news.json",
-      "slots": 114,
+      "slots": 115,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -62,8 +62,8 @@
       "file": "channels/abema-special.json",
       "slots": 81,
       "programs": 64,
-      "live_vod_keys": 55,
-      "unique_kids": 143
+      "live_vod_keys": 56,
+      "unique_kids": 144
     },
     "anime-live": {
       "file": "channels/anime-live.json",
@@ -102,14 +102,14 @@
     },
     "asia-drama-2": {
       "file": "channels/asia-drama-2.json",
-      "slots": 164,
+      "slots": 165,
       "programs": 155,
       "live_vod_keys": 87,
       "unique_kids": 365
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
-      "slots": 123,
+      "slots": 124,
       "programs": 112,
       "live_vod_keys": 59,
       "unique_kids": 274
@@ -396,7 +396,7 @@
     },
     "shinchan": {
       "file": "channels/shinchan.json",
-      "slots": 51,
+      "slots": 52,
       "programs": 8,
       "live_vod_keys": 81,
       "unique_kids": 81
@@ -959,6 +959,7 @@
     "9HhvDGj95qCVg3": "abema-news",
     "9HhvDH1aSUFevB": "abema-news",
     "9HhvDbE9hS9w5q": "abema-news",
+    "9HhvDtHD9WQx9D": "abema-news",
     "9HhvDtagQ2mau5": "abema-news",
     "9HhvEVQDpMkBHZ": "abema-news",
     "9HhvEVTRkGG79q": "abema-news",
@@ -1557,6 +1558,7 @@
     "8v6NzgSjZtJEdm": "asia-drama-2",
     "8xENg9fXA2WUoH": "asia-drama-2",
     "8xENg9tRmded9R": "asia-drama-2",
+    "9B9iEvNWQERfgb": "asia-drama-2",
     "9B9iEvdvrGaGud": "asia-drama-2",
     "9B9iFDPCzqRrP1": "asia-drama-2",
     "9B9iFEDmp7Bc8o": "asia-drama-2",
@@ -1707,6 +1709,7 @@
     "8xENfZSXpCMX3d": "asia-drama-4",
     "8xEPL4Yk5dictX": "asia-drama-4",
     "8xEPzsEoJuh3xb": "asia-drama-4",
+    "8xEQ1ApeGkJPBm": "asia-drama-4",
     "9B9iEvPD1vJVmZ": "asia-drama-4",
     "9B9iEvaTF3zr2T": "asia-drama-4",
     "9B9iFq52wLCSaT": "asia-drama-4",
@@ -4058,6 +4061,7 @@
     "9xmehLTVq9xmju": "shinchan",
     "9xmehLptypa7Sf": "shinchan",
     "9xmehdnRgJdJqm": "shinchan",
+    "9xmehdrBRa1HWX": "shinchan",
     "9xmehw9LbyUVV1": "shinchan",
     "9xmeir4Hmq5a4F": "shinchan",
     "9xmeir6FGjpbbm": "shinchan",
