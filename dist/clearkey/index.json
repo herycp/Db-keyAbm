@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-30T01:02:24.082526+00:00",
+  "updated_at_utc": "2026-12-30T01:12:26.820820+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 3715,
+  "total_slots_indexed": 3726,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12367,
+    "unique_kids": 12371,
     "conflicts": 0
   },
   "channels": {
     "00s-anime-1": {
       "file": "channels/00s-anime-1.json",
-      "slots": 60,
+      "slots": 61,
       "programs": 93,
       "live_vod_keys": 75,
       "unique_kids": 195
@@ -25,7 +25,7 @@
     },
     "90s-anime-1": {
       "file": "channels/90s-anime-1.json",
-      "slots": 140,
+      "slots": 141,
       "programs": 85,
       "live_vod_keys": 81,
       "unique_kids": 224
@@ -53,7 +53,7 @@
     },
     "abema-news": {
       "file": "channels/abema-news.json",
-      "slots": 110,
+      "slots": 111,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -62,12 +62,12 @@
       "file": "channels/abema-special.json",
       "slots": 81,
       "programs": 64,
-      "live_vod_keys": 50,
-      "unique_kids": 138
+      "live_vod_keys": 51,
+      "unique_kids": 139
     },
     "anime-live": {
       "file": "channels/anime-live.json",
-      "slots": 105,
+      "slots": 106,
       "programs": 246,
       "live_vod_keys": 126,
       "unique_kids": 667
@@ -81,14 +81,14 @@
     },
     "anime-live3": {
       "file": "channels/anime-live3.json",
-      "slots": 17,
+      "slots": 18,
       "programs": 231,
       "live_vod_keys": 81,
       "unique_kids": 364
     },
     "anime-special-2": {
       "file": "channels/anime-special-2.json",
-      "slots": 35,
+      "slots": 36,
       "programs": 137,
       "live_vod_keys": 75,
       "unique_kids": 340
@@ -195,19 +195,19 @@
       "file": "channels/drama.json",
       "slots": 133,
       "programs": 56,
-      "live_vod_keys": 30,
-      "unique_kids": 115
+      "live_vod_keys": 32,
+      "unique_kids": 117
     },
     "drama-2": {
       "file": "channels/drama-2.json",
-      "slots": 176,
+      "slots": 177,
       "programs": 31,
       "live_vod_keys": 20,
       "unique_kids": 75
     },
     "drama-4": {
       "file": "channels/drama-4.json",
-      "slots": 127,
+      "slots": 128,
       "programs": 32,
       "live_vod_keys": 20,
       "unique_kids": 54
@@ -256,7 +256,7 @@
     },
     "isekai-anime": {
       "file": "channels/isekai-anime.json",
-      "slots": 46,
+      "slots": 47,
       "programs": 159,
       "live_vod_keys": 94,
       "unique_kids": 315
@@ -340,7 +340,7 @@
     },
     "news-plus": {
       "file": "channels/news-plus.json",
-      "slots": 298,
+      "slots": 299,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -368,10 +368,10 @@
     },
     "pokemon-1": {
       "file": "channels/pokemon-1.json",
-      "slots": 65,
+      "slots": 66,
       "programs": 62,
-      "live_vod_keys": 34,
-      "unique_kids": 155
+      "live_vod_keys": 35,
+      "unique_kids": 156
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
@@ -452,6 +452,7 @@
     "8conQWwuiGseeB": "00s-anime-1",
     "8conQpXkg7UysM": "00s-anime-1",
     "8conR87bdx6K6X": "00s-anime-1",
+    "8conRRhSbnheKh": "00s-anime-1",
     "8coo4iUH1sdRFu": "00s-anime-1",
     "8coo5247yiEkV5": "00s-anime-1",
     "8coo5KdxwYr5iF": "00s-anime-1",
@@ -589,6 +590,7 @@
     "8conNhjm2obk63": "90s-anime-1",
     "8coo3CqyJExqvw": "90s-anime-1",
     "8coo3WRpG5aBA7": "90s-anime-1",
+    "8cooiK7sVMYcEB": "90s-anime-1",
     "9HhvC4xbpRbEXq": "90s-anime-1",
     "9HhvC4y6hbfj4T": "90s-anime-1",
     "9HhvCNYSnGCZm1": "90s-anime-1",
@@ -940,6 +942,7 @@
     "B9Bpbi4FnYp5Jo": "abema-anime-3",
     "8conPc9K8YLKWX": "abema-news",
     "91MzBozmzQ9d5y": "abema-news",
+    "91MzDeL5dLmvx7": "abema-news",
     "91MzEEgXTTBFxb": "abema-news",
     "91MzEZHUGAUbUs": "abema-news",
     "91MzFTjfhTaWWK": "abema-news",
@@ -1177,6 +1180,7 @@
     "8fwPxbhJqMMxf9": "anime-live",
     "8fwQd6oX6nj4W3": "anime-live",
     "8fwQdQPN4dLPjD": "anime-live",
+    "8fwQdhyD2TwixP": "anime-live",
     "8gVswsRcmKfyX5": "anime-live",
     "91MzCReDeFTfvP": "anime-live",
     "91MzD2nQorv2eb": "anime-live",
@@ -1276,6 +1280,7 @@
     "8conQpL8gVQDs5": "anime-live3",
     "8conR7uyeL1Z6F": "anime-live3",
     "8conRRVpcActKR": "anime-live3",
+    "8coo1gSiH3XqWX": "anime-live3",
     "8coo5vc2sbyzAK": "anime-live3",
     "8coo6EBsqSbKPV": "anime-live3",
     "8coom2sw4iZkTZ": "anime-live3",
@@ -1315,6 +1320,7 @@
     "9QBhHRJ1yXMwkj": "anime-special-2",
     "9QBhHRPtvJJQYf": "anime-special-2",
     "9QBhHjSiRRimKM": "anime-special-2",
+    "9QBhHjfgDtdMhH": "anime-special-2",
     "9QBhHjnZPBr87Z": "anime-special-2",
     "9QBhJdhqjevkr3": "anime-special-2",
     "9QBhJehdUjecHm": "anime-special-2",
@@ -2744,6 +2750,7 @@
     "AFJf3jZvzjGKMR": "drama-2",
     "AFJf3jaRsuLot3": "drama-2",
     "AFJf439mxZseab": "drama-2",
+    "AFJf43AGqjx97D": "drama-2",
     "AFJf4LjcvQUyom": "drama-2",
     "AFJf4wuJr5heG7": "drama-2",
     "AFJffWS3UoDvgP": "drama-2",
@@ -2852,6 +2859,7 @@
     "AFJf1uia9oSU3y": "drama-4",
     "AFJf2DHRMHtpDu": "drama-4",
     "AFJf2DHvETyJkX": "drama-4",
+    "AFJf2DJR7e3oH9": "drama-4",
     "AFJf2WsGK8W9T5": "drama-4",
     "AFJf2pT7Gy7UgF": "drama-4",
     "AFJf382xEoiouR": "drama-4",
@@ -3117,6 +3125,7 @@
     "8cZmWj8gahhB5H": "isekai-anime",
     "8cZmXLJNWNuqXd": "isekai-anime",
     "8j5kHUWU93N7xB": "isekai-anime",
+    "8j5kHn6K6syTBM": "isekai-anime",
     "8j5kwycgQUjDo5": "isekai-anime",
     "91MzFmStamGpwq": "isekai-anime",
     "9HhvEnmLGgVSj9": "isekai-anime",
@@ -3671,6 +3680,7 @@
     "ABqrAHL4XKWDao": "news-plus",
     "ABqrAHWXAWfNp7": "news-plus",
     "ABqrAHfzNzG3R1": "news-plus",
+    "ABqrAHoiAkUV2F": "news-plus",
     "ABqrAaVmNX2fLs": "news-plus",
     "ABqrAbHpkyeWcP": "news-plus",
     "ABqrAbKpQDVJs9": "news-plus",
@@ -3900,6 +3910,7 @@
     "9xmeiZ3fMiyusD": "pokemon-1",
     "9xmejT9rBkXr6T": "pokemon-1",
     "9xmejTJKdsyXe7": "pokemon-1",
+    "9xmekMfSUwiu8s": "pokemon-1",
     "9xmekMnRWdzmPD": "pokemon-1",
     "9xmekNLHe8Mkk7": "pokemon-1",
     "9HhvEnumMRFgZM": "pokemon-2",

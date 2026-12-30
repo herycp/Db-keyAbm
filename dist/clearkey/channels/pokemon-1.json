@@ -1,10 +1,10 @@
 {
   "channel_id": "pokemon-1",
-  "updated_at_utc": "2026-12-30T01:02:24.082526+00:00",
-  "total_slots": 65,
+  "updated_at_utc": "2026-12-30T01:12:26.820820+00:00",
+  "total_slots": 66,
   "total_programs": 62,
-  "total_live_vod_keys": 34,
-  "total_unique_kids": 155,
+  "total_live_vod_keys": 35,
+  "total_unique_kids": 156,
   "slots": {
     "91MzDwN3SBf6md": {
       "slot_id": "91MzDwN3SBf6md",
@@ -2346,6 +2346,41 @@
         }
       ]
     },
+    "9xmekMfSUwiu8s": {
+      "slot_id": "9xmekMfSUwiu8s",
+      "keys": [
+        {
+          "kid": "3wYXHdu5Tf6-4z6QLVAFYw",
+          "k": "YpTBfBYNQgilkAB84RrRqw",
+          "kty": "oct"
+        },
+        {
+          "kid": "5VzmomqrTIC0xmEF7jbLWg",
+          "k": "XS7IbETuSBeTBjDJxupvoQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "dm3l9_XXQ0K5ryBmgFS2cQ",
+          "k": "o4AHuWQlRqqFkJoQ6qyyUQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "ePvP50a7SxqQrguySAApEA",
+          "k": "Fm--yFsDR-yvulNwcFzzVA",
+          "kty": "oct"
+        },
+        {
+          "kid": "u2PQGWWJT362_ABkAc7wmQ",
+          "k": "a_Hd-1-YS7q7xFHhL2CWQQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "vvg4ND3kRYWAMQE8S-2QVA",
+          "k": "RUFmDU_JQW6Q4RN0UX0z6g",
+          "kty": "oct"
+        }
+      ]
+    },
     "9xmekMnRWdzmPD": {
       "slot_id": "9xmekMnRWdzmPD",
       "keys": [
@@ -3223,6 +3258,11 @@
       "kty": "oct"
     },
     {
+      "kid": "bLhwDg40RSm2aj95r-fbHw",
+      "k": "9WYATwysT4iWj_aCu_0gog",
+      "kty": "oct"
+    },
+    {
       "kid": "dm3l9_XXQ0K5ryBmgFS2cQ",
       "k": "o4AHuWQlRqqFkJoQ6qyyUQ",
       "kty": "oct"
@@ -3326,6 +3366,7 @@
     "R8UzfLc7RuGGwwHDit-9rw": "opce2CCvTEuF8cYrk4n9uw",
     "SZmSvL_qRuiEIFBLvSs8qg": "ERmrEdpsRFeRF2gEpBaNzg",
     "_TnH8RspRFCaixMWZ6RcOQ": "zncWHr3LRBen8aejDxoa1w",
+    "bLhwDg40RSm2aj95r-fbHw": "9WYATwysT4iWj_aCu_0gog",
     "dm3l9_XXQ0K5ryBmgFS2cQ": "o4AHuWQlRqqFkJoQ6qyyUQ",
     "e5wGTcbpTMWYzT8vsMszjw": "jXvS0mDhSdmYrGJ-8bBvUw",
     "ePvP50a7SxqQrguySAApEA": "Fm--yFsDR-yvulNwcFzzVA",
