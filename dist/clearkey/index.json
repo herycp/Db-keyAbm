@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T02:22:24.559727+00:00",
+  "updated_at_utc": "2026-12-30T02:32:34.938398+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 3734,
+  "total_slots_indexed": 3740,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12420,
+    "unique_kids": 12421,
     "conflicts": 0
   },
   "channels": {
@@ -53,7 +53,7 @@
     },
     "abema-news": {
       "file": "channels/abema-news.json",
-      "slots": 111,
+      "slots": 112,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -102,7 +102,7 @@
     },
     "asia-drama-2": {
       "file": "channels/asia-drama-2.json",
-      "slots": 161,
+      "slots": 162,
       "programs": 155,
       "live_vod_keys": 85,
       "unique_kids": 363
@@ -165,7 +165,7 @@
     },
     "chinese-drama": {
       "file": "channels/chinese-drama.json",
-      "slots": 131,
+      "slots": 132,
       "programs": 144,
       "live_vod_keys": 67,
       "unique_kids": 339
@@ -188,12 +188,12 @@
       "file": "channels/doraemon.json",
       "slots": 6,
       "programs": 0,
-      "live_vod_keys": 19,
-      "unique_kids": 20
+      "live_vod_keys": 20,
+      "unique_kids": 21
     },
     "drama": {
       "file": "channels/drama.json",
-      "slots": 134,
+      "slots": 135,
       "programs": 56,
       "live_vod_keys": 33,
       "unique_kids": 118
@@ -270,7 +270,7 @@
     },
     "isekai-anime-3": {
       "file": "channels/isekai-anime-3.json",
-      "slots": 48,
+      "slots": 49,
       "programs": 160,
       "live_vod_keys": 61,
       "unique_kids": 291
@@ -340,7 +340,7 @@
     },
     "news-plus": {
       "file": "channels/news-plus.json",
-      "slots": 299,
+      "slots": 300,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -950,6 +950,7 @@
     "9B9iEuzeWoHa1V": "abema-news",
     "9B9iG8E3YyjLJB": "abema-news",
     "9HhvC4u8HdVztF": "abema-news",
+    "9HhvC5NuwdjDAw": "abema-news",
     "9HhvCgW7TSZQzB": "abema-news",
     "9HhvDGj95qCVg3": "abema-news",
     "9HhvDH1aSUFevB": "abema-news",
@@ -1586,6 +1587,7 @@
     "9B9jenBMuNyHhZ": "asia-drama-2",
     "9B9jf4ve3wpsAw": "asia-drama-2",
     "9B9jf5mCsDacvj": "asia-drama-2",
+    "9B9kFwsnTmiEaB": "asia-drama-2",
     "9B9kKtTG6VZ3zo": "asia-drama-2",
     "9HhvC4qUJ9CfYB": "asia-drama-2",
     "9HhvC512Mzf2Gw": "asia-drama-2",
@@ -2255,6 +2257,7 @@
     "9B9iJrxh6pGdmH": "chinese-drama",
     "9B9iKAYY4esxzT": "chinese-drama",
     "9B9iKTsD24rvYF": "chinese-drama",
+    "9B9iuip6gwmsjM": "chinese-drama",
     "9B9ixTKNUjojvf": "chinese-drama",
     "9B9ixkuDSaR59q": "chinese-drama",
     "9B9iy4V4QR2QP1": "chinese-drama",
@@ -2585,6 +2588,7 @@
     "9QBhyT29S5KzyV": "drama",
     "9QBiZhy36xExAb": "drama",
     "9QBiaK8j2dTccw": "drama",
+    "9QBibXU6sytwXd": "drama",
     "9QBid3Npozs78s": "drama",
     "9QBidx8MhWh6pP": "drama",
     "8cZkmyvcYT1P8K": "drama-2",
@@ -3223,6 +3227,7 @@
     "8j5kyoTgiSL1qy": "isekai-anime-3",
     "8j5kzQdNe7YgJK": "isekai-anime-3",
     "8j5m11o4ZnmLkf": "isekai-anime-3",
+    "8j5m1KNuXdNfyq": "isekai-anime-3",
     "8v6LzG54GUchcj": "isekai-anime-3",
     "9HhvCNqpFXWHHy": "isekai-anime-3",
     "9HnMAXLJM6EXUK": "isekai-anime-3",
@@ -3778,6 +3783,7 @@
     "B2fq4hDNrTh8Z5": "news-plus",
     "B2fq4hPLAJeUgf": "news-plus",
     "B2fq4hfXdHNG87": "news-plus",
+    "B2fq4hqVGkv6gX": "news-plus",
     "B2fq4hsigJ8B4b": "news-plus",
     "B2fq4zjjkdHrEB": "news-plus",
     "B2fq4zkEQiJgUF": "news-plus",

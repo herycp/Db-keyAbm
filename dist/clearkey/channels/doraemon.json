@@ -1,10 +1,10 @@
 {
   "channel_id": "doraemon",
-  "updated_at_utc": "2026-12-30T02:22:24.559727+00:00",
+  "updated_at_utc": "2026-12-30T02:32:34.938398+00:00",
   "total_slots": 6,
   "total_programs": 0,
-  "total_live_vod_keys": 19,
-  "total_unique_kids": 20,
+  "total_live_vod_keys": 20,
+  "total_unique_kids": 21,
   "slots": {
     "9rFfFnZVwhb8eK": {
       "slot_id": "9rFfFnZVwhb8eK",
@@ -110,6 +110,11 @@
       "kty": "oct"
     },
     {
+      "kid": "2x6gjkEhT-ysbFFGXrHaGw",
+      "k": "hwT0ko-FQVC6H7DIKkxtwA",
+      "kty": "oct"
+    },
+    {
       "kid": "4HkkjXI4QeqDQy3kkVUqow",
       "k": "JMgQ5RfRTSmu9eW-hYafWg",
       "kty": "oct"
@@ -198,6 +203,7 @@
   "kid_index": {
     "16GHBznXTBWdVV434DDx-A": "n-W_RsI-TjKOW8L8Eq0baw",
     "1GmlrrQuSpaGo_YSAvy7Iw": "ONMPKfWbSgmHiKQpVd4Xtg",
+    "2x6gjkEhT-ysbFFGXrHaGw": "hwT0ko-FQVC6H7DIKkxtwA",
     "4HkkjXI4QeqDQy3kkVUqow": "JMgQ5RfRTSmu9eW-hYafWg",
     "4PZjHu3wQvKXwDtQ0C1kuA": "uMXp8M1aT1K7neuoLOQK0w",
     "7Sbc51CRSGGSHLSpJwsKvg": "oH58w2bmQW6LBgoOWUL25A",
