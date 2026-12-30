@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T08:52:31.073051+00:00",
+  "updated_at_utc": "2026-12-30T09:02:27.305981+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 3823,
+  "total_slots_indexed": 3828,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12678,
+    "unique_kids": 12683,
     "conflicts": 0
   },
   "channels": {
@@ -62,8 +62,8 @@
       "file": "channels/abema-special.json",
       "slots": 81,
       "programs": 64,
-      "live_vod_keys": 59,
-      "unique_kids": 147
+      "live_vod_keys": 60,
+      "unique_kids": 148
     },
     "anime-live": {
       "file": "channels/anime-live.json",
@@ -97,8 +97,8 @@
       "file": "channels/asia-drama.json",
       "slots": 172,
       "programs": 134,
-      "live_vod_keys": 65,
-      "unique_kids": 297
+      "live_vod_keys": 68,
+      "unique_kids": 300
     },
     "asia-drama-2": {
       "file": "channels/asia-drama-2.json",
@@ -193,7 +193,7 @@
     },
     "drama": {
       "file": "channels/drama.json",
-      "slots": 139,
+      "slots": 140,
       "programs": 56,
       "live_vod_keys": 34,
       "unique_kids": 119
@@ -305,7 +305,7 @@
     },
     "lovecomedy-anime": {
       "file": "channels/lovecomedy-anime.json",
-      "slots": 52,
+      "slots": 53,
       "programs": 103,
       "live_vod_keys": 96,
       "unique_kids": 275
@@ -356,8 +356,8 @@
       "file": "channels/noah.json",
       "slots": 1,
       "programs": 59,
-      "live_vod_keys": 26,
-      "unique_kids": 74
+      "live_vod_keys": 27,
+      "unique_kids": 75
     },
     "onepiece": {
       "file": "channels/onepiece.json",
@@ -382,14 +382,14 @@
     },
     "poker": {
       "file": "channels/poker.json",
-      "slots": 61,
+      "slots": 62,
       "programs": 16,
       "live_vod_keys": 45,
       "unique_kids": 59
     },
     "rizin": {
       "file": "channels/rizin.json",
-      "slots": 3,
+      "slots": 4,
       "programs": 1,
       "live_vod_keys": 24,
       "unique_kids": 32
@@ -410,7 +410,7 @@
     },
     "special-plus": {
       "file": "channels/special-plus.json",
-      "slots": 50,
+      "slots": 51,
       "programs": 67,
       "live_vod_keys": 51,
       "unique_kids": 118
@@ -2593,6 +2593,7 @@
     "9HhvG1ebBH53g3": "drama",
     "9HnMB8E1ECnQwq": "drama",
     "9HnMqvv4TUkr1u": "drama",
+    "9HnPBqt1ssK3PD": "drama",
     "9LvhVhpYuNZ3p3": "drama",
     "9LvhW1Qq2ShUrj": "drama",
     "9LvhW1sEoYb287": "drama",
@@ -3576,6 +3577,7 @@
     "8frzP6B2LAeVGs": "lovecomedy-anime",
     "8frzPPksJ1FpW3": "lovecomedy-anime",
     "8frzPzvZDgUUxP": "lovecomedy-anime",
+    "A24rwvbpxDJqpK": "lovecomedy-anime",
     "ArtqsqwU7XmMz7": "lovecomedy-anime",
     "B2fq4hF9QiKc6s": "lovecomedy-anime",
     "B2fq4zpzNYvwL3": "lovecomedy-anime",
@@ -4043,6 +4045,7 @@
     "8conNgppbWqzhV": "poker",
     "8conPJUP2a9ZaP": "poker",
     "8conPJYaVjkpDM": "poker",
+    "8conPJuJGhLTQB": "poker",
     "8conPbrUmqm5yZ": "poker",
     "8conPcARtcvkhD": "poker",
     "8conPcKQT1Wb43": "poker",
@@ -4093,6 +4096,7 @@
     "9B9iEvh6R1kebZ": "rizin",
     "9xmeirHAy9uaGP": "rizin",
     "9xmejkUqW6JvJT": "rizin",
+    "AkdcmfoLieXUX9": "rizin",
     "8g5Wy2hEcfx7qq": "shinchan",
     "9xmeh3BwPDi4Yf": "shinchan",
     "9xmehLTVq9xmju": "shinchan",
@@ -4170,6 +4174,7 @@
     "9xmehL9togYbLb": "special-plus",
     "9xmeheFAAT5DYj": "special-plus",
     "9xmejT7rfG5nEj": "special-plus",
+    "9xmejTBsQogAbq": "special-plus",
     "9xmek4VUwVBKMZ": "special-plus",
     "9xmek4Xb3Rebd9": "special-plus",
     "9xmek53MyKnwrf": "special-plus",
