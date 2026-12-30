@@ -1,10 +1,10 @@
 {
   "channel_id": "shinchan",
-  "updated_at_utc": "2026-12-30T12:52:30.188260+00:00",
+  "updated_at_utc": "2026-12-30T13:02:32.097805+00:00",
   "total_slots": 56,
   "total_programs": 8,
-  "total_live_vod_keys": 89,
-  "total_unique_kids": 89,
+  "total_live_vod_keys": 90,
+  "total_unique_kids": 90,
   "slots": {
     "8g5Wvbo3CpX1uy": {
       "slot_id": "8g5Wvbo3CpX1uy",
@@ -1144,6 +1144,11 @@
       "kty": "oct"
     },
     {
+      "kid": "7uzLKulgSOWPzsUiTus9-A",
+      "k": "PFtgl_LOSleXKhzie0dETg",
+      "kty": "oct"
+    },
+    {
       "kid": "8wNTR9UaTKCLNutWej57mA",
       "k": "Mk9goVU3Twi2i1u5sBRElw",
       "kty": "oct"
@@ -1558,6 +1563,7 @@
     "4XoAPYJyRPiKiPHIgOFRgg": "wn1NVELNQw-M9DQLo-TL_w",
     "5EYkwUXpTPqxqA9Bv-8mzA": "pWrH2EziRvW2q5uWcQRLTQ",
     "5b_EquKKQHWqGw0eVJ6tfQ": "7vY7TD8DTAO3RPXk6e2ncw",
+    "7uzLKulgSOWPzsUiTus9-A": "PFtgl_LOSleXKhzie0dETg",
     "8wNTR9UaTKCLNutWej57mA": "Mk9goVU3Twi2i1u5sBRElw",
     "9Bki-ntoSHOsCxkqdq572g": "U7RiSzKwSR29cq1FXGI6XQ",
     "9CADDgQgT56edADMxw-SQQ": "jhyd6IWXR6yYQ8Y2K_MWwQ",
