@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T01:12:26.820820+00:00",
+  "updated_at_utc": "2026-12-30T01:22:42.735368+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3726,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12371,
+    "unique_kids": 12377,
     "conflicts": 0
   },
   "channels": {
@@ -97,29 +97,29 @@
       "file": "channels/asia-drama.json",
       "slots": 167,
       "programs": 134,
-      "live_vod_keys": 59,
+      "live_vod_keys": 61,
       "unique_kids": 293
     },
     "asia-drama-2": {
       "file": "channels/asia-drama-2.json",
       "slots": 160,
       "programs": 155,
-      "live_vod_keys": 84,
-      "unique_kids": 362
+      "live_vod_keys": 85,
+      "unique_kids": 363
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
       "slots": 121,
       "programs": 112,
-      "live_vod_keys": 55,
-      "unique_kids": 270
+      "live_vod_keys": 56,
+      "unique_kids": 271
     },
     "asia-historical": {
       "file": "channels/asia-historical.json",
       "slots": 114,
       "programs": 106,
-      "live_vod_keys": 47,
-      "unique_kids": 260
+      "live_vod_keys": 48,
+      "unique_kids": 261
     },
     "asia-love-comedy": {
       "file": "channels/asia-love-comedy.json",
@@ -188,8 +188,8 @@
       "file": "channels/doraemon.json",
       "slots": 6,
       "programs": 0,
-      "live_vod_keys": 13,
-      "unique_kids": 14
+      "live_vod_keys": 15,
+      "unique_kids": 16
     },
     "drama": {
       "file": "channels/drama.json",
@@ -384,8 +384,8 @@
       "file": "channels/poker.json",
       "slots": 54,
       "programs": 16,
-      "live_vod_keys": 37,
-      "unique_kids": 51
+      "live_vod_keys": 38,
+      "unique_kids": 52
     },
     "rizin": {
       "file": "channels/rizin.json",
