@@ -1,7 +1,7 @@
 {
   "channel_id": "bungosd",
-  "updated_at_utc": "2026-12-30T04:52:25.265073+00:00",
-  "total_slots": 10,
+  "updated_at_utc": "2026-12-30T05:02:29.655669+00:00",
+  "total_slots": 11,
   "total_programs": 0,
   "total_live_vod_keys": 36,
   "total_unique_kids": 61,
@@ -197,6 +197,71 @@
         {
           "kid": "zsQxdCneTeG0WgsS-EqCzw",
           "k": "jTTabw-VRQO3tqKyrXkIzQ",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9HhvDti7hujRX5": {
+      "slot_id": "9HhvDti7hujRX5",
+      "keys": [
+        {
+          "kid": "4VZo4lxaTDqQErgPdkL5vQ",
+          "k": "j7J8R-VzTI2ko9XdlQihEw",
+          "kty": "oct"
+        },
+        {
+          "kid": "Hia9GMDXS0u-snGxBwJWLg",
+          "k": "aNstQBIoRKGgYbEYPSsPfg",
+          "kty": "oct"
+        },
+        {
+          "kid": "OU-vz-qjSZaX7Guls0C9mQ",
+          "k": "1PbYPUsJSnK0fidb9_-oJA",
+          "kty": "oct"
+        },
+        {
+          "kid": "SdmlJImtSduVKES0_t33xA",
+          "k": "LCi0HTncRQ-aautmpe52EQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "VLeMr-JkRKSns7IZeyntBg",
+          "k": "eegoTXtyR9aC7HOTCD7fGw",
+          "kty": "oct"
+        },
+        {
+          "kid": "ZTS5iQMeRdua-att6THbIA",
+          "k": "CMH65MolTumhzKYEw_JpnA",
+          "kty": "oct"
+        },
+        {
+          "kid": "_zlcrtpuT9GVitpRKCFriA",
+          "k": "239gpHT9T5ebHF3AyQNkrg",
+          "kty": "oct"
+        },
+        {
+          "kid": "eCgi7Zc3S-Wef8d1limH6w",
+          "k": "TIM4HrQ9Qx6KR37tRMh-Ew",
+          "kty": "oct"
+        },
+        {
+          "kid": "iHsVeTXZR4ikr3YaF7FqrQ",
+          "k": "9qwm7ZsUQF6rBOJzT-u7oQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "k1MgKlaFQbGV8tHP90XRPg",
+          "k": "ccqMaWwQRiSl9OdvRECaCQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "vc8_-x1nTqqwmYJRcYDZOw",
+          "k": "4okYpNp0RzOhrdaP_4XW3w",
+          "kty": "oct"
+        },
+        {
+          "kid": "zRxNsbBVTiu06pWSRhiwDA",
+          "k": "ro72D-JWSEeAVw8KkV04JA",
           "kty": "oct"
         }
       ]
