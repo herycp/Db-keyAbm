@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T21:02:27.300617+00:00",
+  "updated_at_utc": "2026-12-30T21:12:24.228167+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4013,
   "total_programs_indexed": 6827,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13097,
+    "unique_kids": 13110,
     "conflicts": 0
   },
   "channels": {
@@ -104,8 +104,8 @@
       "file": "channels/asia-drama-2.json",
       "slots": 175,
       "programs": 186,
-      "live_vod_keys": 73,
-      "unique_kids": 384
+      "live_vod_keys": 74,
+      "unique_kids": 385
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
@@ -286,8 +286,8 @@
       "file": "channels/k-world.json",
       "slots": 175,
       "programs": 107,
-      "live_vod_keys": 45,
-      "unique_kids": 216
+      "live_vod_keys": 46,
+      "unique_kids": 217
     },
     "keirin-auto": {
       "file": "channels/keirin-auto.json",
@@ -307,15 +307,15 @@
       "file": "channels/lovecomedy-anime.json",
       "slots": 54,
       "programs": 128,
-      "live_vod_keys": 85,
-      "unique_kids": 287
+      "live_vod_keys": 86,
+      "unique_kids": 288
     },
     "mahjong": {
       "file": "channels/mahjong.json",
       "slots": 4,
       "programs": 123,
-      "live_vod_keys": 33,
-      "unique_kids": 149
+      "live_vod_keys": 42,
+      "unique_kids": 158
     },
     "mahjong-2": {
       "file": "channels/mahjong-2.json",
@@ -412,8 +412,8 @@
       "file": "channels/special-plus.json",
       "slots": 52,
       "programs": 86,
-      "live_vod_keys": 48,
-      "unique_kids": 121
+      "live_vod_keys": 49,
+      "unique_kids": 122
     },
     "special-plus-2": {
       "file": "channels/special-plus-2.json",
