@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T20:22:51.289204+00:00",
+  "updated_at_utc": "2026-12-30T20:32:26.042859+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 4004,
+  "total_slots_indexed": 4007,
   "total_programs_indexed": 6827,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13071,
+    "unique_kids": 13072,
     "conflicts": 0
   },
   "channels": {
@@ -165,7 +165,7 @@
     },
     "chinese-drama": {
       "file": "channels/chinese-drama.json",
-      "slots": 140,
+      "slots": 141,
       "programs": 170,
       "live_vod_keys": 62,
       "unique_kids": 359
@@ -200,7 +200,7 @@
     },
     "drama-2": {
       "file": "channels/drama-2.json",
-      "slots": 184,
+      "slots": 185,
       "programs": 37,
       "live_vod_keys": 17,
       "unique_kids": 78
@@ -286,8 +286,8 @@
       "file": "channels/k-world.json",
       "slots": 174,
       "programs": 107,
-      "live_vod_keys": 44,
-      "unique_kids": 215
+      "live_vod_keys": 45,
+      "unique_kids": 216
     },
     "keirin-auto": {
       "file": "channels/keirin-auto.json",
@@ -396,7 +396,7 @@
     },
     "shinchan": {
       "file": "channels/shinchan.json",
-      "slots": 61,
+      "slots": 62,
       "programs": 32,
       "live_vod_keys": 69,
       "unique_kids": 92
@@ -2384,6 +2384,7 @@
     "9B9izGZGFLqMcK": "chinese-drama",
     "9B9jaXW9vDkJoR": "chinese-drama",
     "9B9jb8fqqtxyFm": "chinese-drama",
+    "9B9jbSFgojaJUw": "chinese-drama",
     "9B9jdG1Ri1nAzj": "chinese-drama",
     "9B9jdZbGfrPWDu": "chinese-drama",
     "9B9jdsB7dgzqT5": "chinese-drama",
@@ -2915,6 +2916,7 @@
     "AFJffWS3UoDvgP": "drama-2",
     "AFJffWSYMyJRD1": "drama-2",
     "AFJfg7bjQUSb8j": "drama-2",
+    "AFJfgRC5FV8QtX": "drama-2",
     "AFJfgimRL9fFb5": "drama-2",
     "AFJfhKw7Fpsv3R": "drama-2",
     "AFJfhw6oBW6aVm": "drama-2",
@@ -4270,6 +4272,7 @@
     "9xmehdrBRa1HWX": "shinchan",
     "9xmeheEJscn8NB": "shinchan",
     "9xmehw9LbyUVV1": "shinchan",
+    "9xmeiEiTFyEYV5": "shinchan",
     "9xmeiFew3RFtNb": "shinchan",
     "9xmeir4Hmq5a4F": "shinchan",
     "9xmeir6FGjpbbm": "shinchan",
