@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-30T04:22:27.406388+00:00",
+  "updated_at_utc": "2026-12-30T04:32:27.385111+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 3758,
+  "total_slots_indexed": 3766,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
@@ -11,7 +11,7 @@
   "channels": {
     "00s-anime-1": {
       "file": "channels/00s-anime-1.json",
-      "slots": 61,
+      "slots": 62,
       "programs": 93,
       "live_vod_keys": 81,
       "unique_kids": 201
@@ -74,7 +74,7 @@
     },
     "anime-live2": {
       "file": "channels/anime-live2.json",
-      "slots": 38,
+      "slots": 39,
       "programs": 192,
       "live_vod_keys": 119,
       "unique_kids": 465
@@ -95,14 +95,14 @@
     },
     "asia-drama": {
       "file": "channels/asia-drama.json",
-      "slots": 168,
+      "slots": 169,
       "programs": 134,
       "live_vod_keys": 62,
       "unique_kids": 294
     },
     "asia-drama-2": {
       "file": "channels/asia-drama-2.json",
-      "slots": 163,
+      "slots": 164,
       "programs": 155,
       "live_vod_keys": 85,
       "unique_kids": 363
@@ -172,7 +172,7 @@
     },
     "conan": {
       "file": "channels/conan.json",
-      "slots": 56,
+      "slots": 57,
       "programs": 53,
       "live_vod_keys": 35,
       "unique_kids": 145
@@ -263,7 +263,7 @@
     },
     "isekai-anime-2": {
       "file": "channels/isekai-anime-2.json",
-      "slots": 40,
+      "slots": 41,
       "programs": 169,
       "live_vod_keys": 96,
       "unique_kids": 375
@@ -340,7 +340,7 @@
     },
     "news-plus": {
       "file": "channels/news-plus.json",
-      "slots": 301,
+      "slots": 302,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -375,7 +375,7 @@
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
-      "slots": 31,
+      "slots": 32,
       "programs": 151,
       "live_vod_keys": 106,
       "unique_kids": 283
@@ -471,6 +471,7 @@
     "9HnMAEPFNnWGz3": "00s-anime-1",
     "9HnMAX5oTj8wqH": "00s-anime-1",
     "9HnMAXHMjWcGFq": "00s-anime-1",
+    "9HnMAXWiNDjMEF": "00s-anime-1",
     "9LvhUoXVy3oKPm": "00s-anime-1",
     "9LvhV76r3iLA6K": "00s-anime-1",
     "9LvhV77LvtQecw": "00s-anime-1",
@@ -1274,6 +1275,7 @@
     "9Rg6TkSRuXEEQF": "anime-live2",
     "9Rg78Z8V8oCfUK": "anime-live2",
     "9xmeiZ2eE1XNoH": "anime-live2",
+    "9xmejAEUEywSKR": "anime-live2",
     "9xmekNCnhXJLPH": "anime-live2",
     "ABqrD1Lbj7vGTR": "anime-live2",
     "ABqrDJvSgxXbgb": "anime-live2",
@@ -1400,6 +1402,7 @@
     "9B9jceLdrrVB5Z": "asia-drama",
     "9B9kGEhKEn2HEw": "asia-drama",
     "9B9kGYHACcdcU7": "asia-drama",
+    "9B9kGZ7yTSwdCs": "asia-drama",
     "9B9kHT2h68Tc9d": "asia-drama",
     "9HhvCNQzQqHYzT": "asia-drama",
     "9HhvCgK66cjs99": "asia-drama",
@@ -1566,6 +1569,7 @@
     "9B9iJrNqfifLaT": "asia-drama-2",
     "9B9iJsDQUzR6LF": "asia-drama-2",
     "9B9iK9xgdZGfod": "asia-drama-2",
+    "9B9iKAXpznspLP": "asia-drama-2",
     "9B9iKAoFSq2RZR": "asia-drama-2",
     "9B9iKTYXbPt12o": "asia-drama-2",
     "9B9iKUP6Qfdknb": "asia-drama-2",
@@ -2357,6 +2361,7 @@
     "8j5kJgYqpbquAf": "conan",
     "8j5kJz8gnSTEPq": "conan",
     "8j5kKHiXkH4Zd1": "conan",
+    "8j5kKbJNi7ftrB": "conan",
     "8j5kyVEu3spLEj": "conan",
     "8j5kynpk1iRfTu": "conan",
     "91MzBWZsRxUgBR": "conan",
@@ -3188,6 +3193,7 @@
     "8frzMsWq3VXLAT": "isekai-anime-2",
     "8fwPvAu6TjW6MV": "isekai-anime-2",
     "8fwPvUUwRa7Raf": "isekai-anime-2",
+    "8fwPvn4nPQikoq": "isekai-anime-2",
     "8fwQbHAzer5rej": "isekai-anime-2",
     "9HnM7Vz9G1rrRd": "isekai-anime-2",
     "9HnM91ZTuh88sR": "isekai-anime-2",
@@ -3666,6 +3672,7 @@
     "ABqr8mK8EvEsWo": "news-plus",
     "ABqr8mULLX8KiP": "news-plus",
     "ABqr8mfnWyNoiP": "news-plus",
+    "ABqr8mzTweMjDq": "news-plus",
     "ABqr94hGMc1pum": "news-plus",
     "ABqr94pj2VX47h": "news-plus",
     "ABqr956fiE87af": "news-plus",
@@ -3939,6 +3946,7 @@
     "9xmekMfSUwiu8s": "pokemon-1",
     "9xmekMnRWdzmPD": "pokemon-1",
     "9xmekNLHe8Mkk7": "pokemon-1",
+    "9HhvCfmsYbb55y": "pokemon-2",
     "9HhvEnumMRFgZM": "pokemon-2",
     "9LvhUoctDQpQnB": "pokemon-2",
     "9LvhV7CjBFRk1M": "pokemon-2",
