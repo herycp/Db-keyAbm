@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T08:12:29.845747+00:00",
+  "updated_at_utc": "2026-12-30T08:22:25.392592+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 3816,
+  "total_slots_indexed": 3823,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12620,
+    "unique_kids": 12646,
     "conflicts": 0
   },
   "channels": {
@@ -102,7 +102,7 @@
     },
     "asia-drama-2": {
       "file": "channels/asia-drama-2.json",
-      "slots": 166,
+      "slots": 167,
       "programs": 155,
       "live_vod_keys": 90,
       "unique_kids": 368
@@ -158,7 +158,7 @@
     },
     "chibimaruko": {
       "file": "channels/chibimaruko.json",
-      "slots": 43,
+      "slots": 44,
       "programs": 72,
       "live_vod_keys": 51,
       "unique_kids": 225
@@ -186,7 +186,7 @@
     },
     "doraemon": {
       "file": "channels/doraemon.json",
-      "slots": 9,
+      "slots": 10,
       "programs": 0,
       "live_vod_keys": 30,
       "unique_kids": 31
@@ -207,7 +207,7 @@
     },
     "drama-4": {
       "file": "channels/drama-4.json",
-      "slots": 131,
+      "slots": 132,
       "programs": 32,
       "live_vod_keys": 20,
       "unique_kids": 54
@@ -270,7 +270,7 @@
     },
     "isekai-anime-3": {
       "file": "channels/isekai-anime-3.json",
-      "slots": 49,
+      "slots": 50,
       "programs": 160,
       "live_vod_keys": 61,
       "unique_kids": 291
@@ -307,8 +307,8 @@
       "file": "channels/lovecomedy-anime.json",
       "slots": 52,
       "programs": 103,
-      "live_vod_keys": 71,
-      "unique_kids": 250
+      "live_vod_keys": 96,
+      "unique_kids": 275
     },
     "mahjong": {
       "file": "channels/mahjong.json",
@@ -326,7 +326,7 @@
     },
     "monogatari": {
       "file": "channels/monogatari.json",
-      "slots": 22,
+      "slots": 23,
       "programs": 66,
       "live_vod_keys": 70,
       "unique_kids": 116
@@ -340,7 +340,7 @@
     },
     "news-plus": {
       "file": "channels/news-plus.json",
-      "slots": 305,
+      "slots": 306,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -384,8 +384,8 @@
       "file": "channels/poker.json",
       "slots": 61,
       "programs": 16,
-      "live_vod_keys": 44,
-      "unique_kids": 58
+      "live_vod_keys": 45,
+      "unique_kids": 59
     },
     "rizin": {
       "file": "channels/rizin.json",
@@ -1592,6 +1592,7 @@
     "9B9iv25GE7QHT5": "asia-drama-2",
     "9B9iv2uq3PA3Cs": "asia-drama-2",
     "9B9ivKf7Bx1cgF": "asia-drama-2",
+    "9B9ivLEFZBcmD1": "asia-drama-2",
     "9B9ivLVg1DmNS3": "asia-drama-2",
     "9B9ivdEx9ncwuR": "asia-drama-2",
     "9B9ivvpo7dEH8b": "asia-drama-2",
@@ -2232,6 +2233,7 @@
     "8j5kKu5d9EMrF1": "chibimaruko",
     "8j5kLCfU74yBUB": "chibimaruko",
     "8j5kLWFK4uaWhM": "chibimaruko",
+    "8j5kLoqA2kBqvX": "chibimaruko",
     "8j5kzhmgNWLHK5": "chibimaruko",
     "8j5m11MXLLwcYF": "chibimaruko",
     "8j5m1JwNJBYwmR": "chibimaruko",
@@ -2486,6 +2488,7 @@
     "9xmemHMohhEtyV": "dailylife-anime",
     "9xmemaTFvTJsYB": "dailylife-anime",
     "EoYHKykkYzddU3": "dailylife-anime",
+    "8g5WxigX7rqmLs": "doraemon",
     "9rFfFmsD8WF5qq": "doraemon",
     "9rFfFnZVwhb8eK": "doraemon",
     "9rFfGgy86yybvP": "doraemon",
@@ -2918,6 +2921,7 @@
     "AFJf2WsGK8W9T5": "drama-4",
     "AFJf2WtG5Uf8WK": "drama-4",
     "AFJf2pT7Gy7UgF": "drama-4",
+    "AFJf2pU73KGTjV": "drama-4",
     "AFJf382xEoiouR": "drama-4",
     "AFJf383T7yoJS3": "drama-4",
     "AFJf3RdJ5pQdfD": "drama-4",
@@ -3277,6 +3281,7 @@
     "8j5kKuXANgBaTR": "isekai-anime-3",
     "8j5kLD71LWnugb": "isekai-anime-3",
     "8j5kLWgrJMQEum": "isekai-anime-3",
+    "8j5kLpGhGC1a8w": "isekai-anime-3",
     "8j5kyoTgiSL1qy": "isekai-anime-3",
     "8j5kzQdNe7YgJK": "isekai-anime-3",
     "8j5m11o4ZnmLkf": "isekai-anime-3",
@@ -3596,6 +3601,7 @@
     "AFJezgoBHF9aSK": "monogatari",
     "AFJezh5CbC6huZ": "monogatari",
     "AFJf1Jcv7BaniT": "monogatari",
+    "AFJf1JghS4QPP5": "monogatari",
     "AFJf1cSDuc4sUs": "monogatari",
     "AFJf1uiW6FnugK": "monogatari",
     "AFJf1uurHyKMxj": "monogatari",
@@ -3693,6 +3699,7 @@
     "9Rg58RsuFuxBcK": "news-plus",
     "9Rg58SGJrBuVDy": "news-plus",
     "9Rg58ShDBxqjuZ": "news-plus",
+    "9Rg58jXVWqpAw9": "news-plus",
     "9Rg5935qicfCSB": "news-plus",
     "9Rg593Q1FApBZq": "news-plus",
     "9Rg593gSazS5Gs": "news-plus",
