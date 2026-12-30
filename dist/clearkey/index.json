@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T03:12:29.764017+00:00",
+  "updated_at_utc": "2026-12-30T03:22:29.680009+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3756,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12456,
+    "unique_kids": 12457,
     "conflicts": 0
   },
   "channels": {
@@ -384,8 +384,8 @@
       "file": "channels/poker.json",
       "slots": 56,
       "programs": 16,
-      "live_vod_keys": 39,
-      "unique_kids": 53
+      "live_vod_keys": 40,
+      "unique_kids": 54
     },
     "rizin": {
       "file": "channels/rizin.json",
@@ -398,8 +398,8 @@
       "file": "channels/shinchan.json",
       "slots": 50,
       "programs": 8,
-      "live_vod_keys": 69,
-      "unique_kids": 69
+      "live_vod_keys": 73,
+      "unique_kids": 73
     },
     "shogi": {
       "file": "channels/shogi.json",
