@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T02:42:35.362266+00:00",
+  "updated_at_utc": "2026-12-30T02:52:29.176816+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3740,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12423,
+    "unique_kids": 12455,
     "conflicts": 0
   },
   "channels": {
@@ -41,8 +41,8 @@
       "file": "channels/abema-anime-2.json",
       "slots": 38,
       "programs": 182,
-      "live_vod_keys": 59,
-      "unique_kids": 348
+      "live_vod_keys": 83,
+      "unique_kids": 372
     },
     "abema-anime-3": {
       "file": "channels/abema-anime-3.json",
@@ -62,8 +62,8 @@
       "file": "channels/abema-special.json",
       "slots": 81,
       "programs": 64,
-      "live_vod_keys": 52,
-      "unique_kids": 140
+      "live_vod_keys": 54,
+      "unique_kids": 142
     },
     "anime-live": {
       "file": "channels/anime-live.json",
@@ -111,8 +111,8 @@
       "file": "channels/asia-drama-4.json",
       "slots": 122,
       "programs": 112,
-      "live_vod_keys": 56,
-      "unique_kids": 271
+      "live_vod_keys": 58,
+      "unique_kids": 273
     },
     "asia-historical": {
       "file": "channels/asia-historical.json",
@@ -370,8 +370,8 @@
       "file": "channels/pokemon-1.json",
       "slots": 66,
       "programs": 62,
-      "live_vod_keys": 35,
-      "unique_kids": 156
+      "live_vod_keys": 36,
+      "unique_kids": 157
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
@@ -405,15 +405,15 @@
       "file": "channels/shogi.json",
       "slots": 0,
       "programs": 18,
-      "live_vod_keys": 12,
-      "unique_kids": 27
+      "live_vod_keys": 13,
+      "unique_kids": 28
     },
     "special-plus": {
       "file": "channels/special-plus.json",
       "slots": 49,
       "programs": 67,
-      "live_vod_keys": 48,
-      "unique_kids": 115
+      "live_vod_keys": 50,
+      "unique_kids": 117
     },
     "special-plus-2": {
       "file": "channels/special-plus-2.json",
@@ -440,8 +440,8 @@
       "file": "channels/world-sports.json",
       "slots": 4,
       "programs": 46,
-      "live_vod_keys": 27,
-      "unique_kids": 58
+      "live_vod_keys": 28,
+      "unique_kids": 59
     }
   },
   "slot_to_channel": {

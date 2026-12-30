@@ -1,10 +1,10 @@
 {
   "channel_id": "shogi",
-  "updated_at_utc": "2026-12-30T02:42:35.362266+00:00",
+  "updated_at_utc": "2026-12-30T02:52:29.176816+00:00",
   "total_slots": 0,
   "total_programs": 18,
-  "total_live_vod_keys": 12,
-  "total_unique_kids": 27,
+  "total_live_vod_keys": 13,
+  "total_unique_kids": 28,
   "slots": {},
   "programs": {
     "268-89_s11_p29": {
@@ -228,6 +228,11 @@
   },
   "live_vod_keys": [
     {
+      "kid": "8aeu3KjKShmAPBznw7bRGg",
+      "k": "x6LPf62DQEaO66eqOrsNTw",
+      "kty": "oct"
+    },
+    {
       "kid": "AlYkdGmaSaCP-ASODVFnMg",
       "k": "3XqYfwsrTf6fpnT5sRwq5A",
       "kty": "oct"
@@ -289,6 +294,7 @@
     }
   ],
   "kid_index": {
+    "8aeu3KjKShmAPBznw7bRGg": "x6LPf62DQEaO66eqOrsNTw",
     "AlYkdGmaSaCP-ASODVFnMg": "3XqYfwsrTf6fpnT5sRwq5A",
     "EzOY5tmGRJm4cQtADMxqYw": "GxSeYWuBQu2SQzymd3htmg",
     "FSa6fmZWRw2DBAyU1MXoeA": "eAW227LpToGKerfjQK8rFQ",
