@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T20:02:26.787900+00:00",
+  "updated_at_utc": "2026-12-30T20:12:27.138421+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4004,
   "total_programs_indexed": 6827,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13054,
+    "unique_kids": 13057,
     "conflicts": 0
   },
   "channels": {
@@ -167,8 +167,8 @@
       "file": "channels/chinese-drama.json",
       "slots": 140,
       "programs": 170,
-      "live_vod_keys": 59,
-      "unique_kids": 356
+      "live_vod_keys": 62,
+      "unique_kids": 359
     },
     "conan": {
       "file": "channels/conan.json",
