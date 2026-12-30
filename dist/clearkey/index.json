@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T01:22:42.735368+00:00",
+  "updated_at_utc": "2026-12-30T01:32:23.004018+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 3726,
+  "total_slots_indexed": 3732,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12377,
+    "unique_kids": 12382,
     "conflicts": 0
   },
   "channels": {
@@ -95,28 +95,28 @@
     },
     "asia-drama": {
       "file": "channels/asia-drama.json",
-      "slots": 167,
+      "slots": 168,
       "programs": 134,
       "live_vod_keys": 61,
       "unique_kids": 293
     },
     "asia-drama-2": {
       "file": "channels/asia-drama-2.json",
-      "slots": 160,
+      "slots": 161,
       "programs": 155,
       "live_vod_keys": 85,
       "unique_kids": 363
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
-      "slots": 121,
+      "slots": 122,
       "programs": 112,
       "live_vod_keys": 56,
       "unique_kids": 271
     },
     "asia-historical": {
       "file": "channels/asia-historical.json",
-      "slots": 114,
+      "slots": 115,
       "programs": 106,
       "live_vod_keys": 48,
       "unique_kids": 261
@@ -188,12 +188,12 @@
       "file": "channels/doraemon.json",
       "slots": 6,
       "programs": 0,
-      "live_vod_keys": 15,
-      "unique_kids": 16
+      "live_vod_keys": 19,
+      "unique_kids": 20
     },
     "drama": {
       "file": "channels/drama.json",
-      "slots": 133,
+      "slots": 134,
       "programs": 56,
       "live_vod_keys": 32,
       "unique_kids": 117
@@ -293,8 +293,8 @@
       "file": "channels/keirin-auto.json",
       "slots": 0,
       "programs": 1,
-      "live_vod_keys": 12,
-      "unique_kids": 16
+      "live_vod_keys": 13,
+      "unique_kids": 17
     },
     "late-night-anime": {
       "file": "channels/late-night-anime.json",
@@ -382,7 +382,7 @@
     },
     "poker": {
       "file": "channels/poker.json",
-      "slots": 54,
+      "slots": 55,
       "programs": 16,
       "live_vod_keys": 38,
       "unique_kids": 52
@@ -1391,6 +1391,7 @@
     "9B9jb9GEJVkXgT": "asia-drama",
     "9B9jbS1G1W3rAs": "asia-drama",
     "9B9jbjb6yLfBQ3": "asia-drama",
+    "9B9jbkRvEAyC8o": "asia-drama",
     "9B9jc3AwwBGWdD": "asia-drama",
     "9B9jcLknu1sqrP": "asia-drama",
     "9B9jceLdrrVB5Z": "asia-drama",
@@ -1579,6 +1580,7 @@
     "9B9jaXBUVYmPHy": "asia-drama-2",
     "9B9jaY23JpX93m": "asia-drama-2",
     "9B9jb8MARDz3kK": "asia-drama-2",
+    "9B9jb9BjEVjoW7": "asia-drama-2",
     "9B9jbjWrLuCiCf": "asia-drama-2",
     "9B9jemLo67DXwm": "asia-drama-2",
     "9B9jenBMuNyHhZ": "asia-drama-2",
@@ -1692,6 +1694,7 @@
     "8xENfFrgrMkBpT": "asia-drama-4",
     "8xENfYXoQXDpk7": "asia-drama-4",
     "8xEPL4Yk5dictX": "asia-drama-4",
+    "8xEPzsEoJuh3xb": "asia-drama-4",
     "9B9iEvPD1vJVmZ": "asia-drama-4",
     "9B9iEvaTF3zr2T": "asia-drama-4",
     "9B9iFq52wLCSaT": "asia-drama-4",
@@ -1824,6 +1827,7 @@
     "8v6NPodKrAswyy": "asia-historical",
     "8v6P3hZrBw2PNX": "asia-historical",
     "8xENgTNuo9pMqy": "asia-historical",
+    "8xENgkxkkzRh59": "asia-historical",
     "8xEPMG4y2Rnnv3": "asia-historical",
     "8xEQ24m2FhmDz7": "asia-historical",
     "9HhvC4u8HdWLNB": "asia-historical",
@@ -2571,6 +2575,7 @@
     "9QBhup2WmC6Wn3": "drama",
     "9QBhv7cMj2hr1D": "drama",
     "9QBhvRCCgsKBEP": "drama",
+    "9QBhvin3ehvWTZ": "drama",
     "9QBhwdX5f3g1cT": "drama",
     "9QBhww6vctHLqd": "drama",
     "9QBhxEgmaitg4o": "drama",
@@ -3948,6 +3953,7 @@
     "8conMBNDBPxPF5": "poker",
     "8conMBZf8m9CxX": "poker",
     "8conMV2365epYw": "poker",
+    "8conMnJj5Wyxhd": "poker",
     "8conMnQvyj9pbH": "poker",
     "8conN69iaiJskb": "poker",
     "8conNPg5UsubRh": "poker",
