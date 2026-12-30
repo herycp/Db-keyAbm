@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T14:32:32.477680+00:00",
+  "updated_at_utc": "2026-12-30T14:42:28.845608+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3915,
   "total_programs_indexed": 6827,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12814,
+    "unique_kids": 12818,
     "conflicts": 0
   },
   "channels": {
@@ -76,7 +76,7 @@
       "file": "channels/anime-live2.json",
       "slots": 41,
       "programs": 229,
-      "live_vod_keys": 82,
+      "live_vod_keys": 81,
       "unique_kids": 465
     },
     "anime-live3": {
@@ -111,7 +111,7 @@
       "file": "channels/asia-drama-4.json",
       "slots": 128,
       "programs": 130,
-      "live_vod_keys": 47,
+      "live_vod_keys": 46,
       "unique_kids": 282
     },
     "asia-historical": {
@@ -132,14 +132,14 @@
       "file": "channels/asia-loveromance.json",
       "slots": 110,
       "programs": 169,
-      "live_vod_keys": 48,
-      "unique_kids": 322
+      "live_vod_keys": 50,
+      "unique_kids": 325
     },
     "atashinchi": {
       "file": "channels/atashinchi.json",
       "slots": 56,
       "programs": 273,
-      "live_vod_keys": 126,
+      "live_vod_keys": 125,
       "unique_kids": 660
     },
     "boatrace": {
@@ -195,7 +195,7 @@
       "file": "channels/drama.json",
       "slots": 142,
       "programs": 66,
-      "live_vod_keys": 25,
+      "live_vod_keys": 24,
       "unique_kids": 120
     },
     "drama-2": {
@@ -293,7 +293,7 @@
       "file": "channels/keirin-auto.json",
       "slots": 0,
       "programs": 1,
-      "live_vod_keys": 11,
+      "live_vod_keys": 10,
       "unique_kids": 15
     },
     "late-night-anime": {
@@ -370,8 +370,8 @@
       "file": "channels/pokemon-1.json",
       "slots": 76,
       "programs": 73,
-      "live_vod_keys": 30,
-      "unique_kids": 162
+      "live_vod_keys": 31,
+      "unique_kids": 163
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
@@ -391,7 +391,7 @@
       "file": "channels/rizin.json",
       "slots": 4,
       "programs": 1,
-      "live_vod_keys": 24,
+      "live_vod_keys": 23,
       "unique_kids": 29
     },
     "shinchan": {

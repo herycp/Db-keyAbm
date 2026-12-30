@@ -1,9 +1,9 @@
 {
   "channel_id": "asia-drama-4",
-  "updated_at_utc": "2026-12-30T14:32:32.477680+00:00",
+  "updated_at_utc": "2026-12-30T14:42:28.845608+00:00",
   "total_slots": 128,
   "total_programs": 130,
-  "total_live_vod_keys": 47,
+  "total_live_vod_keys": 46,
   "total_unique_kids": 282,
   "slots": {
     "8frxyqCPdeCYAK": {
@@ -2391,6 +2391,11 @@
           "kty": "oct"
         },
         {
+          "kid": "rHjfFLQ9SwWeL1CPvirl1w",
+          "k": "MMZ1P1bmQoOAXQl6Bp-tRg",
+          "kty": "oct"
+        },
+        {
           "kid": "sxnuiHbeSR2ZeowZXzySiQ",
           "k": "1cN15JvjQKG2fNxR-PpCiA",
           "kty": "oct"
@@ -3786,11 +3791,6 @@
       "kty": "oct"
     },
     {
-      "kid": "rHjfFLQ9SwWeL1CPvirl1w",
-      "k": "MMZ1P1bmQoOAXQl6Bp-tRg",
-      "kty": "oct"
-    },
-    {
       "kid": "rUCauNbxRNyjX7SJI2okRw",
       "k": "vur_dZb_TPmmcV0TH4jQLg",
       "kty": "oct"
@@ -3850,7 +3850,6 @@
     "ompLKITSQF-9qnMkbc4NtQ": "NPAw-BBiSguqkGYeBDWnkg",
     "qrgbSuNqQKeofoErIZuClQ": "N6vZh5beTAO3QOXqOFkhxw",
     "r0efR9SdSaG2EPPECJzGWw": "Qccq1SMuSqKsd8NVKNVFbg",
-    "rHjfFLQ9SwWeL1CPvirl1w": "MMZ1P1bmQoOAXQl6Bp-tRg",
     "rUCauNbxRNyjX7SJI2okRw": "vur_dZb_TPmmcV0TH4jQLg",
     "v7stqj7oS1KV9K7pUvsiFA": "o0qI365STGqL008XJdIdeQ",
     "wfBXp2efQuG8GjkU-IOb6w": "4diDxyQNRLyd4scd2KGGcw",
@@ -3894,6 +3893,7 @@
     "jrK89A_YQbmufxEVpvPKaQ": "9p2R7UCzRBu72NgRwiiGxw",
     "nnXPBISNS5aGWLWK6zmmrA": "WW8_9yNZQ0ec8JDvxJNoqg",
     "omhbdBOrTZG_RSwyr31EWQ": "LfzJvn9CQ1uFc_p-3Y2A_Q",
+    "rHjfFLQ9SwWeL1CPvirl1w": "MMZ1P1bmQoOAXQl6Bp-tRg",
     "sxnuiHbeSR2ZeowZXzySiQ": "1cN15JvjQKG2fNxR-PpCiA",
     "vJPAD2NkQrOVY0mchfxl1w": "JwLlyLx3TpC2kGEEDm9YrQ",
     "vv9E4FRuTa6drcoHv0CwXw": "1veYh11aRUC8gwwAaE9pow",
