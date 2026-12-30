@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T11:22:27.631306+00:00",
+  "updated_at_utc": "2026-12-30T11:32:24.749600+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3862,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12714,
+    "unique_kids": 12720,
     "conflicts": 0
   },
   "channels": {
@@ -111,8 +111,8 @@
       "file": "channels/asia-drama-4.json",
       "slots": 126,
       "programs": 112,
-      "live_vod_keys": 63,
-      "unique_kids": 278
+      "live_vod_keys": 64,
+      "unique_kids": 279
     },
     "asia-historical": {
       "file": "channels/asia-historical.json",
@@ -293,8 +293,8 @@
       "file": "channels/keirin-auto.json",
       "slots": 0,
       "programs": 1,
-      "live_vod_keys": 14,
-      "unique_kids": 18
+      "live_vod_keys": 15,
+      "unique_kids": 19
     },
     "late-night-anime": {
       "file": "channels/late-night-anime.json",
@@ -370,22 +370,22 @@
       "file": "channels/pokemon-1.json",
       "slots": 71,
       "programs": 62,
-      "live_vod_keys": 37,
-      "unique_kids": 158
+      "live_vod_keys": 38,
+      "unique_kids": 159
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
       "slots": 33,
       "programs": 151,
-      "live_vod_keys": 109,
-      "unique_kids": 286
+      "live_vod_keys": 110,
+      "unique_kids": 287
     },
     "poker": {
       "file": "channels/poker.json",
       "slots": 64,
       "programs": 16,
-      "live_vod_keys": 46,
-      "unique_kids": 60
+      "live_vod_keys": 47,
+      "unique_kids": 61
     },
     "rizin": {
       "file": "channels/rizin.json",
@@ -412,8 +412,8 @@
       "file": "channels/special-plus.json",
       "slots": 51,
       "programs": 67,
-      "live_vod_keys": 51,
-      "unique_kids": 118
+      "live_vod_keys": 52,
+      "unique_kids": 119
     },
     "special-plus-2": {
       "file": "channels/special-plus-2.json",
@@ -440,8 +440,8 @@
       "file": "channels/world-sports.json",
       "slots": 4,
       "programs": 46,
-      "live_vod_keys": 32,
-      "unique_kids": 63
+      "live_vod_keys": 33,
+      "unique_kids": 64
     }
   },
   "slot_to_channel": {
