@@ -1,7 +1,7 @@
 {
   "channel_id": "k-world",
-  "updated_at_utc": "2026-12-30T21:22:50.914774+00:00",
-  "total_slots": 175,
+  "updated_at_utc": "2026-12-30T21:32:29.737751+00:00",
+  "total_slots": 176,
   "total_programs": 107,
   "total_live_vod_keys": 46,
   "total_unique_kids": 217,
@@ -967,6 +967,16 @@
         {
           "kid": "rQimnXqtTv2VBOaJ2JD3-w",
           "k": "42mzjdmeRwG2X9VMuPkNuA",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9xmehwB6384WGX": {
+      "slot_id": "9xmehwB6384WGX",
+      "keys": [
+        {
+          "kid": "px7ZUYOrRTGOXDMhI4Eo-g",
+          "k": "zshgXIJnR26SRr4WBiiBCQ",
           "kty": "oct"
         }
       ]
