@@ -1,9 +1,9 @@
 {
   "channel_id": "fishing",
-  "updated_at_utc": "2026-12-30T15:12:44.865068+00:00",
+  "updated_at_utc": "2026-12-30T15:22:31.536911+00:00",
   "total_slots": 0,
   "total_programs": 65,
-  "total_live_vod_keys": 31,
+  "total_live_vod_keys": 32,
   "total_unique_kids": 73,
   "slots": {},
   "programs": {
@@ -845,6 +845,11 @@
       "kty": "oct"
     },
     {
+      "kid": "0Iy8mNYqQkml-NtRO_vZYw",
+      "k": "13dyyUSSQcm4mq2rriUUHA",
+      "kty": "oct"
+    },
+    {
       "kid": "1R_SoyLMSp6xTty1tGEi5w",
       "k": "OtTkh8R9QLOreEmUN2pl1Q",
       "kty": "oct"
@@ -997,6 +1002,7 @@
   ],
   "kid_index": {
     "-4leMD7nQhWBF5snIqoGtw": "No9r9LM2ROGbzCl-RE2q2w",
+    "0Iy8mNYqQkml-NtRO_vZYw": "13dyyUSSQcm4mq2rriUUHA",
     "1R_SoyLMSp6xTty1tGEi5w": "OtTkh8R9QLOreEmUN2pl1Q",
     "2SufkzMvR6iOnQZM8_pkHA": "vJ2eadyDRvmSzZgVf9U0ZA",
     "2lNI-Q0qSH6RiK7nBisM1Q": "dbrTV88XSAO6fZ1LHMPU-Q",
@@ -1033,7 +1039,6 @@
     "ws716Nr5RvSj96MwvplTUQ": "czwvuFriQQSKZ7zS_2Ch3g",
     "31-1sUayRaagF0-8LVwSvw": "dYyt1d5eRQScZOAz1kwM-A",
     "-RfhxJWARHGGS4OszxBwOA": "3xoBmurBRFagC64CV1lMHA",
-    "0Iy8mNYqQkml-NtRO_vZYw": "13dyyUSSQcm4mq2rriUUHA",
     "6PHi92NxSY-7ZL-sWgOQng": "5bzICuFLQJiZGlyz2xXj5Q",
     "DWtpdYwHTWakNTCc1k_h8A": "f1SJqq4KR-GoCD6kJ4JYIw",
     "HkaLjAJqQ-ayYYZJ6pKQSA": "3hHHmCZPTdOp0kNDBPQKEg",

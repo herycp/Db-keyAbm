@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T15:12:44.865068+00:00",
+  "updated_at_utc": "2026-12-30T15:22:31.536911+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3935,
   "total_programs_indexed": 6827,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12849,
+    "unique_kids": 12852,
     "conflicts": 0
   },
   "channels": {
@@ -181,8 +181,8 @@
       "file": "channels/dailylife-anime.json",
       "slots": 49,
       "programs": 157,
-      "live_vod_keys": 81,
-      "unique_kids": 348
+      "live_vod_keys": 84,
+      "unique_kids": 351
     },
     "doraemon": {
       "file": "channels/doraemon.json",
@@ -195,8 +195,8 @@
       "file": "channels/drama.json",
       "slots": 143,
       "programs": 66,
-      "live_vod_keys": 24,
-      "unique_kids": 120
+      "live_vod_keys": 25,
+      "unique_kids": 121
     },
     "drama-2": {
       "file": "channels/drama-2.json",
@@ -237,21 +237,21 @@
       "file": "channels/fighting-sports.json",
       "slots": 4,
       "programs": 39,
-      "live_vod_keys": 15,
+      "live_vod_keys": 16,
       "unique_kids": 48
     },
     "fishing": {
       "file": "channels/fishing.json",
       "slots": 0,
       "programs": 65,
-      "live_vod_keys": 31,
+      "live_vod_keys": 32,
       "unique_kids": 73
     },
     "hiphop": {
       "file": "channels/hiphop.json",
       "slots": 4,
       "programs": 211,
-      "live_vod_keys": 78,
+      "live_vod_keys": 88,
       "unique_kids": 267
     },
     "isekai-anime": {
@@ -349,7 +349,7 @@
       "file": "channels/njpw.json",
       "slots": 2,
       "programs": 173,
-      "live_vod_keys": 75,
+      "live_vod_keys": 77,
       "unique_kids": 217
     },
     "noah": {
@@ -412,8 +412,8 @@
       "file": "channels/special-plus.json",
       "slots": 52,
       "programs": 86,
-      "live_vod_keys": 40,
-      "unique_kids": 119
+      "live_vod_keys": 45,
+      "unique_kids": 121
     },
     "special-plus-2": {
       "file": "channels/special-plus-2.json",
