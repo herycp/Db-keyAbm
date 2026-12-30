@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T20:52:23.214053+00:00",
+  "updated_at_utc": "2026-12-30T21:02:27.300617+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 4007,
+  "total_slots_indexed": 4013,
   "total_programs_indexed": 6827,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13072,
+    "unique_kids": 13097,
     "conflicts": 0
   },
   "channels": {
@@ -76,8 +76,8 @@
       "file": "channels/anime-live2.json",
       "slots": 42,
       "programs": 229,
-      "live_vod_keys": 81,
-      "unique_kids": 465
+      "live_vod_keys": 93,
+      "unique_kids": 477
     },
     "anime-live3": {
       "file": "channels/anime-live3.json",
@@ -193,7 +193,7 @@
     },
     "drama": {
       "file": "channels/drama.json",
-      "slots": 146,
+      "slots": 147,
       "programs": 66,
       "live_vod_keys": 26,
       "unique_kids": 122
@@ -207,7 +207,7 @@
     },
     "drama-4": {
       "file": "channels/drama-4.json",
-      "slots": 140,
+      "slots": 141,
       "programs": 37,
       "live_vod_keys": 19,
       "unique_kids": 56
@@ -244,8 +244,8 @@
       "file": "channels/fishing.json",
       "slots": 0,
       "programs": 65,
-      "live_vod_keys": 36,
-      "unique_kids": 74
+      "live_vod_keys": 37,
+      "unique_kids": 75
     },
     "hiphop": {
       "file": "channels/hiphop.json",
@@ -284,7 +284,7 @@
     },
     "k-world": {
       "file": "channels/k-world.json",
-      "slots": 174,
+      "slots": 175,
       "programs": 107,
       "live_vod_keys": 45,
       "unique_kids": 216
@@ -305,10 +305,10 @@
     },
     "lovecomedy-anime": {
       "file": "channels/lovecomedy-anime.json",
-      "slots": 53,
+      "slots": 54,
       "programs": 128,
-      "live_vod_keys": 73,
-      "unique_kids": 275
+      "live_vod_keys": 85,
+      "unique_kids": 287
     },
     "mahjong": {
       "file": "channels/mahjong.json",
@@ -340,7 +340,7 @@
     },
     "news-plus": {
       "file": "channels/news-plus.json",
-      "slots": 318,
+      "slots": 319,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -396,7 +396,7 @@
     },
     "shinchan": {
       "file": "channels/shinchan.json",
-      "slots": 62,
+      "slots": 63,
       "programs": 32,
       "live_vod_keys": 69,
       "unique_kids": 92
@@ -2686,6 +2686,7 @@
     "9HnMB8E1ECnQwq": "drama",
     "9HnMBRorC3PkB1": "drama",
     "9HnMqvv4TUkr1u": "drama",
+    "9HnMrEVuRKNBF5": "drama",
     "9HnPBqt1ssK3PD": "drama",
     "9LvhVhpYuNZ3p3": "drama",
     "9LvhW1Qq2ShUrj": "drama",
@@ -3045,6 +3046,7 @@
     "AFJf4LPKrWK7sM": "drama-4",
     "AFJf4dwgApgyWf": "drama-4",
     "AFJf4dxfwAqxZu": "drama-4",
+    "AFJf4dyApLvT6X": "drama-4",
     "AFJf4wXX8fJJjq": "drama-4",
     "AFJf4wY21qNoGT": "drama-4",
     "AFJf4wYWu1THo5": "drama-4",
@@ -3604,6 +3606,7 @@
     "AFJf38YAMujGbZ": "k-world",
     "AFJf3RyemgCnN3": "k-world",
     "AFJf4e68EY3cVV": "k-world",
+    "Akdci2wrTVtg6j": "k-world",
     "Akdciect57SsqH": "k-world",
     "AkdcixCBfiMWGP": "k-world",
     "AkdcjFWEA2B66j": "k-world",
@@ -3675,6 +3678,7 @@
     "8conMBaUHxNC39": "lovecomedy-anime",
     "8conMVAKFnyXGK": "lovecomedy-anime",
     "8conMnkADdarVV": "lovecomedy-anime",
+    "8conN6L1BUCBif": "lovecomedy-anime",
     "8coo1zGXXELd7D": "lovecomedy-anime",
     "8coo2HrNV4wxLP": "lovecomedy-anime",
     "8coo2bSDSuZHZZ": "lovecomedy-anime",
@@ -3848,6 +3852,7 @@
     "9Rg59LwN8mdYaj": "news-plus",
     "9Rg59LyMfTwWhD": "news-plus",
     "9Rg59eXhe9isuh": "news-plus",
+    "9Rg59epPzJX9sm": "news-plus",
     "9Rg59ws7F39c7R": "news-plus",
     "9Rg59xUU7TiBt3": "news-plus",
     "9Rg59xUxmYj287": "news-plus",
@@ -4264,6 +4269,7 @@
     "8g5Wvbo3CpX1uy": "shinchan",
     "8g5Wvtr1aRrgYw": "shinchan",
     "8g5Wy2hEcfx7qq": "shinchan",
+    "8g5WzEm8t6SxBh": "shinchan",
     "9xmeh3BwPDi4Yf": "shinchan",
     "9xmehLTVq9xmju": "shinchan",
     "9xmehLjEfqEfWF": "shinchan",
