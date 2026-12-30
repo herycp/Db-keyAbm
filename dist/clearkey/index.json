@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T20:12:27.138421+00:00",
+  "updated_at_utc": "2026-12-30T20:22:51.289204+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4004,
   "total_programs_indexed": 6827,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13057,
+    "unique_kids": 13071,
     "conflicts": 0
   },
   "channels": {
@@ -34,8 +34,8 @@
       "file": "channels/abema-anime.json",
       "slots": 132,
       "programs": 259,
-      "live_vod_keys": 87,
-      "unique_kids": 440
+      "live_vod_keys": 100,
+      "unique_kids": 453
     },
     "abema-anime-2": {
       "file": "channels/abema-anime-2.json",
@@ -202,8 +202,8 @@
       "file": "channels/drama-2.json",
       "slots": 184,
       "programs": 37,
-      "live_vod_keys": 16,
-      "unique_kids": 77
+      "live_vod_keys": 17,
+      "unique_kids": 78
     },
     "drama-4": {
       "file": "channels/drama-4.json",
