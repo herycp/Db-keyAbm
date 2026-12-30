@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T07:52:29.861950+00:00",
+  "updated_at_utc": "2026-12-30T08:02:30.170299+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 3812,
+  "total_slots_indexed": 3816,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12604,
+    "unique_kids": 12618,
     "conflicts": 0
   },
   "channels": {
@@ -62,8 +62,8 @@
       "file": "channels/abema-special.json",
       "slots": 81,
       "programs": 64,
-      "live_vod_keys": 58,
-      "unique_kids": 146
+      "live_vod_keys": 59,
+      "unique_kids": 147
     },
     "anime-live": {
       "file": "channels/anime-live.json",
@@ -95,7 +95,7 @@
     },
     "asia-drama": {
       "file": "channels/asia-drama.json",
-      "slots": 171,
+      "slots": 172,
       "programs": 134,
       "live_vod_keys": 65,
       "unique_kids": 297
@@ -104,8 +104,8 @@
       "file": "channels/asia-drama-2.json",
       "slots": 166,
       "programs": 155,
-      "live_vod_keys": 89,
-      "unique_kids": 367
+      "live_vod_keys": 90,
+      "unique_kids": 368
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
@@ -116,7 +116,7 @@
     },
     "asia-historical": {
       "file": "channels/asia-historical.json",
-      "slots": 117,
+      "slots": 118,
       "programs": 106,
       "live_vod_keys": 54,
       "unique_kids": 267
@@ -293,8 +293,8 @@
       "file": "channels/keirin-auto.json",
       "slots": 0,
       "programs": 1,
-      "live_vod_keys": 13,
-      "unique_kids": 17
+      "live_vod_keys": 14,
+      "unique_kids": 18
     },
     "late-night-anime": {
       "file": "channels/late-night-anime.json",
@@ -349,8 +349,8 @@
       "file": "channels/njpw.json",
       "slots": 2,
       "programs": 152,
-      "live_vod_keys": 77,
-      "unique_kids": 198
+      "live_vod_keys": 88,
+      "unique_kids": 209
     },
     "noah": {
       "file": "channels/noah.json",
@@ -368,7 +368,7 @@
     },
     "pokemon-1": {
       "file": "channels/pokemon-1.json",
-      "slots": 69,
+      "slots": 70,
       "programs": 62,
       "live_vod_keys": 37,
       "unique_kids": 158
@@ -396,7 +396,7 @@
     },
     "shinchan": {
       "file": "channels/shinchan.json",
-      "slots": 52,
+      "slots": 53,
       "programs": 8,
       "live_vod_keys": 81,
       "unique_kids": 81
@@ -1391,6 +1391,7 @@
     "9B9iGSTBV51Ywh": "asia-drama",
     "9B9iGSdejTdfDq": "asia-drama",
     "9B9iGjNgSTvyiF": "asia-drama",
+    "9B9iGkDVhJEzT1": "asia-drama",
     "9B9iH2xXQJYJwR": "asia-drama",
     "9B9iHen5F46CKh": "asia-drama",
     "9B9iJZVbMtm6Kh": "asia-drama",
@@ -1853,6 +1854,7 @@
     "8v6P3hZrBw2PNX": "asia-historical",
     "8xENgTNuo9pMqy": "asia-historical",
     "8xENgkxkkzRh59": "asia-historical",
+    "8xENh4Ybiq32JK": "asia-historical",
     "8xEPMG4y2Rnnv3": "asia-historical",
     "8xEPMZeozGQ89D": "asia-historical",
     "8xEQ24m2FhmDz7": "asia-historical",
@@ -3964,6 +3966,7 @@
     "9HhvFQr5QNHcFy": "pokemon-1",
     "9HhvG1htqMGjbD": "pokemon-1",
     "9HhvG24mdmtnum": "pokemon-1",
+    "9HhvGJypG2A26b": "pokemon-1",
     "9HhvGJzmYQck1m": "pokemon-1",
     "9HhvGKVBe1Y4PZ": "pokemon-1",
     "9HhvGcUfcKGd3d": "pokemon-1",
@@ -4083,6 +4086,7 @@
     "9B9iEvh6R1kebZ": "rizin",
     "9xmeirHAy9uaGP": "rizin",
     "9xmejkUqW6JvJT": "rizin",
+    "8g5Wy2hEcfx7qq": "shinchan",
     "9xmeh3BwPDi4Yf": "shinchan",
     "9xmehLTVq9xmju": "shinchan",
     "9xmehLptypa7Sf": "shinchan",
