@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T18:52:23.902010+00:00",
+  "updated_at_utc": "2026-12-30T19:02:25.364734+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 3975,
+  "total_slots_indexed": 3981,
   "total_programs_indexed": 6827,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13027,
+    "unique_kids": 13042,
     "conflicts": 0
   },
   "channels": {
@@ -97,8 +97,8 @@
       "file": "channels/asia-drama.json",
       "slots": 178,
       "programs": 156,
-      "live_vod_keys": 57,
-      "unique_kids": 309
+      "live_vod_keys": 61,
+      "unique_kids": 313
     },
     "asia-drama-2": {
       "file": "channels/asia-drama-2.json",
@@ -109,7 +109,7 @@
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
-      "slots": 130,
+      "slots": 131,
       "programs": 130,
       "live_vod_keys": 49,
       "unique_kids": 285
@@ -130,7 +130,7 @@
     },
     "asia-loveromance": {
       "file": "channels/asia-loveromance.json",
-      "slots": 113,
+      "slots": 114,
       "programs": 169,
       "live_vod_keys": 54,
       "unique_kids": 329
@@ -165,7 +165,7 @@
     },
     "chinese-drama": {
       "file": "channels/chinese-drama.json",
-      "slots": 139,
+      "slots": 140,
       "programs": 170,
       "live_vod_keys": 59,
       "unique_kids": 356
@@ -195,8 +195,8 @@
       "file": "channels/drama.json",
       "slots": 145,
       "programs": 66,
-      "live_vod_keys": 25,
-      "unique_kids": 121
+      "live_vod_keys": 26,
+      "unique_kids": 122
     },
     "drama-2": {
       "file": "channels/drama-2.json",
@@ -258,8 +258,8 @@
       "file": "channels/isekai-anime.json",
       "slots": 49,
       "programs": 183,
-      "live_vod_keys": 63,
-      "unique_kids": 332
+      "live_vod_keys": 68,
+      "unique_kids": 337
     },
     "isekai-anime-2": {
       "file": "channels/isekai-anime-2.json",
@@ -284,7 +284,7 @@
     },
     "k-world": {
       "file": "channels/k-world.json",
-      "slots": 173,
+      "slots": 174,
       "programs": 107,
       "live_vod_keys": 44,
       "unique_kids": 215
@@ -356,8 +356,8 @@
       "file": "channels/noah.json",
       "slots": 1,
       "programs": 69,
-      "live_vod_keys": 16,
-      "unique_kids": 74
+      "live_vod_keys": 21,
+      "unique_kids": 79
     },
     "onepiece": {
       "file": "channels/onepiece.json",
@@ -382,7 +382,7 @@
     },
     "poker": {
       "file": "channels/poker.json",
-      "slots": 67,
+      "slots": 68,
       "programs": 32,
       "live_vod_keys": 40,
       "unique_kids": 64
@@ -396,7 +396,7 @@
     },
     "shinchan": {
       "file": "channels/shinchan.json",
-      "slots": 59,
+      "slots": 60,
       "programs": 32,
       "live_vod_keys": 69,
       "unique_kids": 92
@@ -1764,6 +1764,7 @@
     "8xENgAcDjsaBVy": "asia-drama-4",
     "8xEPL4Yk5dictX": "asia-drama-4",
     "8xEPLfiS1JwHLs": "asia-drama-4",
+    "8xEPLyJGy9Yca3": "asia-drama-4",
     "8xEPzsEoJuh3xb": "asia-drama-4",
     "8xEQ1ApeGkJPBm": "asia-drama-4",
     "8xEQ1UQVEauiQw": "asia-drama-4",
@@ -2194,6 +2195,7 @@
     "A5XfpT6PXsG1Hh": "asia-loveromance",
     "A5XfpkgEVhsLWs": "asia-loveromance",
     "A5Xfq4G5TYUfk3": "asia-loveromance",
+    "EoYHMVDja4uw5H": "asia-loveromance",
     "EoYHMnuZS38m5H": "asia-loveromance",
     "9HhvCgL9TWyUyu": "atashinchi",
     "9HhvDHVqPCC9SF": "atashinchi",
@@ -2361,6 +2363,7 @@
     "9B9iuip6gwmsjM": "chinese-drama",
     "9B9iv2PwenPCxX": "chinese-drama",
     "9B9ivKyncczYBh": "chinese-drama",
+    "9B9ivdZdaTbsQs": "chinese-drama",
     "9B9ixTKNUjojvf": "chinese-drama",
     "9B9ixkuDSaR59q": "chinese-drama",
     "9B9iy4V4QR2QP1": "chinese-drama",
@@ -3586,6 +3589,7 @@
     "AkdckARcdEmL79": "k-world",
     "AkdckTQ9YF6q8b": "k-world",
     "Akdcm4poxvDBzX": "k-world",
+    "AkdcnHdu587LBq": "k-world",
     "EoYHKNCJCcf4fy": "k-world",
     "EoYHKyhnCSxH7V": "k-world",
     "EoYHLbPSpFSoEo": "k-world",
@@ -4212,6 +4216,7 @@
     "9B9iGRnv4Wkqqy": "poker",
     "9B9iHLVTmXeiW3": "poker",
     "9B9iHLevCCXa71": "poker",
+    "9B9iHLynLX1MAf": "poker",
     "9B9iHM2GdqryfV": "poker",
     "9B9iHMSF3jEUrs": "poker",
     "9B9iHe2KYsKvhm": "poker",
@@ -4240,6 +4245,7 @@
     "9xmehLptypa7Sf": "shinchan",
     "9xmehdnRgJdJqm": "shinchan",
     "9xmehdrBRa1HWX": "shinchan",
+    "9xmeheEJscn8NB": "shinchan",
     "9xmehw9LbyUVV1": "shinchan",
     "9xmeiFew3RFtNb": "shinchan",
     "9xmeir4Hmq5a4F": "shinchan",
