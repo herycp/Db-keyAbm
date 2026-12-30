@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T01:42:20.795695+00:00",
+  "updated_at_utc": "2026-12-30T01:52:25.898019+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3732,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12382,
+    "unique_kids": 12390,
     "conflicts": 0
   },
   "channels": {
@@ -62,8 +62,8 @@
       "file": "channels/abema-special.json",
       "slots": 81,
       "programs": 64,
-      "live_vod_keys": 51,
-      "unique_kids": 139
+      "live_vod_keys": 52,
+      "unique_kids": 140
     },
     "anime-live": {
       "file": "channels/anime-live.json",
@@ -167,8 +167,8 @@
       "file": "channels/chinese-drama.json",
       "slots": 131,
       "programs": 144,
-      "live_vod_keys": 64,
-      "unique_kids": 336
+      "live_vod_keys": 67,
+      "unique_kids": 339
     },
     "conan": {
       "file": "channels/conan.json",
@@ -251,8 +251,8 @@
       "file": "channels/hiphop.json",
       "slots": 4,
       "programs": 197,
-      "live_vod_keys": 67,
-      "unique_kids": 227
+      "live_vod_keys": 71,
+      "unique_kids": 231
     },
     "isekai-anime": {
       "file": "channels/isekai-anime.json",
@@ -286,7 +286,7 @@
       "file": "channels/k-world.json",
       "slots": 166,
       "programs": 88,
-      "live_vod_keys": 54,
+      "live_vod_keys": 56,
       "unique_kids": 204
     },
     "keirin-auto": {
