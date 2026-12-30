@@ -1,7 +1,7 @@
 {
   "channel_id": "asia-drama-2",
-  "updated_at_utc": "2026-12-30T02:52:29.176816+00:00",
-  "total_slots": 162,
+  "updated_at_utc": "2026-12-30T03:02:32.499017+00:00",
+  "total_slots": 163,
   "total_programs": 155,
   "total_live_vod_keys": 85,
   "total_unique_kids": 363,
@@ -1042,6 +1042,16 @@
         {
           "kid": "wQGE2ktaT5-R524oAald8g",
           "k": "LKIoTV4hTuON8sfmuW_ZGw",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9B9iFqPTjnQGb9": {
+      "slot_id": "9B9iFqPTjnQGb9",
+      "keys": [
+        {
+          "kid": "L-JI0oq5T-mvR-zLcSTxdg",
+          "k": "jb4-A1E_QTK_k4SBjNba2w",
           "kty": "oct"
         }
       ]
