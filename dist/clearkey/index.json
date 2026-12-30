@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T12:32:31.085273+00:00",
+  "updated_at_utc": "2026-12-30T12:42:24.007458+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3882,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12743,
+    "unique_kids": 12745,
     "conflicts": 0
   },
   "channels": {
@@ -370,15 +370,15 @@
       "file": "channels/pokemon-1.json",
       "slots": 72,
       "programs": 62,
-      "live_vod_keys": 38,
-      "unique_kids": 159
+      "live_vod_keys": 39,
+      "unique_kids": 160
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
       "slots": 33,
       "programs": 151,
-      "live_vod_keys": 111,
-      "unique_kids": 288
+      "live_vod_keys": 112,
+      "unique_kids": 289
     },
     "poker": {
       "file": "channels/poker.json",
