@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T13:32:28.982691+00:00",
+  "updated_at_utc": "2026-12-30T13:42:23.396844+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 3899,
+  "total_slots_indexed": 3905,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12809,
+    "unique_kids": 12811,
     "conflicts": 0
   },
   "channels": {
@@ -46,7 +46,7 @@
     },
     "abema-anime-3": {
       "file": "channels/abema-anime-3.json",
-      "slots": 52,
+      "slots": 54,
       "programs": 258,
       "live_vod_keys": 142,
       "unique_kids": 520
@@ -62,8 +62,8 @@
       "file": "channels/abema-special.json",
       "slots": 83,
       "programs": 64,
-      "live_vod_keys": 63,
-      "unique_kids": 152
+      "live_vod_keys": 64,
+      "unique_kids": 153
     },
     "anime-live": {
       "file": "channels/anime-live.json",
@@ -130,7 +130,7 @@
     },
     "asia-loveromance": {
       "file": "channels/asia-loveromance.json",
-      "slots": 109,
+      "slots": 110,
       "programs": 145,
       "live_vod_keys": 75,
       "unique_kids": 322
@@ -368,21 +368,21 @@
     },
     "pokemon-1": {
       "file": "channels/pokemon-1.json",
-      "slots": 73,
+      "slots": 74,
       "programs": 62,
-      "live_vod_keys": 39,
-      "unique_kids": 160
+      "live_vod_keys": 40,
+      "unique_kids": 161
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
       "slots": 33,
       "programs": 151,
-      "live_vod_keys": 113,
-      "unique_kids": 290
+      "live_vod_keys": 114,
+      "unique_kids": 291
     },
     "poker": {
       "file": "channels/poker.json",
-      "slots": 66,
+      "slots": 67,
       "programs": 16,
       "live_vod_keys": 49,
       "unique_kids": 63
@@ -396,7 +396,7 @@
     },
     "shinchan": {
       "file": "channels/shinchan.json",
-      "slots": 56,
+      "slots": 57,
       "programs": 8,
       "live_vod_keys": 90,
       "unique_kids": 90
@@ -919,12 +919,14 @@
     "8fry45sCFdL1Uj": "abema-anime-3",
     "8fwPuFqBsBTMfd": "abema-anime-3",
     "9B9iEut8BPjfQ3": "abema-anime-3",
+    "9B9iFDTy9ELzdD": "abema-anime-3",
     "9B9iKTdHjno9H1": "abema-anime-3",
     "9B9iuiaBQfi6U7": "abema-anime-3",
     "9HhvC55TUE4ioh": "abema-anime-3",
     "9HhvCgc4Zk4saP": "abema-anime-3",
     "9HhvDaeNnHg5Lj": "abema-anime-3",
     "9HhvECXHVUeMrX": "abema-anime-3",
+    "9HnM7Cdr5ghH2P": "abema-anime-3",
     "9HnM8QnjbgzzZd": "abema-anime-3",
     "9LvhUoEXZJAgA3": "abema-anime-3",
     "9LvhV6pNX8n1PD": "abema-anime-3",
@@ -2163,6 +2165,7 @@
     "9QBhHRxNVBbhKV": "asia-loveromance",
     "9xmeiYWtNaimJX": "asia-loveromance",
     "A5Xfn2t3uPabYj": "asia-loveromance",
+    "A5Xfp9WYa2eg4X": "asia-loveromance",
     "EoYHMnuZS38m5H": "asia-loveromance",
     "9HhvCgL9TWyUyu": "atashinchi",
     "9HhvDHVqPCC9SF": "atashinchi",
@@ -4027,6 +4030,7 @@
     "9HhvECZE7DLWhd": "pokemon-1",
     "9HhvEVKmFYb7mq": "pokemon-1",
     "9HhvEVgB63AnzT": "pokemon-1",
+    "9HhvEVhDDoVD3V": "pokemon-1",
     "9HhvEoPUP8grzj": "pokemon-1",
     "9HhvF7HkZ7pYUF": "pokemon-1",
     "9HhvFQTDdm9qHZ": "pokemon-1",
@@ -4115,6 +4119,7 @@
     "8conQCt2CkKW8w": "poker",
     "8conQD5emBzMyy": "poker",
     "8conQDJ9JVcvKZ": "poker",
+    "8conQWPtDjqjHR": "poker",
     "8conQWe26Q9gum": "poker",
     "8conQWwyDBKMdR": "poker",
     "8conQp2hTj8YPq": "poker",
@@ -4188,6 +4193,7 @@
     "9xmekyQ9S5ny4B": "shinchan",
     "9xmekykbBpQkhV": "shinchan",
     "9xmekys4tAUor7": "shinchan",
+    "9xmemGirJjp32f": "shinchan",
     "9xmemGk5VkjonP": "shinchan",
     "9xmemHCyFgTCSB": "shinchan",
     "9xmemHGwkMQywm": "shinchan",
