@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T10:42:45.957401+00:00",
+  "updated_at_utc": "2026-12-30T10:52:43.780441+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3852,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12695,
+    "unique_kids": 12703,
     "conflicts": 0
   },
   "channels": {
@@ -62,8 +62,8 @@
       "file": "channels/abema-special.json",
       "slots": 81,
       "programs": 64,
-      "live_vod_keys": 60,
-      "unique_kids": 148
+      "live_vod_keys": 62,
+      "unique_kids": 150
     },
     "anime-live": {
       "file": "channels/anime-live.json",
@@ -125,15 +125,15 @@
       "file": "channels/asia-love-comedy.json",
       "slots": 100,
       "programs": 134,
-      "live_vod_keys": 92,
-      "unique_kids": 339
+      "live_vod_keys": 95,
+      "unique_kids": 342
     },
     "asia-loveromance": {
       "file": "channels/asia-loveromance.json",
       "slots": 108,
       "programs": 145,
-      "live_vod_keys": 72,
-      "unique_kids": 319
+      "live_vod_keys": 74,
+      "unique_kids": 321
     },
     "atashinchi": {
       "file": "channels/atashinchi.json",
@@ -440,8 +440,8 @@
       "file": "channels/world-sports.json",
       "slots": 4,
       "programs": 46,
-      "live_vod_keys": 31,
-      "unique_kids": 62
+      "live_vod_keys": 32,
+      "unique_kids": 63
     }
   },
   "slot_to_channel": {
