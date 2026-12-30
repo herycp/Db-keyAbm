@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T09:12:26.898711+00:00",
+  "updated_at_utc": "2026-12-30T09:22:23.026443+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3828,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12683,
+    "unique_kids": 12689,
     "conflicts": 0
   },
   "channels": {
@@ -104,8 +104,8 @@
       "file": "channels/asia-drama-2.json",
       "slots": 167,
       "programs": 155,
-      "live_vod_keys": 90,
-      "unique_kids": 368
+      "live_vod_keys": 93,
+      "unique_kids": 371
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
@@ -167,8 +167,8 @@
       "file": "channels/chinese-drama.json",
       "slots": 134,
       "programs": 144,
-      "live_vod_keys": 72,
-      "unique_kids": 344
+      "live_vod_keys": 74,
+      "unique_kids": 346
     },
     "conan": {
       "file": "channels/conan.json",
@@ -440,8 +440,8 @@
       "file": "channels/world-sports.json",
       "slots": 4,
       "programs": 46,
-      "live_vod_keys": 29,
-      "unique_kids": 60
+      "live_vod_keys": 30,
+      "unique_kids": 61
     }
   },
   "slot_to_channel": {
