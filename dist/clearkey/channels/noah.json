@@ -1,10 +1,10 @@
 {
   "channel_id": "noah",
-  "updated_at_utc": "2026-12-30T14:12:31.145306+00:00",
+  "updated_at_utc": "2026-12-30T14:22:40.289022+00:00",
   "total_slots": 1,
   "total_programs": 69,
   "total_live_vod_keys": 16,
-  "total_unique_kids": 75,
+  "total_unique_kids": 74,
   "slots": {
     "8j5kKu88kAbBom": {
       "slot_id": "8j5kKu88kAbBom",
@@ -187,23 +187,53 @@
       "program_id": "__live__",
       "keys": [
         {
-          "kid": "Uxd5EmsdQ1m3Xkidpw62_w",
-          "k": "GcB54PzYRvC-C_u3gtCQtA",
+          "kid": "7pMQcaWqQj6JCRpRm3qlIA",
+          "k": "6843A35oQQKQ7GIrNPUBlw",
           "kty": "oct"
         },
         {
-          "kid": "enG0ge3CTG2Cx_byfwGNAA",
-          "k": "jQoUh7wAS5emF48A7sHO6A",
+          "kid": "_Rhg0URwSry-YqeGSlv3Pg",
+          "k": "Dd3vKTWkQRCs8cB0fwMGpQ",
           "kty": "oct"
         },
         {
-          "kid": "rw2zmSUoTj6QoqsAj4qCwA",
-          "k": "l-YMaXXbRn2jPxc0D-LHOQ",
+          "kid": "klFQk3UASdaicK5VCUsvNQ",
+          "k": "XlLHT_2QQ12XVWDh4Hngeg",
           "kty": "oct"
         },
         {
-          "kid": "u2sNC2fATEamlmMBAKqwcA",
-          "k": "ZVBn6RrXTEmI8AbJgosWzw",
+          "kid": "oOhtsJs4TgO13rWDTFa4Gg",
+          "k": "GSb-2aZcQqCyD2g6Fp4k2Q",
+          "kty": "oct"
+        },
+        {
+          "kid": "qBkwSR75S1qNiFvMFqLceQ",
+          "k": "01zQRZFpSgund7BHdFVquw",
+          "kty": "oct"
+        },
+        {
+          "kid": "s5-HQtt_TryK9WFjBnZy9g",
+          "k": "3NLeJHiZTZCXyntPKn0nTA",
+          "kty": "oct"
+        },
+        {
+          "kid": "ssB4vjyqR5m5ydhklF_QSw",
+          "k": "13BTAMgqTgmKpDA-CrQ7Lw",
+          "kty": "oct"
+        },
+        {
+          "kid": "tTMFYVqcRxCRa0cZuPeMdQ",
+          "k": "e5hcsxR-SnCU1K3YIcxS0g",
+          "kty": "oct"
+        },
+        {
+          "kid": "z0FEgh0hSIWZU-zDzsxfew",
+          "k": "Rv0iSqmFTIKPMpWBVlznNQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "zgXz_B53TMaAvq3I0fGHig",
+          "k": "SJJCOCcvS7KUaMM4u3n7bA",
           "kty": "oct"
         }
       ],
@@ -907,9 +937,15 @@
     "RbnERs2mTiOR510yORvR8Q": "MfCGmWbJSoq5iFqEoOXorg",
     "0eN8B6nZS-eTklFo_a67tw": "taMjMhH-Rv2qAYHlqAlU8Q",
     "3ipOJL3ZSwyHFO6UA5rvQQ": "ZZ6rzrobSh2k8BskrKduKw",
-    "Uxd5EmsdQ1m3Xkidpw62_w": "GcB54PzYRvC-C_u3gtCQtA",
-    "enG0ge3CTG2Cx_byfwGNAA": "jQoUh7wAS5emF48A7sHO6A",
-    "u2sNC2fATEamlmMBAKqwcA": "ZVBn6RrXTEmI8AbJgosWzw",
+    "7pMQcaWqQj6JCRpRm3qlIA": "6843A35oQQKQ7GIrNPUBlw",
+    "_Rhg0URwSry-YqeGSlv3Pg": "Dd3vKTWkQRCs8cB0fwMGpQ",
+    "klFQk3UASdaicK5VCUsvNQ": "XlLHT_2QQ12XVWDh4Hngeg",
+    "oOhtsJs4TgO13rWDTFa4Gg": "GSb-2aZcQqCyD2g6Fp4k2Q",
+    "qBkwSR75S1qNiFvMFqLceQ": "01zQRZFpSgund7BHdFVquw",
+    "s5-HQtt_TryK9WFjBnZy9g": "3NLeJHiZTZCXyntPKn0nTA",
+    "tTMFYVqcRxCRa0cZuPeMdQ": "e5hcsxR-SnCU1K3YIcxS0g",
+    "z0FEgh0hSIWZU-zDzsxfew": "Rv0iSqmFTIKPMpWBVlznNQ",
+    "zgXz_B53TMaAvq3I0fGHig": "SJJCOCcvS7KUaMM4u3n7bA",
     "seu6jM8IQuiQ5QlVdhtwVA": "iKnM2xF-TaG0VNFvZkNzwA",
     "KmFog-wGQIOY8Ick4CgLyg": "8GoKUgEpTgS71S5KR5ihOg",
     "hdvDEEdIRM-3wcWN_2_2zw": "tg8NAAw7TouvlIebkIXuKA",
@@ -940,15 +976,8 @@
     "29fY_vRYR5yowGXWv9RZ8Q": "-PJY5-2iQoe_l4r1tzWcqQ",
     "65yncNVCRXqiFfmam7Z8mA": "yQjPjuM5TEWG57RtS-mB9w",
     "VML6unu9SwCrhyOxPrUWRg": "4AZMhr4dRweQYp0I4n4EZw",
-    "klFQk3UASdaicK5VCUsvNQ": "XlLHT_2QQ12XVWDh4Hngeg",
-    "zgXz_B53TMaAvq3I0fGHig": "SJJCOCcvS7KUaMM4u3n7bA",
-    "qBkwSR75S1qNiFvMFqLceQ": "01zQRZFpSgund7BHdFVquw",
-    "s5-HQtt_TryK9WFjBnZy9g": "3NLeJHiZTZCXyntPKn0nTA",
-    "tTMFYVqcRxCRa0cZuPeMdQ": "e5hcsxR-SnCU1K3YIcxS0g",
-    "7pMQcaWqQj6JCRpRm3qlIA": "6843A35oQQKQ7GIrNPUBlw",
-    "oOhtsJs4TgO13rWDTFa4Gg": "GSb-2aZcQqCyD2g6Fp4k2Q",
-    "_Rhg0URwSry-YqeGSlv3Pg": "Dd3vKTWkQRCs8cB0fwMGpQ",
-    "z0FEgh0hSIWZU-zDzsxfew": "Rv0iSqmFTIKPMpWBVlznNQ",
+    "u2sNC2fATEamlmMBAKqwcA": "ZVBn6RrXTEmI8AbJgosWzw",
+    "Uxd5EmsdQ1m3Xkidpw62_w": "GcB54PzYRvC-C_u3gtCQtA",
     "P7zu09C9S4m3mDdNfRYSzQ": "SvWWwTVBSq2OP9SCom84fA",
     "nDwqj5NUQpqUVJmVdhtTfQ": "9xXNDHjMSn6sg5UCHDOrUw"
   }
