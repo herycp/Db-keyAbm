@@ -1,10 +1,10 @@
 {
   "channel_id": "asia-historical",
-  "updated_at_utc": "2026-12-30T07:22:45.997338+00:00",
+  "updated_at_utc": "2026-12-30T07:32:31.421837+00:00",
   "total_slots": 117,
   "total_programs": 106,
-  "total_live_vod_keys": 52,
-  "total_unique_kids": 265,
+  "total_live_vod_keys": 54,
+  "total_unique_kids": 267,
   "slots": {
     "8fry13MHiNAQQw": {
       "slot_id": "8fry13MHiNAQQw",
@@ -3422,6 +3422,11 @@
       "kty": "oct"
     },
     {
+      "kid": "nDzCw2IMSluvIrl10czXVw",
+      "k": "1_F7xTUsR_qENvC_jyuSDA",
+      "kty": "oct"
+    },
+    {
       "kid": "pYsowWyKQbe0JyJRdy2tLA",
       "k": "MHeOvM1nSyyBgUvrQhgj1g",
       "kty": "oct"
@@ -3434,6 +3439,11 @@
     {
       "kid": "qQoX8owySaScdohDDLOfBQ",
       "k": "RY-Bf51gSzW8S1fJsDGA5A",
+      "kty": "oct"
+    },
+    {
+      "kid": "rCw5CTAYT-yTHCOGoMqruQ",
+      "k": "M6meXULgQieDijM6-VqSEA",
       "kty": "oct"
     },
     {
@@ -3499,9 +3509,11 @@
     "hwxCEgMwR5uenwV2MFn2Mw": "DiQVwulWSjW1ckSmLmxSMA",
     "joKKfevnTkKKDBv5FDN4aA": "upi2tYdtS1urwUBmTnJdYw",
     "mvlicgd3SfGzNGfdcRl_jA": "G8ykWaRVTd-I8b09PuoyyQ",
+    "nDzCw2IMSluvIrl10czXVw": "1_F7xTUsR_qENvC_jyuSDA",
     "pYsowWyKQbe0JyJRdy2tLA": "MHeOvM1nSyyBgUvrQhgj1g",
     "pfJQ_egHR2KIWczWwRwF9g": "MbLSNnX4QiuShgLtXflCdA",
     "qQoX8owySaScdohDDLOfBQ": "RY-Bf51gSzW8S1fJsDGA5A",
+    "rCw5CTAYT-yTHCOGoMqruQ": "M6meXULgQieDijM6-VqSEA",
     "usySaNDzRmGik8fzSElguQ": "1swIy1GtSbqkKxC6suvQ9A",
     "wMBmE4XXQeC8BGnFkjgjgQ": "ud3FPMuKTGCcqo2vl86E-w",
     "ycTTXs7zQv2KRLZ5zNA2hQ": "0aU3pBBdT7Sg_3h2Gzd-7A",
