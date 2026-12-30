@@ -1,10 +1,10 @@
 {
   "channel_id": "pokemon-2",
-  "updated_at_utc": "2026-12-30T09:52:27.321159+00:00",
-  "total_slots": 32,
+  "updated_at_utc": "2026-12-30T10:02:30.828850+00:00",
+  "total_slots": 33,
   "total_programs": 151,
-  "total_live_vod_keys": 106,
-  "total_unique_kids": 283,
+  "total_live_vod_keys": 107,
+  "total_unique_kids": 284,
   "slots": {
     "9HhvCfmsYbb55y": {
       "slot_id": "9HhvCfmsYbb55y",
@@ -73,6 +73,71 @@
     },
     "9HhvEnumMRFgZM": {
       "slot_id": "9HhvEnumMRFgZM",
+      "keys": [
+        {
+          "kid": "D5Z922wJTH-QwbTzityuvA",
+          "k": "DevvoZXRREC0A2tnbeCtcg",
+          "kty": "oct"
+        },
+        {
+          "kid": "FQ2at71gSjC2UkwJiB2_VA",
+          "k": "rZDwirKIRPOuW7dTqa7vIA",
+          "kty": "oct"
+        },
+        {
+          "kid": "FU2YOCthRjGSeWVge14ZYA",
+          "k": "GXU-zpclTbKQDxe9Nt2Xiw",
+          "kty": "oct"
+        },
+        {
+          "kid": "GhwmcK8tRUuQHLHgB0ABUQ",
+          "k": "EsCU27fOQzSHh6wH7VMq5Q",
+          "kty": "oct"
+        },
+        {
+          "kid": "J1Sy6eIVRniyRdYltmX9ow",
+          "k": "rRJ44Tq1T-m-qtVfol3TgQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "K5vFnOweQp6P4FNst51Rtg",
+          "k": "3cUvCZXZR7C8Jw-zRZarGg",
+          "kty": "oct"
+        },
+        {
+          "kid": "Kx3g2iiqQMictAGD5O_pQA",
+          "k": "Ava_T531TbGUYPXCP5S45w",
+          "kty": "oct"
+        },
+        {
+          "kid": "VJ1R54jgRqyv2UIChF2VAw",
+          "k": "zWBRIkfYTFiPd8Z2RG3N5g",
+          "kty": "oct"
+        },
+        {
+          "kid": "iJuHbc3OTjqOJaVQO4d_Kw",
+          "k": "0aelKdfIQS2Icd3OtSAvUw",
+          "kty": "oct"
+        },
+        {
+          "kid": "l4iXKjKwR56DJnotPqJCFw",
+          "k": "R-DvN8mnQwmHnUxxfL2glQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "q-pPUsrzT_6wyOzosj4aMw",
+          "k": "fhf5FgLsTbWrZP3w-_e71w",
+          "kty": "oct"
+        },
+        {
+          "kid": "srTM3Xh4RBKG-UglOoQH-g",
+          "k": "bRWN9Vj0QLWBVv_UJzX5Gg",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9HhvGcFsp3Ay8b": {
+      "slot_id": "9HhvGcFsp3Ay8b",
       "keys": [
         {
           "kid": "D5Z922wJTH-QwbTzityuvA",
@@ -4027,6 +4092,11 @@
       "kty": "oct"
     },
     {
+      "kid": "gJUqiF2FSq6MYOmkxw7xDw",
+      "k": "KYmi9-UKR4OhjGG34VpcFw",
+      "kty": "oct"
+    },
+    {
       "kid": "hGQ-MxQWRsKrSzo__96tOw",
       "k": "MQCXhgNrSEqy5k94jwp-Tw",
       "kty": "oct"
@@ -4270,6 +4340,7 @@
     "dvRZWdhHR42FfzQog98tEA": "ycIGea4NRvqLoja1IlAeQA",
     "e_0C-etJRrKAcR3egrtw7w": "ZDf4pXK6Q2iZRTfmSiEM-A",
     "f3TH4eKsRXK9h95niGlkWQ": "mpekV_w4R2WKFWU9wWMN8Q",
+    "gJUqiF2FSq6MYOmkxw7xDw": "KYmi9-UKR4OhjGG34VpcFw",
     "hGQ-MxQWRsKrSzo__96tOw": "MQCXhgNrSEqy5k94jwp-Tw",
     "hrbH9fqLTvWeVEPcYwSJTg": "p_Pw8tnsS-uRZ_2tP3Srmw",
     "iJuHbc3OTjqOJaVQO4d_Kw": "0aelKdfIQS2Icd3OtSAvUw",
