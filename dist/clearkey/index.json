@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T08:02:30.170299+00:00",
+  "updated_at_utc": "2026-12-30T08:12:29.845747+00:00",
   "total_channels": 62,
   "total_slots_indexed": 3816,
   "total_programs_indexed": 5693,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 12618,
+    "unique_kids": 12620,
     "conflicts": 0
   },
   "channels": {
@@ -286,8 +286,8 @@
       "file": "channels/k-world.json",
       "slots": 169,
       "programs": 88,
-      "live_vod_keys": 57,
-      "unique_kids": 205
+      "live_vod_keys": 58,
+      "unique_kids": 206
     },
     "keirin-auto": {
       "file": "channels/keirin-auto.json",
@@ -440,8 +440,8 @@
       "file": "channels/world-sports.json",
       "slots": 4,
       "programs": 46,
-      "live_vod_keys": 28,
-      "unique_kids": 59
+      "live_vod_keys": 29,
+      "unique_kids": 60
     }
   },
   "slot_to_channel": {

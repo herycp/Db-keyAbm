@@ -1,10 +1,10 @@
 {
   "channel_id": "world-sports",
-  "updated_at_utc": "2026-12-30T08:02:30.170299+00:00",
+  "updated_at_utc": "2026-12-30T08:12:29.845747+00:00",
   "total_slots": 4,
   "total_programs": 46,
-  "total_live_vod_keys": 28,
-  "total_unique_kids": 59,
+  "total_live_vod_keys": 29,
+  "total_unique_kids": 60,
   "slots": {
     "8cZkqd9HEBm54b": {
       "slot_id": "8cZkqd9HEBm54b",
@@ -725,6 +725,11 @@
       "kid": "v1CTnRmnQOC_tQMbsDOCwg",
       "k": "mV2qqil5SkCZ0d3ePhuR9w",
       "kty": "oct"
+    },
+    {
+      "kid": "wpaTqJbBQcC7EmuNj6K9kQ",
+      "k": "Jbk4WiVzSsS1kV0BN9nG0w",
+      "kty": "oct"
     }
   ],
   "kid_index": {
@@ -756,6 +761,7 @@
     "rCzvAyb0QVCJdnE7-myYTQ": "QLvJEI7bShuVrSBtYGB8VA",
     "tdr3BdnZSUGRFZP7MHDQow": "N3ZjWAmDQYSTUvSJZ7om9Q",
     "v1CTnRmnQOC_tQMbsDOCwg": "mV2qqil5SkCZ0d3ePhuR9w",
+    "wpaTqJbBQcC7EmuNj6K9kQ": "Jbk4WiVzSsS1kV0BN9nG0w",
     "KwXWnHa3Qg-wLqgWaNiBXQ": "XMMy60C2S86c9gwAQu3YvA",
     "KuhrGuUKQ86o_Z7hQwmc7Q": "GcAhh6UcRECKvoSDOLz7HA",
     "FjibzxOzRi2faUxviuViLA": "yDpF9WPvSjOB2x7aXdcZkQ",
