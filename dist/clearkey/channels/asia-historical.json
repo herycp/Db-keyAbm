@@ -1,10 +1,10 @@
 {
   "channel_id": "asia-historical",
-  "updated_at_utc": "2026-12-30T05:02:29.655669+00:00",
+  "updated_at_utc": "2026-12-30T05:12:31.156042+00:00",
   "total_slots": 116,
   "total_programs": 106,
-  "total_live_vod_keys": 50,
-  "total_unique_kids": 263,
+  "total_live_vod_keys": 52,
+  "total_unique_kids": 265,
   "slots": {
     "8fry13MHiNAQQw": {
       "slot_id": "8fry13MHiNAQQw",
@@ -3182,8 +3182,18 @@
       "kty": "oct"
     },
     {
+      "kid": "0VSmOcWtRKWy4LLeFO6hng",
+      "k": "uPzg8vIURteAcEvOUtwOpw",
+      "kty": "oct"
+    },
+    {
       "kid": "2_rrD3K4TLecKn8INbybtg",
       "k": "72fAlyNMQ3q6GQKkC0GgBw",
+      "kty": "oct"
+    },
+    {
+      "kid": "2xoRl8dEQpa5Pcry3r_NCw",
+      "k": "kae0UavBT3y9YArJZB9Hgg",
       "kty": "oct"
     },
     {
@@ -3429,7 +3439,9 @@
   ],
   "kid_index": {
     "02YGYjptQeWI496lY7kKtQ": "c_7fJdWqQAGUN-yyKWxmyg",
+    "0VSmOcWtRKWy4LLeFO6hng": "uPzg8vIURteAcEvOUtwOpw",
     "2_rrD3K4TLecKn8INbybtg": "72fAlyNMQ3q6GQKkC0GgBw",
+    "2xoRl8dEQpa5Pcry3r_NCw": "kae0UavBT3y9YArJZB9Hgg",
     "3Azb5zEhQiubZ1MqeprdAg": "mDu4dP8ITlyWU31dvAaJpg",
     "3nqeHN_bTPi5_PB0eS1JtQ": "KciQS9eOT0m8sq2q9-b1bg",
     "4jJcNvdtSCaJJajD1Wnfjg": "MdpzMazZRpyONnKVNobFjQ",
