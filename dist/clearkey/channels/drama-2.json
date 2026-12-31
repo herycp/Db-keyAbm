@@ -1,10 +1,10 @@
 {
   "channel_id": "drama-2",
-  "updated_at_utc": "2026-12-31T18:42:22.353426+00:00",
+  "updated_at_utc": "2026-12-31T18:52:30.082628+00:00",
   "total_slots": 193,
   "total_programs": 43,
-  "total_live_vod_keys": 15,
-  "total_unique_kids": 82,
+  "total_live_vod_keys": 16,
+  "total_unique_kids": 83,
   "slots": {
     "8cZkmyvcYT1P8K": {
       "slot_id": "8cZkmyvcYT1P8K",
@@ -2512,6 +2512,11 @@
       "kid": "uY_lykUxSyq13ut2hjZFuA",
       "k": "1vLoHG3TQ2-HydXcaDElrA",
       "kty": "oct"
+    },
+    {
+      "kid": "yBgaA5CjT5CcwF6ycT-Beg",
+      "k": "JOBh3uwhTLKE0jTLNWq0og",
+      "kty": "oct"
     }
   ],
   "kid_index": {
@@ -2530,6 +2535,7 @@
     "rmxtDa_4Q3icf_kEE1yYFA": "qzHToNjPQC6WwyHQKEW7Lw",
     "tQe90BIhQr2xbWjqZQ4TMA": "jNrDiPdTRgS3_5d2F4GWEg",
     "uY_lykUxSyq13ut2hjZFuA": "1vLoHG3TQ2-HydXcaDElrA",
+    "yBgaA5CjT5CcwF6ycT-Beg": "JOBh3uwhTLKE0jTLNWq0og",
     "2tWK8QUbSjWnX92NTaCbIw": "Z2CjYZ_pQZm598wX3liswA",
     "uMaZSGPFS5SDrKGW7kZnhw": "VeNMjQjsSUumqxf5BSIp9g",
     "uvc4dvvFT8G87jcEPsj5Sg": "ak6abLiaR7SOibO8jDMGZQ",

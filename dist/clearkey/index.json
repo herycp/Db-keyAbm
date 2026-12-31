@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T18:42:22.353426+00:00",
+  "updated_at_utc": "2026-12-31T18:52:30.082628+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4324,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13872,
+    "unique_kids": 13948,
     "conflicts": 0
   },
   "channels": {
@@ -13,22 +13,22 @@
       "file": "channels/00s-anime-1.json",
       "slots": 74,
       "programs": 141,
-      "live_vod_keys": 57,
-      "unique_kids": 225
+      "live_vod_keys": 63,
+      "unique_kids": 231
     },
     "80s-anime-1": {
       "file": "channels/80s-anime-1.json",
       "slots": 84,
       "programs": 171,
-      "live_vod_keys": 57,
-      "unique_kids": 327
+      "live_vod_keys": 65,
+      "unique_kids": 335
     },
     "90s-anime-1": {
       "file": "channels/90s-anime-1.json",
       "slots": 146,
       "programs": 133,
-      "live_vod_keys": 82,
-      "unique_kids": 273
+      "live_vod_keys": 94,
+      "unique_kids": 285
     },
     "abema-anime": {
       "file": "channels/abema-anime.json",
@@ -83,8 +83,8 @@
       "file": "channels/anime-live3.json",
       "slots": 24,
       "programs": 281,
-      "live_vod_keys": 63,
-      "unique_kids": 402
+      "live_vod_keys": 75,
+      "unique_kids": 414
     },
     "anime-special-2": {
       "file": "channels/anime-special-2.json",
@@ -132,14 +132,14 @@
       "file": "channels/asia-loveromance.json",
       "slots": 122,
       "programs": 192,
-      "live_vod_keys": 45,
-      "unique_kids": 346
+      "live_vod_keys": 48,
+      "unique_kids": 349
     },
     "atashinchi": {
       "file": "channels/atashinchi.json",
       "slots": 65,
       "programs": 325,
-      "live_vod_keys": 122,
+      "live_vod_keys": 164,
       "unique_kids": 700
     },
     "boatrace": {
@@ -160,8 +160,8 @@
       "file": "channels/chibimaruko.json",
       "slots": 48,
       "programs": 104,
-      "live_vod_keys": 41,
-      "unique_kids": 246
+      "live_vod_keys": 51,
+      "unique_kids": 256
     },
     "chinese-drama": {
       "file": "channels/chinese-drama.json",
@@ -181,8 +181,8 @@
       "file": "channels/dailylife-anime.json",
       "slots": 51,
       "programs": 195,
-      "live_vod_keys": 100,
-      "unique_kids": 392
+      "live_vod_keys": 105,
+      "unique_kids": 397
     },
     "doraemon": {
       "file": "channels/doraemon.json",
@@ -202,29 +202,29 @@
       "file": "channels/drama-2.json",
       "slots": 193,
       "programs": 43,
-      "live_vod_keys": 15,
-      "unique_kids": 82
+      "live_vod_keys": 16,
+      "unique_kids": 83
     },
     "drama-4": {
       "file": "channels/drama-4.json",
       "slots": 154,
       "programs": 42,
-      "live_vod_keys": 15,
-      "unique_kids": 59
+      "live_vod_keys": 16,
+      "unique_kids": 60
     },
     "family-anime-1": {
       "file": "channels/family-anime-1.json",
       "slots": 104,
       "programs": 128,
-      "live_vod_keys": 56,
-      "unique_kids": 283
+      "live_vod_keys": 64,
+      "unique_kids": 291
     },
     "family-anime-2": {
       "file": "channels/family-anime-2.json",
       "slots": 92,
       "programs": 199,
-      "live_vod_keys": 80,
-      "unique_kids": 369
+      "live_vod_keys": 86,
+      "unique_kids": 375
     },
     "family-anime-3": {
       "file": "channels/family-anime-3.json",
@@ -244,8 +244,8 @@
       "file": "channels/fishing.json",
       "slots": 0,
       "programs": 68,
-      "live_vod_keys": 40,
-      "unique_kids": 80
+      "live_vod_keys": 41,
+      "unique_kids": 81
     },
     "hiphop": {
       "file": "channels/hiphop.json",
@@ -286,8 +286,8 @@
       "file": "channels/k-world.json",
       "slots": 184,
       "programs": 124,
-      "live_vod_keys": 38,
-      "unique_kids": 225
+      "live_vod_keys": 39,
+      "unique_kids": 226
     },
     "keirin-auto": {
       "file": "channels/keirin-auto.json",
@@ -398,8 +398,8 @@
       "file": "channels/shinchan.json",
       "slots": 73,
       "programs": 55,
-      "live_vod_keys": 68,
-      "unique_kids": 94
+      "live_vod_keys": 70,
+      "unique_kids": 96
     },
     "shogi": {
       "file": "channels/shogi.json",
