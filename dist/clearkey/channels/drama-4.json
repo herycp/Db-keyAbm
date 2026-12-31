@@ -1,10 +1,10 @@
 {
   "channel_id": "drama-4",
-  "updated_at_utc": "2026-12-31T22:52:25.181582+00:00",
-  "total_slots": 158,
+  "updated_at_utc": "2026-12-31T23:02:24.852655+00:00",
+  "total_slots": 159,
   "total_programs": 42,
-  "total_live_vod_keys": 18,
-  "total_unique_kids": 62,
+  "total_live_vod_keys": 21,
+  "total_unique_kids": 65,
   "slots": {
     "8conLsRqAApJYF": {
       "slot_id": "8conLsRqAApJYF",
@@ -1851,6 +1851,16 @@
         }
       ]
     },
+    "AFJfiELM5SY3nX": {
+      "slot_id": "AFJfiELM5SY3nX",
+      "keys": [
+        {
+          "kid": "qvRoq9lTSQivhV2aMMH90Q",
+          "k": "2iUQFMpWT46B6xoJxJ0vfw",
+          "kty": "oct"
+        }
+      ]
+    },
     "AFJfiqVY7wgDiF": {
       "slot_id": "AFJfiqVY7wgDiF",
       "keys": [
@@ -2433,8 +2443,18 @@
       "kty": "oct"
     },
     {
+      "kid": "DDsIbRT_RoqNkqGS4vFSeA",
+      "k": "f1TOZfVwSjO5d2bBAlLzFQ",
+      "kty": "oct"
+    },
+    {
       "kid": "Ed9qaF0VSFqblUO6KE98Wg",
       "k": "7YL9ZtR9SIuVaiuFB2QzeA",
+      "kty": "oct"
+    },
+    {
+      "kid": "HlrEo-XOSLqWW2ZcZs_ztg",
+      "k": "J5bVgSqsSf2YkEducy-dyA",
       "kty": "oct"
     },
     {
@@ -2445,6 +2465,11 @@
     {
       "kid": "M7fycibjRcWU1kfVniIy1g",
       "k": "10AcVFVgRHiAT2Vl3OP_gg",
+      "kty": "oct"
+    },
+    {
+      "kid": "MYuMBVwvQYix9kGeFciKkw",
+      "k": "Z_D16SAcTkuDKVStplEtDw",
       "kty": "oct"
     },
     {
@@ -2516,9 +2541,12 @@
   "kid_index": {
     "-FKkTGiFREquhX8Mp-bweg": "STMLjgq_T5u2R3P6shHDrQ",
     "2Uq6DfhBRDCI4iwfhVbdaw": "mfTgGxYbQBeYLz7XfA6Zrw",
+    "DDsIbRT_RoqNkqGS4vFSeA": "f1TOZfVwSjO5d2bBAlLzFQ",
     "Ed9qaF0VSFqblUO6KE98Wg": "7YL9ZtR9SIuVaiuFB2QzeA",
+    "HlrEo-XOSLqWW2ZcZs_ztg": "J5bVgSqsSf2YkEducy-dyA",
     "LSSW6L_UR4Ch5RLb1C9hQg": "iIS_9mZ8TG2RRlnumAiW2A",
     "M7fycibjRcWU1kfVniIy1g": "10AcVFVgRHiAT2Vl3OP_gg",
+    "MYuMBVwvQYix9kGeFciKkw": "Z_D16SAcTkuDKVStplEtDw",
     "ToP_HT84SAytW6miTGHGhA": "PAkkVnsdQ46cAa-NJU3ASw",
     "UGmp1EA1Q9ekBKoO1XRPlw": "F5Y-HuZ7T2-uprrKGgk43A",
     "_UshOWS9SqGlJ9xP7JZWnw": "6n7jub__QxuEIQ3YpxmXPQ",

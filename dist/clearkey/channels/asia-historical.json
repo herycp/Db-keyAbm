@@ -1,10 +1,10 @@
 {
   "channel_id": "asia-historical",
-  "updated_at_utc": "2026-12-31T22:52:25.181582+00:00",
-  "total_slots": 134,
+  "updated_at_utc": "2026-12-31T23:02:24.852655+00:00",
+  "total_slots": 135,
   "total_programs": 143,
-  "total_live_vod_keys": 46,
-  "total_unique_kids": 296,
+  "total_live_vod_keys": 48,
+  "total_unique_kids": 298,
   "slots": {
     "8fry13MHiNAQQw": {
       "slot_id": "8fry13MHiNAQQw",
@@ -2031,6 +2031,16 @@
         }
       ]
     },
+    "A5XgSqhHbkKXcT": {
+      "slot_id": "A5XgSqhHbkKXcT",
+      "keys": [
+        {
+          "kid": "O88-MUn_TgCVg3k3WeT9TQ",
+          "k": "4pr6KYPEQsu2SC0WMZNmdw",
+          "kty": "oct"
+        }
+      ]
+    },
     "A5XgVZPz71saj9": {
       "slot_id": "A5XgVZPz71saj9",
       "keys": [
@@ -3849,6 +3859,11 @@
       "kty": "oct"
     },
     {
+      "kid": "5o0jPK1FQ92PLSpaFhCRog",
+      "k": "sVAFpTMFRDikhqkXxu82CA",
+      "kty": "oct"
+    },
+    {
       "kid": "7zr6qdGPTUKPqnjGZmqZcA",
       "k": "TbXVJJWDQNOFmHpk5_4T_w",
       "kty": "oct"
@@ -3931,6 +3946,11 @@
     {
       "kid": "QoB0LIAhSkiizTZceK_aJw",
       "k": "5xaO025uSRW4D_pdD2VhjQ",
+      "kty": "oct"
+    },
+    {
+      "kid": "TGgIZVyjQVi9Xu05emr8Hg",
+      "k": "SgA4MujXTvapaxLSplfjPg",
       "kty": "oct"
     },
     {
@@ -4048,6 +4068,7 @@
     "429qnRa7S6OrhajT5_fkuA": "cLgSt02DR2C208q_tveTuA",
     "4jJcNvdtSCaJJajD1Wnfjg": "MdpzMazZRpyONnKVNobFjQ",
     "5Rjnyg8FRIODHssNYBcBfw": "Yvhq4SmRTC-dFqW8iqDBHg",
+    "5o0jPK1FQ92PLSpaFhCRog": "sVAFpTMFRDikhqkXxu82CA",
     "7zr6qdGPTUKPqnjGZmqZcA": "TbXVJJWDQNOFmHpk5_4T_w",
     "BEtrOOEnTjy8dG3osrDZxQ": "Gh94sIqsRPaIprh4uiCGnw",
     "DW40AWJCQuOeICGiHyQMWg": "BFWXrBeZQfKisursGJfPmw",
@@ -4065,6 +4086,7 @@
     "O88-MUn_TgCVg3k3WeT9TQ": "4pr6KYPEQsu2SC0WMZNmdw",
     "QHyq4t1dQv--ijsWIgkQ7Q": "vFNwyIXfSNO00mID4ONS8A",
     "QoB0LIAhSkiizTZceK_aJw": "5xaO025uSRW4D_pdD2VhjQ",
+    "TGgIZVyjQVi9Xu05emr8Hg": "SgA4MujXTvapaxLSplfjPg",
     "TwuqBh8iReGbGEXlv2y6rw": "drdCHV9PTuG3sXvdiq6zbg",
     "US3RucszSWmHK2GjhqBgPA": "rrkRTSLzSWKo0ncEkGE1jQ",
     "XG2L7-JPRI6IeN8okKbgVQ": "OHaZYia2SVOMvf7gVAYazQ",
