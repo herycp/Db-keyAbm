@@ -1,7 +1,7 @@
 {
   "channel_id": "asia-love-comedy",
-  "updated_at_utc": "2026-12-31T22:22:50.775803+00:00",
-  "total_slots": 113,
+  "updated_at_utc": "2026-12-31T22:32:27.404879+00:00",
+  "total_slots": 114,
   "total_programs": 199,
   "total_live_vod_keys": 69,
   "total_unique_kids": 373,
@@ -772,6 +772,26 @@
         {
           "kid": "97ShrNvTQNy3c1uqsC4Ekg",
           "k": "1_vUvAwsSReAPLIL9VnUNg",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9B9iHMAwQgrXQT": {
+      "slot_id": "9B9iHMAwQgrXQT",
+      "keys": [
+        {
+          "kid": "9_bIBb6wTMah3arJ3YEnyA",
+          "k": "mZ5iUKVZRTSnogq_l-c1Og",
+          "kty": "oct"
+        },
+        {
+          "kid": "dSBSg7S5RwWd4pn8W1GKpQ",
+          "k": "sDG901WzQcORWnVo0qGq2Q",
+          "kty": "oct"
+        },
+        {
+          "kid": "jG7_kIDkRV-nN2hAdB4xwQ",
+          "k": "2z2zv7LGQ_-L4_9AHG_PSg",
           "kty": "oct"
         }
       ]
