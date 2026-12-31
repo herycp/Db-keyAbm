@@ -1,10 +1,10 @@
 {
   "channel_id": "asia-drama-2",
-  "updated_at_utc": "2026-12-31T05:52:27.520045+00:00",
-  "total_slots": 181,
+  "updated_at_utc": "2026-12-31T06:02:27.245009+00:00",
+  "total_slots": 182,
   "total_programs": 186,
-  "total_live_vod_keys": 81,
-  "total_unique_kids": 392,
+  "total_live_vod_keys": 83,
+  "total_unique_kids": 394,
   "slots": {
     "8cZkooryDn3jTM": {
       "slot_id": "8cZkooryDn3jTM",
@@ -1687,6 +1687,16 @@
         {
           "kid": "zvV8_eMCR9ekq5_ZvT2F3w",
           "k": "j4yuyPy3R2-a-bwx11rDIg",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9B9jdsAuT15BKd": {
+      "slot_id": "9B9jdsAuT15BKd",
+      "keys": [
+        {
+          "kid": "0O_QtbZURU-1VG-Q161-0g",
+          "k": "uAyduiWyRraIsbXeJWc3AA",
           "kty": "oct"
         }
       ]
@@ -5312,6 +5322,11 @@
       "kty": "oct"
     },
     {
+      "kid": "J8vxRNaJTMGI8HKzyonsUw",
+      "k": "sa22kp-2RVuAWlnO_UzfOw",
+      "kty": "oct"
+    },
+    {
       "kid": "JFJFZHJpSsGLgSwoiwBluA",
       "k": "JUwGl2PcR56flIdTF6DVdg",
       "kty": "oct"
@@ -5334,6 +5349,11 @@
     {
       "kid": "LajRkp2gS6uwK1lCIE0G4g",
       "k": "uZP30-BrRayt3luLHuGUhg",
+      "kty": "oct"
+    },
+    {
+      "kid": "MA4AMcZORGWha3eKFgL8HQ",
+      "k": "IrO_6ZvRT0yLP9YnyAcLbA",
       "kty": "oct"
     },
     {
@@ -5622,11 +5642,13 @@
     "IeNgABE_QqOpqayxZCW-Hw": "3r2x_MvSQcahMN1kGPCrzQ",
     "IjIpUYxVRU2GsrqxJPhzBA": "kncmIgnAR9eC_lrnPEmxTw",
     "J5vkV_EYQCSfyV7Bc9XwDw": "OINdFugESMWZv22D10ao3A",
+    "J8vxRNaJTMGI8HKzyonsUw": "sa22kp-2RVuAWlnO_UzfOw",
     "JFJFZHJpSsGLgSwoiwBluA": "JUwGl2PcR56flIdTF6DVdg",
     "JeIikWlqQQ6st_OUuRsX5A": "QNEeEbRzTZC4b80Lk7ChKw",
     "L-JI0oq5T-mvR-zLcSTxdg": "jb4-A1E_QTK_k4SBjNba2w",
     "L9UAdaY2Q9a-9v-6zTGbYw": "HxV8eNXYT1qw_eF3iPb_dw",
     "LajRkp2gS6uwK1lCIE0G4g": "uZP30-BrRayt3luLHuGUhg",
+    "MA4AMcZORGWha3eKFgL8HQ": "IrO_6ZvRT0yLP9YnyAcLbA",
     "MD1fB_hrQ2mjQvggzQKuLw": "FoBEJR9VT5iZQezJqli1iw",
     "NISjmsZ4RhCCaxNLNzuhzQ": "2bSuE66nTRqg1OuY2o4EFA",
     "O4ZlLJa3TqGhdpJ8KvWdiA": "10MDB4h-TOG456SUdtf69A",
