@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T02:32:23.285912+00:00",
+  "updated_at_utc": "2026-12-31T02:42:29.202134+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4080,
   "total_programs_indexed": 6827,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13321,
+    "unique_kids": 13358,
     "conflicts": 0
   },
   "channels": {
@@ -62,8 +62,8 @@
       "file": "channels/abema-special.json",
       "slots": 87,
       "programs": 79,
-      "live_vod_keys": 53,
-      "unique_kids": 160
+      "live_vod_keys": 54,
+      "unique_kids": 161
     },
     "anime-live": {
       "file": "channels/anime-live.json",
@@ -139,8 +139,8 @@
       "file": "channels/atashinchi.json",
       "slots": 58,
       "programs": 273,
-      "live_vod_keys": 171,
-      "unique_kids": 699
+      "live_vod_keys": 174,
+      "unique_kids": 700
     },
     "boatrace": {
       "file": "channels/boatrace.json",
@@ -188,8 +188,8 @@
       "file": "channels/doraemon.json",
       "slots": 14,
       "programs": 1,
-      "live_vod_keys": 33,
-      "unique_kids": 34
+      "live_vod_keys": 39,
+      "unique_kids": 40
     },
     "drama": {
       "file": "channels/drama.json",
@@ -202,8 +202,8 @@
       "file": "channels/drama-2.json",
       "slots": 187,
       "programs": 37,
-      "live_vod_keys": 20,
-      "unique_kids": 81
+      "live_vod_keys": 21,
+      "unique_kids": 82
     },
     "drama-4": {
       "file": "channels/drama-4.json",
@@ -230,15 +230,15 @@
       "file": "channels/family-anime-3.json",
       "slots": 30,
       "programs": 115,
-      "live_vod_keys": 78,
-      "unique_kids": 289
+      "live_vod_keys": 104,
+      "unique_kids": 315
     },
     "fighting-sports": {
       "file": "channels/fighting-sports.json",
       "slots": 4,
       "programs": 39,
-      "live_vod_keys": 17,
-      "unique_kids": 48
+      "live_vod_keys": 18,
+      "unique_kids": 49
     },
     "fishing": {
       "file": "channels/fishing.json",
@@ -370,8 +370,8 @@
       "file": "channels/pokemon-1.json",
       "slots": 80,
       "programs": 73,
-      "live_vod_keys": 38,
-      "unique_kids": 170
+      "live_vod_keys": 39,
+      "unique_kids": 171
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
