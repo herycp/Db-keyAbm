@@ -1,7 +1,7 @@
 {
   "channel_id": "family-anime-2",
-  "updated_at_utc": "2026-12-31T15:59:29.570453+00:00",
-  "total_slots": 91,
+  "updated_at_utc": "2026-12-31T16:02:31.281730+00:00",
+  "total_slots": 92,
   "total_programs": 199,
   "total_live_vod_keys": 80,
   "total_unique_kids": 369,
@@ -2597,6 +2597,21 @@
         {
           "kid": "vXYjhBHnThenQobLd2KeiQ",
           "k": "5mJAeb0mTJSYgQt1uXGUuA",
+          "kty": "oct"
+        }
+      ]
+    },
+    "Akdcie4anoGbAP": {
+      "slot_id": "Akdcie4anoGbAP",
+      "keys": [
+        {
+          "kid": "GY4oL7sgSZ2mjIoUmcw-Gw",
+          "k": "B4pLfbjTQj6W2WOJ0w36hw",
+          "kty": "oct"
+        },
+        {
+          "kid": "oMDnQPEIQ2eKYXDY0fB-_g",
+          "k": "LnyGhu5GSd-1IWUAIX9SqA",
           "kty": "oct"
         }
       ]
