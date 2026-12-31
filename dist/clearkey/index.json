@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T03:22:25.899322+00:00",
+  "updated_at_utc": "2026-12-31T03:32:29.566810+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 4095,
+  "total_slots_indexed": 4096,
   "total_programs_indexed": 6827,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13398,
+    "unique_kids": 13400,
     "conflicts": 0
   },
   "channels": {
@@ -118,8 +118,8 @@
       "file": "channels/asia-historical.json",
       "slots": 126,
       "programs": 125,
-      "live_vod_keys": 49,
-      "unique_kids": 280
+      "live_vod_keys": 51,
+      "unique_kids": 282
     },
     "asia-love-comedy": {
       "file": "channels/asia-love-comedy.json",
@@ -410,7 +410,7 @@
     },
     "special-plus": {
       "file": "channels/special-plus.json",
-      "slots": 52,
+      "slots": 53,
       "programs": 86,
       "live_vod_keys": 51,
       "unique_kids": 124
@@ -4455,6 +4455,7 @@
     "AFJf4LBR3j8kuu": "special-plus",
     "AFJf4eBZM6Zri3": "special-plus",
     "AkdcjYzvcLdeV5": "special-plus",
+    "Akdckmr71gTjxb": "special-plus",
     "Akdcmyo5vQjXMZ": "special-plus",
     "EoYHJ9jRzZ1u5h": "special-plus",
     "EoYHLH6ns56ufD": "special-plus",
