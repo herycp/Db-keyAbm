@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T04:22:24.201665+00:00",
+  "updated_at_utc": "2026-12-31T04:32:24.975582+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 4103,
+  "total_slots_indexed": 4106,
   "total_programs_indexed": 6827,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13412,
+    "unique_kids": 13414,
     "conflicts": 0
   },
   "channels": {
@@ -104,8 +104,8 @@
       "file": "channels/asia-drama-2.json",
       "slots": 180,
       "programs": 186,
-      "live_vod_keys": 80,
-      "unique_kids": 391
+      "live_vod_keys": 81,
+      "unique_kids": 392
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
@@ -186,7 +186,7 @@
     },
     "doraemon": {
       "file": "channels/doraemon.json",
-      "slots": 15,
+      "slots": 16,
       "programs": 1,
       "live_vod_keys": 40,
       "unique_kids": 41
@@ -368,7 +368,7 @@
     },
     "pokemon-1": {
       "file": "channels/pokemon-1.json",
-      "slots": 81,
+      "slots": 82,
       "programs": 73,
       "live_vod_keys": 40,
       "unique_kids": 172
@@ -396,10 +396,10 @@
     },
     "shinchan": {
       "file": "channels/shinchan.json",
-      "slots": 68,
+      "slots": 69,
       "programs": 32,
-      "live_vod_keys": 70,
-      "unique_kids": 93
+      "live_vod_keys": 71,
+      "unique_kids": 94
     },
     "shogi": {
       "file": "channels/shogi.json",
@@ -2628,6 +2628,7 @@
     "9rFfGgUHhKwhQT": "doraemon",
     "9rFfGgy86yybvP": "doraemon",
     "9rFfGzHaFmaebq": "doraemon",
+    "9xmejmZ2edterT": "doraemon",
     "Ae7dDSo5FzaEjq": "doraemon",
     "Ae7dExPLLssjRR": "doraemon",
     "Ae7dFZiyMJz5io": "doraemon",
@@ -4192,6 +4193,7 @@
     "9HhvDaPkFmhB1R": "pokemon-1",
     "9HhvDahiPEnQko": "pokemon-1",
     "9HhvDatf81A9mZ": "pokemon-1",
+    "9HhvDt9eHBNBeF": "pokemon-1",
     "9HhvDtuNqoQDRh": "pokemon-1",
     "9HhvEBXzMK7DC3": "pokemon-1",
     "9HhvEBiPPK7i7H": "pokemon-1",
@@ -4376,6 +4378,7 @@
     "9xmejA557EC6Xy": "shinchan",
     "9xmejTprUZW8kX": "shinchan",
     "9xmejm9FrTxnFh": "shinchan",
+    "9xmek4KCv8ypiB": "shinchan",
     "9xmek4X84yxTtK": "shinchan",
     "9xmekMetfFb1fu": "shinchan",
     "9xmekMp4GtnCjR": "shinchan",
