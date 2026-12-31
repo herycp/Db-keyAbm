@@ -1,7 +1,7 @@
 {
   "channel_id": "atashinchi",
-  "updated_at_utc": "2026-12-31T10:52:32.296712+00:00",
-  "total_slots": 63,
+  "updated_at_utc": "2026-12-31T11:02:29.734136+00:00",
+  "total_slots": 64,
   "total_programs": 273,
   "total_live_vod_keys": 174,
   "total_unique_kids": 700,
@@ -4792,6 +4792,51 @@
         {
           "kid": "yM2s0f0eTdqkLtfkSuedYQ",
           "k": "sh5pyDYsSYiZCl7Rz7x-bA",
+          "kty": "oct"
+        }
+      ]
+    },
+    "AkdcieDWvz6gHm": {
+      "slot_id": "AkdcieDWvz6gHm",
+      "keys": [
+        {
+          "kid": "0-Nlk4urRu2WoMhkfXaqaw",
+          "k": "KlF2wl2ES3G_E2Ua0AoUmg",
+          "kty": "oct"
+        },
+        {
+          "kid": "BgH6BBDXQTmhRcGwHoRveg",
+          "k": "u1zJOgmjSbiNS53IcvpBTQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "HkyxCneKQyiz3KpZo0xhzA",
+          "k": "WFjRLs1EQSCFRCgVusIR6g",
+          "kty": "oct"
+        },
+        {
+          "kid": "WhnrpaTHTJGhzWA6KkmlHQ",
+          "k": "yl0ODd2gTxuY35Q5uFP9_w",
+          "kty": "oct"
+        },
+        {
+          "kid": "qjJuzH-OTqO4k6QPgsrPUA",
+          "k": "yauG3U_fSDGbXY2pfxd1oQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "vORKjVsPT9m5hJpB928_DQ",
+          "k": "sEMT5-qdSRKvbHMcEH2tvQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "wGyPVtjhRx2n3gUl35XjJA",
+          "k": "ayyLL-TfQ4GQGR4xGhCo8A",
+          "kty": "oct"
+        },
+        {
+          "kid": "xQx49K7bQ6uzds-DkfNDUQ",
+          "k": "4sRIxq7uRqWrqgcZasoL-Q",
           "kty": "oct"
         }
       ]

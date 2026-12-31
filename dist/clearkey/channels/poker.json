@@ -1,7 +1,7 @@
 {
   "channel_id": "poker",
-  "updated_at_utc": "2026-12-31T10:52:32.296712+00:00",
-  "total_slots": 78,
+  "updated_at_utc": "2026-12-31T11:02:29.734136+00:00",
+  "total_slots": 79,
   "total_programs": 32,
   "total_live_vod_keys": 47,
   "total_unique_kids": 71,
@@ -332,6 +332,16 @@
         {
           "kid": "IK1UuXyyRjaSNv5pXotDPg",
           "k": "azERHi74Qvu33Oo7mp53Ow",
+          "kty": "oct"
+        }
+      ]
+    },
+    "8conQp2jNyAepX": {
+      "slot_id": "8conQp2jNyAepX",
+      "keys": [
+        {
+          "kid": "o4f6Y2y1R_aTNAjw_HkgEw",
+          "k": "kKWG3ZpXRLGXBk-UptHhNQ",
           "kty": "oct"
         }
       ]
