@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T17:52:23.299451+00:00",
+  "updated_at_utc": "2026-12-31T18:02:26.534048+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 4311,
+  "total_slots_indexed": 4317,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13851,
+    "unique_kids": 13860,
     "conflicts": 0
   },
   "channels": {
@@ -32,10 +32,10 @@
     },
     "abema-anime": {
       "file": "channels/abema-anime.json",
-      "slots": 136,
+      "slots": 137,
       "programs": 286,
-      "live_vod_keys": 89,
-      "unique_kids": 483
+      "live_vod_keys": 93,
+      "unique_kids": 487
     },
     "abema-anime-2": {
       "file": "channels/abema-anime-2.json",
@@ -46,7 +46,7 @@
     },
     "abema-anime-3": {
       "file": "channels/abema-anime-3.json",
-      "slots": 65,
+      "slots": 66,
       "programs": 359,
       "live_vod_keys": 74,
       "unique_kids": 544
@@ -95,14 +95,14 @@
     },
     "asia-drama": {
       "file": "channels/asia-drama.json",
-      "slots": 191,
+      "slots": 192,
       "programs": 184,
       "live_vod_keys": 57,
       "unique_kids": 330
     },
     "asia-drama-2": {
       "file": "channels/asia-drama-2.json",
-      "slots": 189,
+      "slots": 190,
       "programs": 215,
       "live_vod_keys": 71,
       "unique_kids": 410
@@ -125,8 +125,8 @@
       "file": "channels/asia-love-comedy.json",
       "slots": 112,
       "programs": 199,
-      "live_vod_keys": 63,
-      "unique_kids": 367
+      "live_vod_keys": 66,
+      "unique_kids": 370
     },
     "asia-loveromance": {
       "file": "channels/asia-loveromance.json",
@@ -146,8 +146,8 @@
       "file": "channels/boatrace.json",
       "slots": 5,
       "programs": 21,
-      "live_vod_keys": 2,
-      "unique_kids": 27
+      "live_vod_keys": 3,
+      "unique_kids": 28
     },
     "bungosd": {
       "file": "channels/bungosd.json",
@@ -214,7 +214,7 @@
     },
     "family-anime-1": {
       "file": "channels/family-anime-1.json",
-      "slots": 103,
+      "slots": 104,
       "programs": 128,
       "live_vod_keys": 56,
       "unique_kids": 283
@@ -277,7 +277,7 @@
     },
     "isekai-anime-4": {
       "file": "channels/isekai-anime-4.json",
-      "slots": 18,
+      "slots": 19,
       "programs": 97,
       "live_vod_keys": 29,
       "unique_kids": 193
@@ -398,8 +398,8 @@
       "file": "channels/shinchan.json",
       "slots": 73,
       "programs": 55,
-      "live_vod_keys": 64,
-      "unique_kids": 90
+      "live_vod_keys": 65,
+      "unique_kids": 91
     },
     "shogi": {
       "file": "channels/shogi.json",
@@ -874,6 +874,7 @@
     "9QBhGDez4GFNUo": "abema-anime",
     "9QBhGWwSAoiRoD": "abema-anime",
     "9QBhHjq9LfcnTH": "abema-anime",
+    "9QBhJdrfXTKJZm": "abema-anime",
     "9bT4LVnPJ3eK9Z": "abema-anime",
     "9xmeh2qYfGZ7tj": "abema-anime",
     "9xmej9hXFRXTkj": "abema-anime",
@@ -992,6 +993,7 @@
     "AMzF9fUKg32UGf": "abema-anime-3",
     "B9Bpbi4FnYp5Jo": "abema-anime-3",
     "EoYHKg7Pwx2N1u": "abema-anime-3",
+    "EoYHMnrtPaoLAB": "abema-anime-3",
     "8conPc9K8YLKWX": "abema-news",
     "91MzBozmzQ9d5y": "abema-news",
     "91MzD2Ud4nxyFm": "abema-news",
@@ -1503,6 +1505,7 @@
     "9B9iJs3UsJSCLo": "asia-drama",
     "9B9iKAdKq93XZy": "asia-drama",
     "9B9iKUDAnyero9": "asia-drama",
+    "9B9iujA4TrZozF": "asia-drama",
     "9B9iv2zL7PAmPD": "asia-drama",
     "9B9ivKjMpPU5sd": "asia-drama",
     "9B9ivLaB5Dn6cP": "asia-drama",
@@ -1824,6 +1827,7 @@
     "A5XgSpnTbNR8Wb": "asia-drama-2",
     "A5XgT8NJZD2Tjm": "asia-drama-2",
     "A5Xh7dUWpePZaf": "asia-drama-2",
+    "A5XhnjkR1kyKsu": "asia-drama-2",
     "8frxyqCPdeCYAK": "asia-drama-4",
     "8frxz8nEbUosPV": "asia-drama-4",
     "8fry2Gfy4V5Eby": "asia-drama-4",
@@ -3259,6 +3263,7 @@
     "8conMBa9Lg2idV": "family-anime-1",
     "8conMV9zJWe3rf": "family-anime-1",
     "8conMnjqGMFP5q": "family-anime-1",
+    "8conN6KgEBriK1": "family-anime-1",
     "8conPcEQACpsvF": "family-anime-1",
     "8conPupF83SD9R": "family-anime-1",
     "8conQDQ65t3YNb": "family-anime-1",
@@ -3643,6 +3648,7 @@
     "B9BpbieXFfz4RV": "isekai-anime-3",
     "B9BpccpC9NYcCo": "isekai-anime-3",
     "8fwPxtxSEPkVvP": "isekai-anime-4",
+    "8fwPyCYHCEMq9Z": "isekai-anime-4",
     "91MzBpj8LCwxoR": "isekai-anime-4",
     "91MzC7iX7Dv9K5": "isekai-anime-4",
     "91MzCinDYTxGHm": "isekai-anime-4",
