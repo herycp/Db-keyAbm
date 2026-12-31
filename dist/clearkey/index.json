@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T07:42:48.733022+00:00",
+  "updated_at_utc": "2026-12-31T07:52:20.618939+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4156,
   "total_programs_indexed": 6827,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13541,
+    "unique_kids": 13575,
     "conflicts": 0
   },
   "channels": {
@@ -181,8 +181,8 @@
       "file": "channels/dailylife-anime.json",
       "slots": 50,
       "programs": 157,
-      "live_vod_keys": 103,
-      "unique_kids": 370
+      "live_vod_keys": 125,
+      "unique_kids": 392
     },
     "doraemon": {
       "file": "channels/doraemon.json",
@@ -272,8 +272,8 @@
       "file": "channels/isekai-anime-3.json",
       "slots": 53,
       "programs": 172,
-      "live_vod_keys": 60,
-      "unique_kids": 303
+      "live_vod_keys": 72,
+      "unique_kids": 315
     },
     "isekai-anime-4": {
       "file": "channels/isekai-anime-4.json",
