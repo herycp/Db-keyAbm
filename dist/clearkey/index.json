@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T16:02:31.281730+00:00",
+  "updated_at_utc": "2026-12-31T16:12:31.973451+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 4292,
+  "total_slots_indexed": 4297,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13800,
+    "unique_kids": 13815,
     "conflicts": 0
   },
   "channels": {
@@ -32,7 +32,7 @@
     },
     "abema-anime": {
       "file": "channels/abema-anime.json",
-      "slots": 135,
+      "slots": 136,
       "programs": 286,
       "live_vod_keys": 84,
       "unique_kids": 478
@@ -41,8 +41,8 @@
       "file": "channels/abema-anime-2.json",
       "slots": 41,
       "programs": 230,
-      "live_vod_keys": 76,
-      "unique_kids": 400
+      "live_vod_keys": 86,
+      "unique_kids": 410
     },
     "abema-anime-3": {
       "file": "channels/abema-anime-3.json",
@@ -76,8 +76,8 @@
       "file": "channels/anime-live2.json",
       "slots": 45,
       "programs": 266,
-      "live_vod_keys": 98,
-      "unique_kids": 519
+      "live_vod_keys": 104,
+      "unique_kids": 525
     },
     "anime-live3": {
       "file": "channels/anime-live3.json",
@@ -104,15 +104,15 @@
       "file": "channels/asia-drama-2.json",
       "slots": 188,
       "programs": 215,
-      "live_vod_keys": 66,
-      "unique_kids": 405
+      "live_vod_keys": 67,
+      "unique_kids": 406
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
       "slots": 140,
       "programs": 155,
-      "live_vod_keys": 46,
-      "unique_kids": 303
+      "live_vod_keys": 47,
+      "unique_kids": 304
     },
     "asia-historical": {
       "file": "channels/asia-historical.json",
@@ -123,14 +123,14 @@
     },
     "asia-love-comedy": {
       "file": "channels/asia-love-comedy.json",
-      "slots": 110,
+      "slots": 111,
       "programs": 199,
       "live_vod_keys": 62,
       "unique_kids": 366
     },
     "asia-loveromance": {
       "file": "channels/asia-loveromance.json",
-      "slots": 119,
+      "slots": 120,
       "programs": 192,
       "live_vod_keys": 43,
       "unique_kids": 344
@@ -146,8 +146,8 @@
       "file": "channels/boatrace.json",
       "slots": 5,
       "programs": 21,
-      "live_vod_keys": 37,
-      "unique_kids": 43
+      "live_vod_keys": 1,
+      "unique_kids": 26
     },
     "bungosd": {
       "file": "channels/bungosd.json",
@@ -158,14 +158,14 @@
     },
     "chibimaruko": {
       "file": "channels/chibimaruko.json",
-      "slots": 47,
+      "slots": 48,
       "programs": 104,
       "live_vod_keys": 41,
       "unique_kids": 246
     },
     "chinese-drama": {
       "file": "channels/chinese-drama.json",
-      "slots": 148,
+      "slots": 149,
       "programs": 196,
       "live_vod_keys": 55,
       "unique_kids": 378
@@ -174,8 +174,8 @@
       "file": "channels/conan.json",
       "slots": 62,
       "programs": 78,
-      "live_vod_keys": 35,
-      "unique_kids": 168
+      "live_vod_keys": 43,
+      "unique_kids": 176
     },
     "dailylife-anime": {
       "file": "channels/dailylife-anime.json",
@@ -307,8 +307,8 @@
       "file": "channels/lovecomedy-anime.json",
       "slots": 58,
       "programs": 152,
-      "live_vod_keys": 91,
-      "unique_kids": 317
+      "live_vod_keys": 99,
+      "unique_kids": 325
     },
     "mahjong": {
       "file": "channels/mahjong.json",
@@ -419,8 +419,8 @@
       "file": "channels/special-plus-2.json",
       "slots": 11,
       "programs": 30,
-      "live_vod_keys": 21,
-      "unique_kids": 39
+      "live_vod_keys": 29,
+      "unique_kids": 47
     },
     "special-plus-7": {
       "file": "channels/special-plus-7.json",
@@ -810,6 +810,7 @@
     "8j5kJz93XjGKUb": "abema-anime",
     "8j5kLCxrc7wGBq": "abema-anime",
     "91MzC7sxyRy4W3": "abema-anime",
+    "9FgXvH43bWakto": "abema-anime",
     "9HhvFQUK96RWSs": "abema-anime",
     "9HhvGcSjLZvnaB": "abema-anime",
     "9HnM8QaKoFBHVy": "abema-anime",
@@ -2138,6 +2139,7 @@
     "9B9iKUP7GY5bbM": "asia-love-comedy",
     "9B9iwYhJiHcJ2B": "asia-love-comedy",
     "9B9iwYxEH9gQib": "asia-love-comedy",
+    "9B9iwrH9g8DdFM": "asia-love-comedy",
     "9B9iwrY5EzHjwm": "asia-love-comedy",
     "9B9ixA7vCpu5Aw": "asia-love-comedy",
     "9B9ixThmAfWQQ7": "asia-love-comedy",
@@ -2310,6 +2312,7 @@
     "9QBhHRxNVBbhKV": "asia-loveromance",
     "9xmeiYWtNaimJX": "asia-loveromance",
     "A5XfkWWuu9RBs5": "asia-loveromance",
+    "A5Xfkp6krz2X6F": "asia-loveromance",
     "A5Xfn2t3uPabYj": "asia-loveromance",
     "A5Xfp9WYa2eg4X": "asia-loveromance",
     "A5XfpT6PXsG1Hh": "asia-loveromance",
@@ -2430,6 +2433,7 @@
     "8cZmW7wRPHty2o": "chibimaruko",
     "8cZmWRXGM8WJFy": "chibimaruko",
     "8cZmX2gxGoixiK": "chibimaruko",
+    "8j5kGZfqSBjhGj": "chibimaruko",
     "8j5kKu5d9EMrF1": "chibimaruko",
     "8j5kLCfU74yBUB": "chibimaruko",
     "8j5kLWFK4uaWhM": "chibimaruko",
@@ -2486,6 +2490,7 @@
     "8xENfFxKUKX82T": "chinese-drama",
     "8xENfYvjoDHjK5": "chinese-drama",
     "8xENhNQDnC4rs1": "chinese-drama",
+    "8xEPNB6H1U3Hw5": "chinese-drama",
     "9B9iFDhtRWQmtT": "chinese-drama",
     "9B9iFXHjPM277d": "chinese-drama",
     "9B9iFpsaMBdSLo": "chinese-drama",
