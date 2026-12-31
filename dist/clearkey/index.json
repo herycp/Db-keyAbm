@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T19:12:52.991672+00:00",
+  "updated_at_utc": "2026-12-31T19:22:25.912424+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4342,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13984,
+    "unique_kids": 14000,
     "conflicts": 0
   },
   "channels": {
@@ -27,8 +27,8 @@
       "file": "channels/90s-anime-1.json",
       "slots": 147,
       "programs": 133,
-      "live_vod_keys": 119,
-      "unique_kids": 310
+      "live_vod_keys": 130,
+      "unique_kids": 321
     },
     "abema-anime": {
       "file": "channels/abema-anime.json",
@@ -48,8 +48,8 @@
       "file": "channels/abema-anime-3.json",
       "slots": 66,
       "programs": 359,
-      "live_vod_keys": 74,
-      "unique_kids": 544
+      "live_vod_keys": 75,
+      "unique_kids": 545
     },
     "abema-news": {
       "file": "channels/abema-news.json",
@@ -97,8 +97,8 @@
       "file": "channels/asia-drama.json",
       "slots": 192,
       "programs": 184,
-      "live_vod_keys": 57,
-      "unique_kids": 330
+      "live_vod_keys": 59,
+      "unique_kids": 332
     },
     "asia-drama-2": {
       "file": "channels/asia-drama-2.json",
@@ -384,8 +384,8 @@
       "file": "channels/poker.json",
       "slots": 83,
       "programs": 48,
-      "live_vod_keys": 32,
-      "unique_kids": 72
+      "live_vod_keys": 33,
+      "unique_kids": 73
     },
     "rizin": {
       "file": "channels/rizin.json",
@@ -398,8 +398,8 @@
       "file": "channels/shinchan.json",
       "slots": 73,
       "programs": 55,
-      "live_vod_keys": 72,
-      "unique_kids": 98
+      "live_vod_keys": 73,
+      "unique_kids": 99
     },
     "shogi": {
       "file": "channels/shogi.json",
