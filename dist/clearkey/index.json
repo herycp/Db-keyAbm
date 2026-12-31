@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T15:22:19.754016+00:00",
+  "updated_at_utc": "2026-12-31T15:32:26.490541+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 4282,
+  "total_slots_indexed": 4286,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13771,
+    "unique_kids": 13778,
     "conflicts": 0
   },
   "channels": {
@@ -46,14 +46,14 @@
     },
     "abema-anime-3": {
       "file": "channels/abema-anime-3.json",
-      "slots": 63,
+      "slots": 64,
       "programs": 359,
       "live_vod_keys": 72,
       "unique_kids": 542
     },
     "abema-news": {
       "file": "channels/abema-news.json",
-      "slots": 133,
+      "slots": 134,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -76,8 +76,8 @@
       "file": "channels/anime-live2.json",
       "slots": 45,
       "programs": 266,
-      "live_vod_keys": 89,
-      "unique_kids": 510
+      "live_vod_keys": 92,
+      "unique_kids": 513
     },
     "anime-live3": {
       "file": "channels/anime-live3.json",
@@ -109,7 +109,7 @@
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
-      "slots": 139,
+      "slots": 140,
       "programs": 155,
       "live_vod_keys": 46,
       "unique_kids": 303
@@ -167,8 +167,8 @@
       "file": "channels/chinese-drama.json",
       "slots": 148,
       "programs": 196,
-      "live_vod_keys": 54,
-      "unique_kids": 377
+      "live_vod_keys": 55,
+      "unique_kids": 378
     },
     "conan": {
       "file": "channels/conan.json",
@@ -195,8 +195,8 @@
       "file": "channels/drama.json",
       "slots": 159,
       "programs": 76,
-      "live_vod_keys": 25,
-      "unique_kids": 131
+      "live_vod_keys": 26,
+      "unique_kids": 132
     },
     "drama-2": {
       "file": "channels/drama-2.json",
@@ -377,8 +377,8 @@
       "file": "channels/pokemon-2.json",
       "slots": 36,
       "programs": 211,
-      "live_vod_keys": 35,
-      "unique_kids": 305
+      "live_vod_keys": 36,
+      "unique_kids": 306
     },
     "poker": {
       "file": "channels/poker.json",
@@ -398,8 +398,8 @@
       "file": "channels/shinchan.json",
       "slots": 73,
       "programs": 55,
-      "live_vod_keys": 61,
-      "unique_kids": 89
+      "live_vod_keys": 62,
+      "unique_kids": 90
     },
     "shogi": {
       "file": "channels/shogi.json",
@@ -417,7 +417,7 @@
     },
     "special-plus-2": {
       "file": "channels/special-plus-2.json",
-      "slots": 10,
+      "slots": 11,
       "programs": 30,
       "live_vod_keys": 21,
       "unique_kids": 39
@@ -986,6 +986,7 @@
     "9QBhJLAqr1uNfq": "abema-anime-3",
     "9QBhJdfiKkLH3d": "abema-anime-3",
     "9QBhJePmdvYioh": "abema-anime-3",
+    "AFJezhsRDLQiXh": "abema-anime-3",
     "AMzF9fUKg32UGf": "abema-anime-3",
     "B9Bpbi4FnYp5Jo": "abema-anime-3",
     "8conPc9K8YLKWX": "abema-news",
@@ -993,6 +994,7 @@
     "91MzD2Ud4nxyFm": "abema-news",
     "91MzDeL5dLmvx7": "abema-news",
     "91MzEEgXTTBFxb": "abema-news",
+    "91MzEFFsSi1tU7": "abema-news",
     "91MzEFXGCYE4zK": "abema-news",
     "91MzEZHUGAUbUs": "abema-news",
     "91MzFT4vyHixK9": "abema-news",
@@ -1858,6 +1860,7 @@
     "8xEPLfiS1JwHLs": "asia-drama-4",
     "8xEPLyJGy9Yca3": "asia-drama-4",
     "8xEPMGt7vz9woD": "asia-drama-4",
+    "8xEPMaTxtpmH2P": "asia-drama-4",
     "8xEPzsEoJuh3xb": "asia-drama-4",
     "8xEQ1ApeGkJPBm": "asia-drama-4",
     "8xEQ1UQVEauiQw": "asia-drama-4",
@@ -4650,6 +4653,7 @@
     "FJXJvFbHoauwGK": "special-plus",
     "9QBhGpwXaizyxK": "special-plus-2",
     "9xmej9K7uFwKhR": "special-plus-2",
+    "9xmej9z3uquris": "special-plus-2",
     "9xmejknE9Kh3CT": "special-plus-2",
     "9xmemb1gyh4iaB": "special-plus-2",
     "AkdciLk7zzwouZ": "special-plus-2",
