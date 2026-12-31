@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T15:12:23.313582+00:00",
+  "updated_at_utc": "2026-12-31T15:22:19.754016+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4282,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13762,
+    "unique_kids": 13771,
     "conflicts": 0
   },
   "channels": {
@@ -34,8 +34,8 @@
       "file": "channels/abema-anime.json",
       "slots": 135,
       "programs": 286,
-      "live_vod_keys": 83,
-      "unique_kids": 477
+      "live_vod_keys": 84,
+      "unique_kids": 478
     },
     "abema-anime-2": {
       "file": "channels/abema-anime-2.json",
@@ -76,8 +76,8 @@
       "file": "channels/anime-live2.json",
       "slots": 45,
       "programs": 266,
-      "live_vod_keys": 86,
-      "unique_kids": 507
+      "live_vod_keys": 89,
+      "unique_kids": 510
     },
     "anime-live3": {
       "file": "channels/anime-live3.json",
@@ -132,8 +132,8 @@
       "file": "channels/asia-loveromance.json",
       "slots": 119,
       "programs": 192,
-      "live_vod_keys": 42,
-      "unique_kids": 343
+      "live_vod_keys": 43,
+      "unique_kids": 344
     },
     "atashinchi": {
       "file": "channels/atashinchi.json",
@@ -265,8 +265,8 @@
       "file": "channels/isekai-anime-2.json",
       "slots": 45,
       "programs": 217,
-      "live_vod_keys": 70,
-      "unique_kids": 397
+      "live_vod_keys": 73,
+      "unique_kids": 400
     },
     "isekai-anime-3": {
       "file": "channels/isekai-anime-3.json",
@@ -307,8 +307,8 @@
       "file": "channels/lovecomedy-anime.json",
       "slots": 56,
       "programs": 152,
-      "live_vod_keys": 86,
-      "unique_kids": 312
+      "live_vod_keys": 87,
+      "unique_kids": 313
     },
     "mahjong": {
       "file": "channels/mahjong.json",
@@ -349,7 +349,7 @@
       "file": "channels/njpw.json",
       "slots": 2,
       "programs": 199,
-      "live_vod_keys": 77,
+      "live_vod_keys": 78,
       "unique_kids": 238
     },
     "noah": {
@@ -398,7 +398,7 @@
       "file": "channels/shinchan.json",
       "slots": 73,
       "programs": 55,
-      "live_vod_keys": 58,
+      "live_vod_keys": 61,
       "unique_kids": 89
     },
     "shogi": {
@@ -412,7 +412,7 @@
       "file": "channels/special-plus.json",
       "slots": 56,
       "programs": 101,
-      "live_vod_keys": 35,
+      "live_vod_keys": 38,
       "unique_kids": 128
     },
     "special-plus-2": {
@@ -440,7 +440,7 @@
       "file": "channels/world-sports.json",
       "slots": 4,
       "programs": 59,
-      "live_vod_keys": 21,
+      "live_vod_keys": 22,
       "unique_kids": 70
     }
   },
