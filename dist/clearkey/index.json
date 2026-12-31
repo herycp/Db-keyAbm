@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T05:12:30.185281+00:00",
+  "updated_at_utc": "2026-12-31T05:22:27.252972+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4108,
   "total_programs_indexed": 6827,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13432,
+    "unique_kids": 13469,
     "conflicts": 0
   },
   "channels": {
@@ -279,8 +279,8 @@
       "file": "channels/isekai-anime-4.json",
       "slots": 17,
       "programs": 85,
-      "live_vod_keys": 29,
-      "unique_kids": 181
+      "live_vod_keys": 41,
+      "unique_kids": 193
     },
     "k-world": {
       "file": "channels/k-world.json",
@@ -300,8 +300,8 @@
       "file": "channels/late-night-anime.json",
       "slots": 52,
       "programs": 176,
-      "live_vod_keys": 120,
-      "unique_kids": 362
+      "live_vod_keys": 144,
+      "unique_kids": 386
     },
     "lovecomedy-anime": {
       "file": "channels/lovecomedy-anime.json",
@@ -398,8 +398,8 @@
       "file": "channels/shinchan.json",
       "slots": 69,
       "programs": 32,
-      "live_vod_keys": 75,
-      "unique_kids": 98
+      "live_vod_keys": 76,
+      "unique_kids": 99
     },
     "shogi": {
       "file": "channels/shogi.json",
