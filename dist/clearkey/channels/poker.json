@@ -1,9 +1,9 @@
 {
   "channel_id": "poker",
-  "updated_at_utc": "2026-12-31T23:42:25.752527+00:00",
+  "updated_at_utc": "2026-12-31T23:52:20.180577+00:00",
   "total_slots": 86,
   "total_programs": 48,
-  "total_live_vod_keys": 35,
+  "total_live_vod_keys": 36,
   "total_unique_kids": 73,
   "slots": {
     "8conLsit9tLSTq": {
@@ -1534,6 +1534,11 @@
       "kty": "oct"
     },
     {
+      "kid": "SjRqGwMkRLawXxDj7bIKWg",
+      "k": "s249NZ6PSZCkfWvPvhKS4Q",
+      "kty": "oct"
+    },
+    {
       "kid": "TNWA5SDVSn-tubKvEblg0A",
       "k": "wT9rjb8ySiW-0UqDCB12WQ",
       "kty": "oct"
@@ -1662,6 +1667,7 @@
     "ImMgnI-AQGy9ZQpyh01czQ": "y3ltz1-OT1CeUAQxhAHwcw",
     "MafZ208BTSSTEjgfdxg4yQ": "3IZUs26vSlalxFH9B9il5w",
     "RMbdyJ8QS9q9ct3TGyrBfQ": "NqItlgqvRWSWI5QO3UBUpw",
+    "SjRqGwMkRLawXxDj7bIKWg": "s249NZ6PSZCkfWvPvhKS4Q",
     "TNWA5SDVSn-tubKvEblg0A": "wT9rjb8ySiW-0UqDCB12WQ",
     "WAlhz_t_QkaY0d3nyvBh_w": "_U33zlEoQ72t-23_rUWgPg",
     "WZ5stva3SgeX5iPQvEKUsA": "ir_bFuzIRcK3wq5r8ngWFQ",
@@ -1721,7 +1727,6 @@
     "q1r65sX0SeivRSyM8icDjQ": "FJMc249wQm21B_Mb8z2plQ",
     "2iw8O1qKRpuQ1hV8zQcqUg": "otNNsXPuQAiVLgMeAcy8UA",
     "6p49-TDiSh-zQhtQN8lciA": "RRdJOJrLRwqxAk5eTr53gQ",
-    "SjRqGwMkRLawXxDj7bIKWg": "s249NZ6PSZCkfWvPvhKS4Q",
     "IAWNoHqMStSb7MxRzs8LqQ": "K_-4c-JTR6aOfXlmnc9ykA"
   }
 }
