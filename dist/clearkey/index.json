@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T06:02:27.245009+00:00",
+  "updated_at_utc": "2026-12-31T06:12:24.426522+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4133,
   "total_programs_indexed": 6827,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13494,
+    "unique_kids": 13496,
     "conflicts": 0
   },
   "channels": {
@@ -188,8 +188,8 @@
       "file": "channels/doraemon.json",
       "slots": 16,
       "programs": 1,
-      "live_vod_keys": 40,
-      "unique_kids": 41
+      "live_vod_keys": 41,
+      "unique_kids": 42
     },
     "drama": {
       "file": "channels/drama.json",
@@ -398,8 +398,8 @@
       "file": "channels/shinchan.json",
       "slots": 69,
       "programs": 32,
-      "live_vod_keys": 78,
-      "unique_kids": 101
+      "live_vod_keys": 79,
+      "unique_kids": 102
     },
     "shogi": {
       "file": "channels/shogi.json",
