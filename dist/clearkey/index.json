@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T01:32:30.597556+00:00",
+  "updated_at_utc": "2026-12-31T01:42:27.336776+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4067,
   "total_programs_indexed": 6827,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13291,
+    "unique_kids": 13292,
     "conflicts": 0
   },
   "channels": {
@@ -286,15 +286,15 @@
       "file": "channels/k-world.json",
       "slots": 178,
       "programs": 107,
-      "live_vod_keys": 48,
+      "live_vod_keys": 49,
       "unique_kids": 219
     },
     "keirin-auto": {
       "file": "channels/keirin-auto.json",
       "slots": 0,
       "programs": 1,
-      "live_vod_keys": 11,
-      "unique_kids": 16
+      "live_vod_keys": 12,
+      "unique_kids": 17
     },
     "late-night-anime": {
       "file": "channels/late-night-anime.json",
