@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T12:22:20.251573+00:00",
+  "updated_at_utc": "2026-12-31T12:42:25.915555+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4214,
   "total_programs_indexed": 6827,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13664,
+    "unique_kids": 13667,
     "conflicts": 0
   },
   "channels": {
@@ -118,8 +118,8 @@
       "file": "channels/asia-historical.json",
       "slots": 131,
       "programs": 125,
-      "live_vod_keys": 57,
-      "unique_kids": 288
+      "live_vod_keys": 58,
+      "unique_kids": 289
     },
     "asia-love-comedy": {
       "file": "channels/asia-love-comedy.json",
@@ -370,15 +370,15 @@
       "file": "channels/pokemon-1.json",
       "slots": 87,
       "programs": 73,
-      "live_vod_keys": 44,
-      "unique_kids": 176
+      "live_vod_keys": 45,
+      "unique_kids": 177
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
       "slots": 36,
       "programs": 199,
-      "live_vod_keys": 74,
-      "unique_kids": 299
+      "live_vod_keys": 75,
+      "unique_kids": 300
     },
     "poker": {
       "file": "channels/poker.json",
