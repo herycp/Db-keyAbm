@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T01:12:28.860321+00:00",
+  "updated_at_utc": "2026-12-31T01:22:27.186486+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4065,
   "total_programs_indexed": 6827,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13281,
+    "unique_kids": 13291,
     "conflicts": 0
   },
   "channels": {
@@ -13,8 +13,8 @@
       "file": "channels/00s-anime-1.json",
       "slots": 69,
       "programs": 117,
-      "live_vod_keys": 70,
-      "unique_kids": 214
+      "live_vod_keys": 75,
+      "unique_kids": 219
     },
     "80s-anime-1": {
       "file": "channels/80s-anime-1.json",
@@ -104,8 +104,8 @@
       "file": "channels/asia-drama-2.json",
       "slots": 178,
       "programs": 186,
-      "live_vod_keys": 79,
-      "unique_kids": 390
+      "live_vod_keys": 80,
+      "unique_kids": 391
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
@@ -195,8 +195,8 @@
       "file": "channels/drama.json",
       "slots": 149,
       "programs": 66,
-      "live_vod_keys": 30,
-      "unique_kids": 126
+      "live_vod_keys": 32,
+      "unique_kids": 128
     },
     "drama-2": {
       "file": "channels/drama-2.json",
@@ -356,8 +356,8 @@
       "file": "channels/noah.json",
       "slots": 1,
       "programs": 69,
-      "live_vod_keys": 21,
-      "unique_kids": 79
+      "live_vod_keys": 22,
+      "unique_kids": 80
     },
     "onepiece": {
       "file": "channels/onepiece.json",
@@ -440,8 +440,8 @@
       "file": "channels/world-sports.json",
       "slots": 4,
       "programs": 53,
-      "live_vod_keys": 25,
-      "unique_kids": 65
+      "live_vod_keys": 26,
+      "unique_kids": 66
     }
   },
   "slot_to_channel": {
