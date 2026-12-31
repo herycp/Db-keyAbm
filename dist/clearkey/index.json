@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T00:42:24.363620+00:00",
+  "updated_at_utc": "2026-12-31T00:52:22.720374+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4054,
   "total_programs_indexed": 6827,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13241,
+    "unique_kids": 13280,
     "conflicts": 0
   },
   "channels": {
@@ -90,8 +90,8 @@
       "file": "channels/anime-special-2.json",
       "slots": 39,
       "programs": 161,
-      "live_vod_keys": 63,
-      "unique_kids": 353
+      "live_vod_keys": 76,
+      "unique_kids": 366
     },
     "asia-drama": {
       "file": "channels/asia-drama.json",
@@ -139,7 +139,7 @@
       "file": "channels/atashinchi.json",
       "slots": 57,
       "programs": 273,
-      "live_vod_keys": 165,
+      "live_vod_keys": 171,
       "unique_kids": 699
     },
     "boatrace": {
@@ -202,15 +202,15 @@
       "file": "channels/drama-2.json",
       "slots": 186,
       "programs": 37,
-      "live_vod_keys": 19,
-      "unique_kids": 80
+      "live_vod_keys": 20,
+      "unique_kids": 81
     },
     "drama-4": {
       "file": "channels/drama-4.json",
       "slots": 143,
       "programs": 37,
-      "live_vod_keys": 21,
-      "unique_kids": 58
+      "live_vod_keys": 22,
+      "unique_kids": 59
     },
     "family-anime-1": {
       "file": "channels/family-anime-1.json",
@@ -426,8 +426,8 @@
       "file": "channels/special-plus-7.json",
       "slots": 37,
       "programs": 139,
-      "live_vod_keys": 71,
-      "unique_kids": 328
+      "live_vod_keys": 95,
+      "unique_kids": 352
     },
     "tenipuri": {
       "file": "channels/tenipuri.json",
