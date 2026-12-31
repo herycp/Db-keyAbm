@@ -1,7 +1,7 @@
 {
   "channel_id": "rizin",
-  "updated_at_utc": "2026-12-31T05:22:27.252972+00:00",
-  "total_slots": 5,
+  "updated_at_utc": "2026-12-31T05:32:34.503812+00:00",
+  "total_slots": 6,
   "total_programs": 1,
   "total_live_vod_keys": 24,
   "total_unique_kids": 30,
@@ -52,6 +52,16 @@
         {
           "kid": "E7-Nw0eTSIyQaezYXFyN8Q",
           "k": "5655-1TPRRWSR7jKH3Y6ww",
+          "kty": "oct"
+        }
+      ]
+    },
+    "EoYHLHtdWgkgHV": {
+      "slot_id": "EoYHLHtdWgkgHV",
+      "keys": [
+        {
+          "kid": "-Mps_-jFRi27cUNjENjCOA",
+          "k": "AwSD1u71SDawQbfF5YkF2A",
           "kty": "oct"
         }
       ]
