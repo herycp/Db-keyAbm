@@ -1,8 +1,8 @@
 {
   "channel_id": "noah",
-  "updated_at_utc": "2026-12-31T14:02:28.891469+00:00",
+  "updated_at_utc": "2026-12-31T14:12:33.173955+00:00",
   "total_slots": 2,
-  "total_programs": 69,
+  "total_programs": 71,
   "total_live_vod_keys": 23,
   "total_unique_kids": 81,
   "slots": {
@@ -511,7 +511,7 @@
           "kty": "oct"
         }
       ],
-      "last_slot_end": 1798225500
+      "last_slot_end": 1798596420
     },
     "wu_pd18z_s202611_p104": {
       "program_id": "wu_pd18z_s202611_p104",
@@ -831,6 +831,28 @@
         }
       ],
       "last_slot_end": 1798510620
+    },
+    "517-16_s10_p5": {
+      "program_id": "517-16_s10_p5",
+      "keys": [
+        {
+          "kid": "gzwgG5MlQBqzuY_YnDwHqQ",
+          "k": "L24Br577SjuJJcyNnKk6xw",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798578120
+    },
+    "517-16_s10_p6": {
+      "program_id": "517-16_s10_p6",
+      "keys": [
+        {
+          "kid": "u2AEFNazRzu2V1iYW8KNmw",
+          "k": "qFI87DF8Q6uJc3p3OGkgdw",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798578120
     }
   },
   "live_vod_keys": [
