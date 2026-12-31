@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T20:42:23.983125+00:00",
+  "updated_at_utc": "2026-12-31T20:52:23.226590+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4351,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 14049,
+    "unique_kids": 14051,
     "conflicts": 0
   },
   "channels": {
@@ -314,8 +314,8 @@
       "file": "channels/mahjong.json",
       "slots": 5,
       "programs": 133,
-      "live_vod_keys": 39,
-      "unique_kids": 168
+      "live_vod_keys": 41,
+      "unique_kids": 170
     },
     "mahjong-2": {
       "file": "channels/mahjong-2.json",
