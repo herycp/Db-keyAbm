@@ -1,10 +1,10 @@
 {
   "channel_id": "asia-drama-4",
-  "updated_at_utc": "2026-12-31T08:52:28.024696+00:00",
-  "total_slots": 136,
+  "updated_at_utc": "2026-12-31T09:02:29.394046+00:00",
+  "total_slots": 137,
   "total_programs": 130,
-  "total_live_vod_keys": 60,
-  "total_unique_kids": 296,
+  "total_live_vod_keys": 62,
+  "total_unique_kids": 298,
   "slots": {
     "8frxyqCPdeCYAK": {
       "slot_id": "8frxyqCPdeCYAK",
@@ -832,6 +832,21 @@
         {
           "kid": "u9xUKYfxR_aQq5lgIsV-Sw",
           "k": "DERVbtYFRp6m-_0M0eIt1w",
+          "kty": "oct"
+        }
+      ]
+    },
+    "8xERMgxHcp5F1R": {
+      "slot_id": "8xERMgxHcp5F1R",
+      "keys": [
+        {
+          "kid": "F3uSJvilRBmhdeeFIHo5-w",
+          "k": "-m_1U0l_SAWGhlbAHDfzMw",
+          "kty": "oct"
+        },
+        {
+          "kid": "IYXN16DMRkKNS1024ttaSQ",
+          "k": "ONKnmjheTH20XrRoLssWSg",
           "kty": "oct"
         }
       ]
@@ -3706,6 +3721,11 @@
       "kty": "oct"
     },
     {
+      "kid": "30F7gJymRi6GJEX_d7v6yw",
+      "k": "wLoWEo32RpSEkNDZ60XVSg",
+      "kty": "oct"
+    },
+    {
       "kid": "4POlLBhfT4qsd6gG9CCZvA",
       "k": "w4-lLVkLTxec1RYeebULfg",
       "kty": "oct"
@@ -3989,12 +4009,18 @@
       "kid": "wfBXp2efQuG8GjkU-IOb6w",
       "k": "4diDxyQNRLyd4scd2KGGcw",
       "kty": "oct"
+    },
+    {
+      "kid": "y1AOv7ZWQTSG5lWwuoI6_Q",
+      "k": "HLk4piBDTgmZftarnoqYtg",
+      "kty": "oct"
     }
   ],
   "kid_index": {
     "-5keJJHiQfCFMr_RDer6hg": "VmoM4gbNSO2dnK7x8CkZjw",
     "1Q6w03PoQZOactSRd2ZTZQ": "L9a1VXHqR2qs8VptV6JZzg",
     "2NIBaLXTSoudH26giE3JDg": "DKx2VG-oRGSptw85xEv1bA",
+    "30F7gJymRi6GJEX_d7v6yw": "wLoWEo32RpSEkNDZ60XVSg",
     "4POlLBhfT4qsd6gG9CCZvA": "w4-lLVkLTxec1RYeebULfg",
     "4jlNIEqhTMKmTJyAvOwRzA": "MO0QguzqRNixxM9Ssn_QXQ",
     "53wS6IhOTDmfgMMpZyfKwg": "A0kxtWTNSxqWZugq3vQJaw",
@@ -4052,6 +4078,7 @@
     "v7stqj7oS1KV9K7pUvsiFA": "o0qI365STGqL008XJdIdeQ",
     "w9LVMdfYQ6SH8-KFgb7AOQ": "BjEzWvArR8mDSYw2psHa_A",
     "wfBXp2efQuG8GjkU-IOb6w": "4diDxyQNRLyd4scd2KGGcw",
+    "y1AOv7ZWQTSG5lWwuoI6_Q": "HLk4piBDTgmZftarnoqYtg",
     "6ajgypTYSzSQ0qNTbj9XYQ": "HNe2gFGwQEq-QgGrRmQ6xQ",
     "fajnJ9L5S0C6Ywwec5U0jg": "mQVZENCWTR2_rrX1KojTFw",
     "ozE4TaczTzCQw7R4k6I1zw": "dVm5cX36Sf-3Qgng96Zg4g",
