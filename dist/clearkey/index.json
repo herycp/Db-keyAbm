@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T17:42:25.652601+00:00",
+  "updated_at_utc": "2026-12-31T17:52:23.299451+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4311,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13841,
+    "unique_kids": 13851,
     "conflicts": 0
   },
   "channels": {
@@ -34,8 +34,8 @@
       "file": "channels/abema-anime.json",
       "slots": 136,
       "programs": 286,
-      "live_vod_keys": 85,
-      "unique_kids": 479
+      "live_vod_keys": 89,
+      "unique_kids": 483
     },
     "abema-anime-2": {
       "file": "channels/abema-anime-2.json",
@@ -118,8 +118,8 @@
       "file": "channels/asia-historical.json",
       "slots": 133,
       "programs": 143,
-      "live_vod_keys": 42,
-      "unique_kids": 292
+      "live_vod_keys": 45,
+      "unique_kids": 295
     },
     "asia-love-comedy": {
       "file": "channels/asia-love-comedy.json",
@@ -132,8 +132,8 @@
       "file": "channels/asia-loveromance.json",
       "slots": 121,
       "programs": 192,
-      "live_vod_keys": 44,
-      "unique_kids": 345
+      "live_vod_keys": 45,
+      "unique_kids": 346
     },
     "atashinchi": {
       "file": "channels/atashinchi.json",
@@ -314,8 +314,8 @@
       "file": "channels/mahjong.json",
       "slots": 5,
       "programs": 133,
-      "live_vod_keys": 37,
-      "unique_kids": 166
+      "live_vod_keys": 39,
+      "unique_kids": 168
     },
     "mahjong-2": {
       "file": "channels/mahjong-2.json",
