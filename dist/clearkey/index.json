@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T21:52:22.184914+00:00",
+  "updated_at_utc": "2026-12-31T22:02:27.702203+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 4366,
+  "total_slots_indexed": 4370,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 14115,
+    "unique_kids": 14118,
     "conflicts": 0
   },
   "channels": {
@@ -62,8 +62,8 @@
       "file": "channels/abema-special.json",
       "slots": 92,
       "programs": 87,
-      "live_vod_keys": 42,
-      "unique_kids": 164
+      "live_vod_keys": 43,
+      "unique_kids": 165
     },
     "anime-live": {
       "file": "channels/anime-live.json",
@@ -146,8 +146,8 @@
       "file": "channels/boatrace.json",
       "slots": 5,
       "programs": 21,
-      "live_vod_keys": 6,
-      "unique_kids": 31
+      "live_vod_keys": 7,
+      "unique_kids": 32
     },
     "bungosd": {
       "file": "channels/bungosd.json",
@@ -284,7 +284,7 @@
     },
     "k-world": {
       "file": "channels/k-world.json",
-      "slots": 186,
+      "slots": 187,
       "programs": 124,
       "live_vod_keys": 41,
       "unique_kids": 228
@@ -305,7 +305,7 @@
     },
     "lovecomedy-anime": {
       "file": "channels/lovecomedy-anime.json",
-      "slots": 58,
+      "slots": 59,
       "programs": 152,
       "live_vod_keys": 112,
       "unique_kids": 338
@@ -340,7 +340,7 @@
     },
     "news-plus": {
       "file": "channels/news-plus.json",
-      "slots": 343,
+      "slots": 344,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -370,8 +370,8 @@
       "file": "channels/pokemon-1.json",
       "slots": 91,
       "programs": 86,
-      "live_vod_keys": 29,
-      "unique_kids": 177
+      "live_vod_keys": 30,
+      "unique_kids": 178
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
@@ -382,7 +382,7 @@
     },
     "poker": {
       "file": "channels/poker.json",
-      "slots": 84,
+      "slots": 85,
       "programs": 48,
       "live_vod_keys": 34,
       "unique_kids": 73
@@ -3811,6 +3811,7 @@
     "9xmeirVgJVbq91": "k-world",
     "9xmej9m6duApJb": "k-world",
     "9xmejAHoksWDwD": "k-world",
+    "9xmejT7JcfG9Td": "k-world",
     "9xmejTEx7iK55h": "k-world",
     "9xmejTLTHHMoiX": "k-world",
     "9xmejTdGBNhgzB": "k-world",
@@ -3987,6 +3988,7 @@
     "8frzP6B2LAeVGs": "lovecomedy-anime",
     "8frzPPksJ1FpW3": "lovecomedy-anime",
     "8frzPzvZDgUUxP": "lovecomedy-anime",
+    "8g5WvuPJrG3Aoq": "lovecomedy-anime",
     "9xmejmJiQt3tF9": "lovecomedy-anime",
     "A24rwvbpxDJqpK": "lovecomedy-anime",
     "ArtqsqwU7XmMz7": "lovecomedy-anime",
@@ -4202,6 +4204,7 @@
     "ABqrBVNGqZ1Chd": "news-plus",
     "ABqrBVQ1UTfchM": "news-plus",
     "ABqrBVVVBNX2WB": "news-plus",
+    "ABqrBVYjNCdXnf": "news-plus",
     "ABqrBVcxXXDEZm": "news-plus",
     "ABqrBVjvYKhdXd": "news-plus",
     "ABqrBVoQwdJjWX": "news-plus",
@@ -4564,6 +4567,7 @@
     "8j5kLWzFNuz65V": "poker",
     "8v6M4CXvCsEEXR": "poker",
     "8xENdjdVkaLiL7": "poker",
+    "8xENhyYPSMjaXZ": "poker",
     "9B9iFDdVX1Gs4s": "poker",
     "9B9iFDxQ2gx6Zd": "poker",
     "9B9iFEJM8N33FD": "poker",
