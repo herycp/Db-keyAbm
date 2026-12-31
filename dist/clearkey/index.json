@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T15:42:33.040901+00:00",
+  "updated_at_utc": "2026-12-31T15:52:23.562455+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4286,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13782,
+    "unique_kids": 13800,
     "conflicts": 0
   },
   "channels": {
@@ -76,8 +76,8 @@
       "file": "channels/anime-live2.json",
       "slots": 45,
       "programs": 266,
-      "live_vod_keys": 95,
-      "unique_kids": 516
+      "live_vod_keys": 98,
+      "unique_kids": 519
     },
     "anime-live3": {
       "file": "channels/anime-live3.json",
@@ -97,14 +97,14 @@
       "file": "channels/asia-drama.json",
       "slots": 190,
       "programs": 184,
-      "live_vod_keys": 53,
+      "live_vod_keys": 55,
       "unique_kids": 328
     },
     "asia-drama-2": {
       "file": "channels/asia-drama-2.json",
       "slots": 188,
       "programs": 215,
-      "live_vod_keys": 64,
+      "live_vod_keys": 66,
       "unique_kids": 405
     },
     "asia-drama-4": {
@@ -160,8 +160,8 @@
       "file": "channels/chibimaruko.json",
       "slots": 47,
       "programs": 104,
-      "live_vod_keys": 35,
-      "unique_kids": 240
+      "live_vod_keys": 41,
+      "unique_kids": 246
     },
     "chinese-drama": {
       "file": "channels/chinese-drama.json",
@@ -174,8 +174,8 @@
       "file": "channels/conan.json",
       "slots": 62,
       "programs": 78,
-      "live_vod_keys": 31,
-      "unique_kids": 164
+      "live_vod_keys": 35,
+      "unique_kids": 168
     },
     "dailylife-anime": {
       "file": "channels/dailylife-anime.json",
@@ -244,8 +244,8 @@
       "file": "channels/fishing.json",
       "slots": 0,
       "programs": 68,
-      "live_vod_keys": 33,
-      "unique_kids": 78
+      "live_vod_keys": 35,
+      "unique_kids": 79
     },
     "hiphop": {
       "file": "channels/hiphop.json",
@@ -307,8 +307,8 @@
       "file": "channels/lovecomedy-anime.json",
       "slots": 56,
       "programs": 152,
-      "live_vod_keys": 87,
-      "unique_kids": 313
+      "live_vod_keys": 91,
+      "unique_kids": 317
     },
     "mahjong": {
       "file": "channels/mahjong.json",
@@ -398,7 +398,7 @@
       "file": "channels/shinchan.json",
       "slots": 73,
       "programs": 55,
-      "live_vod_keys": 62,
+      "live_vod_keys": 64,
       "unique_kids": 90
     },
     "shogi": {
@@ -440,7 +440,7 @@
       "file": "channels/world-sports.json",
       "slots": 4,
       "programs": 59,
-      "live_vod_keys": 22,
+      "live_vod_keys": 24,
       "unique_kids": 70
     }
   },
