@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T16:42:23.851763+00:00",
+  "updated_at_utc": "2026-12-31T16:52:45.236003+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4302,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13824,
+    "unique_kids": 13831,
     "conflicts": 0
   },
   "channels": {
@@ -62,8 +62,8 @@
       "file": "channels/abema-special.json",
       "slots": 92,
       "programs": 87,
-      "live_vod_keys": 38,
-      "unique_kids": 160
+      "live_vod_keys": 42,
+      "unique_kids": 164
     },
     "anime-live": {
       "file": "channels/anime-live.json",
@@ -237,15 +237,15 @@
       "file": "channels/fighting-sports.json",
       "slots": 4,
       "programs": 42,
-      "live_vod_keys": 15,
-      "unique_kids": 52
+      "live_vod_keys": 18,
+      "unique_kids": 53
     },
     "fishing": {
       "file": "channels/fishing.json",
       "slots": 0,
       "programs": 68,
-      "live_vod_keys": 35,
-      "unique_kids": 79
+      "live_vod_keys": 40,
+      "unique_kids": 80
     },
     "hiphop": {
       "file": "channels/hiphop.json",
@@ -272,7 +272,7 @@
       "file": "channels/isekai-anime-3.json",
       "slots": 55,
       "programs": 196,
-      "live_vod_keys": 60,
+      "live_vod_keys": 73,
       "unique_kids": 315
     },
     "isekai-anime-4": {
@@ -286,7 +286,7 @@
       "file": "channels/k-world.json",
       "slots": 184,
       "programs": 124,
-      "live_vod_keys": 37,
+      "live_vod_keys": 38,
       "unique_kids": 225
     },
     "keirin-auto": {
@@ -300,8 +300,8 @@
       "file": "channels/late-night-anime.json",
       "slots": 53,
       "programs": 214,
-      "live_vod_keys": 102,
-      "unique_kids": 386
+      "live_vod_keys": 107,
+      "unique_kids": 391
     },
     "lovecomedy-anime": {
       "file": "channels/lovecomedy-anime.json",
@@ -412,8 +412,8 @@
       "file": "channels/special-plus.json",
       "slots": 56,
       "programs": 101,
-      "live_vod_keys": 38,
-      "unique_kids": 128
+      "live_vod_keys": 40,
+      "unique_kids": 129
     },
     "special-plus-2": {
       "file": "channels/special-plus-2.json",
@@ -440,7 +440,7 @@
       "file": "channels/world-sports.json",
       "slots": 4,
       "programs": 59,
-      "live_vod_keys": 24,
+      "live_vod_keys": 26,
       "unique_kids": 70
     }
   },
