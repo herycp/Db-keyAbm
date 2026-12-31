@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T21:02:23.856082+00:00",
+  "updated_at_utc": "2026-12-31T21:12:25.302216+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4363,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 14051,
+    "unique_kids": 14072,
     "conflicts": 0
   },
   "channels": {
@@ -69,8 +69,8 @@
       "file": "channels/anime-live.json",
       "slots": 115,
       "programs": 316,
-      "live_vod_keys": 92,
-      "unique_kids": 713
+      "live_vod_keys": 112,
+      "unique_kids": 733
     },
     "anime-live2": {
       "file": "channels/anime-live2.json",
@@ -146,8 +146,8 @@
       "file": "channels/boatrace.json",
       "slots": 5,
       "programs": 21,
-      "live_vod_keys": 5,
-      "unique_kids": 30
+      "live_vod_keys": 6,
+      "unique_kids": 31
     },
     "bungosd": {
       "file": "channels/bungosd.json",
