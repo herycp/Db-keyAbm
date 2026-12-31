@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T19:02:25.087716+00:00",
+  "updated_at_utc": "2026-12-31T19:12:52.991672+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4342,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13948,
+    "unique_kids": 13984,
     "conflicts": 0
   },
   "channels": {
@@ -27,8 +27,8 @@
       "file": "channels/90s-anime-1.json",
       "slots": 147,
       "programs": 133,
-      "live_vod_keys": 94,
-      "unique_kids": 285
+      "live_vod_keys": 119,
+      "unique_kids": 310
     },
     "abema-anime": {
       "file": "channels/abema-anime.json",
@@ -139,15 +139,15 @@
       "file": "channels/atashinchi.json",
       "slots": 66,
       "programs": 325,
-      "live_vod_keys": 164,
+      "live_vod_keys": 167,
       "unique_kids": 700
     },
     "boatrace": {
       "file": "channels/boatrace.json",
       "slots": 5,
       "programs": 21,
-      "live_vod_keys": 3,
-      "unique_kids": 28
+      "live_vod_keys": 4,
+      "unique_kids": 29
     },
     "bungosd": {
       "file": "channels/bungosd.json",
@@ -181,8 +181,8 @@
       "file": "channels/dailylife-anime.json",
       "slots": 52,
       "programs": 195,
-      "live_vod_keys": 105,
-      "unique_kids": 397
+      "live_vod_keys": 112,
+      "unique_kids": 404
     },
     "doraemon": {
       "file": "channels/doraemon.json",
@@ -195,8 +195,8 @@
       "file": "channels/drama.json",
       "slots": 161,
       "programs": 76,
-      "live_vod_keys": 26,
-      "unique_kids": 132
+      "live_vod_keys": 27,
+      "unique_kids": 133
     },
     "drama-2": {
       "file": "channels/drama-2.json",
@@ -398,8 +398,8 @@
       "file": "channels/shinchan.json",
       "slots": 73,
       "programs": 55,
-      "live_vod_keys": 70,
-      "unique_kids": 96
+      "live_vod_keys": 72,
+      "unique_kids": 98
     },
     "shogi": {
       "file": "channels/shogi.json",
