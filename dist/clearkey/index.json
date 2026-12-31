@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T16:12:31.973451+00:00",
+  "updated_at_utc": "2026-12-31T16:22:21.880927+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4297,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13815,
+    "unique_kids": 13820,
     "conflicts": 0
   },
   "channels": {
@@ -76,8 +76,8 @@
       "file": "channels/anime-live2.json",
       "slots": 45,
       "programs": 266,
-      "live_vod_keys": 104,
-      "unique_kids": 525
+      "live_vod_keys": 105,
+      "unique_kids": 526
     },
     "anime-live3": {
       "file": "channels/anime-live3.json",
@@ -174,8 +174,8 @@
       "file": "channels/conan.json",
       "slots": 62,
       "programs": 78,
-      "live_vod_keys": 43,
-      "unique_kids": 176
+      "live_vod_keys": 46,
+      "unique_kids": 179
     },
     "dailylife-anime": {
       "file": "channels/dailylife-anime.json",
@@ -286,8 +286,8 @@
       "file": "channels/k-world.json",
       "slots": 184,
       "programs": 124,
-      "live_vod_keys": 36,
-      "unique_kids": 224
+      "live_vod_keys": 37,
+      "unique_kids": 225
     },
     "keirin-auto": {
       "file": "channels/keirin-auto.json",
