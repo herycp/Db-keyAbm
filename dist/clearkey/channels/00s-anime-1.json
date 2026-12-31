@@ -1,7 +1,7 @@
 {
   "channel_id": "00s-anime-1",
-  "updated_at_utc": "2026-12-31T22:02:27.702203+00:00",
-  "total_slots": 75,
+  "updated_at_utc": "2026-12-31T22:12:30.892588+00:00",
+  "total_slots": 76,
   "total_programs": 141,
   "total_live_vod_keys": 71,
   "total_unique_kids": 239,
@@ -617,6 +617,41 @@
         {
           "kid": "t_7FhJDKQL-r6qALZdc73A",
           "k": "_IU0H4qKTbiKObP-aDSh_Q",
+          "kty": "oct"
+        }
+      ]
+    },
+    "8coo3CZZ5rfFef": {
+      "slot_id": "8coo3CZZ5rfFef",
+      "keys": [
+        {
+          "kid": "3jXRAeyDQkSNSSzqyLdg0Q",
+          "k": "t3cFEcbnQj6xMxUd8L63xg",
+          "kty": "oct"
+        },
+        {
+          "kid": "HcEyrSYqTZ2adAI4Wl9h-Q",
+          "k": "N0o4tkvVRvinEXjytPstSQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "hsJLo3_OQ5ami6J_5H0dWw",
+          "k": "0avlBoITRAKXyFeMWd-psA",
+          "kty": "oct"
+        },
+        {
+          "kid": "lFgUkGPsRBamTg0WSXVJUQ",
+          "k": "-_To-0NeQH-Q-Ad739Q_Sg",
+          "kty": "oct"
+        },
+        {
+          "kid": "oUFaZBRmQT-hmBF4ls2MYA",
+          "k": "wgRzJ38MSmeG0k79jeGSJw",
+          "kty": "oct"
+        },
+        {
+          "kid": "wlPzdS9gQfmudXyqY0yRNw",
+          "k": "PbG4ZGCFQJSQCKRYCxMNBw",
           "kty": "oct"
         }
       ]
