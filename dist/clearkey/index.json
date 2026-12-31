@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T10:12:45.981399+00:00",
+  "updated_at_utc": "2026-12-31T10:22:26.424751+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4197,
   "total_programs_indexed": 6827,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13621,
+    "unique_kids": 13633,
     "conflicts": 0
   },
   "channels": {
@@ -62,8 +62,8 @@
       "file": "channels/abema-special.json",
       "slots": 87,
       "programs": 79,
-      "live_vod_keys": 54,
-      "unique_kids": 161
+      "live_vod_keys": 55,
+      "unique_kids": 162
     },
     "anime-live": {
       "file": "channels/anime-live.json",
@@ -251,8 +251,8 @@
       "file": "channels/hiphop.json",
       "slots": 4,
       "programs": 211,
-      "live_vod_keys": 98,
-      "unique_kids": 277
+      "live_vod_keys": 109,
+      "unique_kids": 288
     },
     "isekai-anime": {
       "file": "channels/isekai-anime.json",
