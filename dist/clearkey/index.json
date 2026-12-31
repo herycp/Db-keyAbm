@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T07:12:24.284303+00:00",
+  "updated_at_utc": "2026-12-31T07:22:25.930474+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4152,
   "total_programs_indexed": 6827,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 13536,
+    "unique_kids": 13538,
     "conflicts": 0
   },
   "channels": {
@@ -34,8 +34,8 @@
       "file": "channels/abema-anime.json",
       "slots": 133,
       "programs": 259,
-      "live_vod_keys": 110,
-      "unique_kids": 463
+      "live_vod_keys": 121,
+      "unique_kids": 474
     },
     "abema-anime-2": {
       "file": "channels/abema-anime-2.json",
@@ -195,8 +195,8 @@
       "file": "channels/drama.json",
       "slots": 154,
       "programs": 66,
-      "live_vod_keys": 33,
-      "unique_kids": 129
+      "live_vod_keys": 34,
+      "unique_kids": 130
     },
     "drama-2": {
       "file": "channels/drama-2.json",
@@ -237,8 +237,8 @@
       "file": "channels/fighting-sports.json",
       "slots": 4,
       "programs": 39,
-      "live_vod_keys": 19,
-      "unique_kids": 50
+      "live_vod_keys": 20,
+      "unique_kids": 51
     },
     "fishing": {
       "file": "channels/fishing.json",
