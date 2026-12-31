@@ -1,7 +1,7 @@
 {
   "channel_id": "news-plus",
-  "updated_at_utc": "2026-12-31T02:52:29.912209+00:00",
-  "total_slots": 324,
+  "updated_at_utc": "2026-12-31T03:02:27.573361+00:00",
+  "total_slots": 325,
   "total_programs": 0,
   "total_live_vod_keys": 1,
   "total_unique_kids": 1,
@@ -2078,6 +2078,16 @@
     },
     "ABqrDKXRS5urK9": {
       "slot_id": "ABqrDKXRS5urK9",
+      "keys": [
+        {
+          "kid": "tLxY8dMZWAaxphsdnDBOvQ",
+          "k": "3lL0KlyeWd-iy_wnpF25Tw",
+          "kty": "oct"
+        }
+      ]
+    },
+    "ABqrDKXgSR6EaB": {
+      "slot_id": "ABqrDKXgSR6EaB",
       "keys": [
         {
           "kid": "tLxY8dMZWAaxphsdnDBOvQ",
