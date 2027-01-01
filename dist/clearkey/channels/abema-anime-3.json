@@ -1,7 +1,7 @@
 {
   "channel_id": "abema-anime-3",
-  "updated_at_utc": "2027-01-01T07:22:20.226000+00:00",
-  "total_slots": 76,
+  "updated_at_utc": "2027-01-01T07:32:20.335117+00:00",
+  "total_slots": 77,
   "total_programs": 359,
   "total_live_vod_keys": 75,
   "total_unique_kids": 545,
@@ -3212,6 +3212,16 @@
         {
           "kid": "kdT15DnQRiiHAmr9drf4IQ",
           "k": "3dy8j-GcR4qGJPIQBJtHnA",
+          "kty": "oct"
+        }
+      ]
+    },
+    "EoYHLtQLS7Re8w": {
+      "slot_id": "EoYHLtQLS7Re8w",
+      "keys": [
+        {
+          "kid": "7Y27kRXvTK6l8Ijf7TvqFw",
+          "k": "qm7067pSR0yR69Oqsi-4KQ",
           "kty": "oct"
         }
       ]
