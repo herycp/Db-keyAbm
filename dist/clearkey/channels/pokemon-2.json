@@ -1,7 +1,7 @@
 {
   "channel_id": "pokemon-2",
-  "updated_at_utc": "2027-01-01T15:52:42.564195+00:00",
-  "total_slots": 48,
+  "updated_at_utc": "2027-01-01T16:02:37.859967+00:00",
+  "total_slots": 49,
   "total_programs": 223,
   "total_live_vod_keys": 38,
   "total_unique_kids": 320,
@@ -1692,6 +1692,41 @@
         {
           "kid": "wnT2PDj0Q06HMWcrKjZhfw",
           "k": "GTN9fgpPSFu1duqY0lXsFA",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9xmehdVtpFgYej": {
+      "slot_id": "9xmehdVtpFgYej",
+      "keys": [
+        {
+          "kid": "EDbceXQcTxaoZf7rxmZJ-g",
+          "k": "l7PNxJo_QJSN6ffXI84-zQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "JX3XY0HmRRS6W99bDzGEsA",
+          "k": "CGTmOCFPTxmUEHfkMrytJA",
+          "kty": "oct"
+        },
+        {
+          "kid": "XnDPyPt3R3WnyVnjYuK2JA",
+          "k": "laPFmATmQIOMnoLKqOMB3Q",
+          "kty": "oct"
+        },
+        {
+          "kid": "etOfoy-JR8q4aJ3pObKLkw",
+          "k": "04iGjOweTQSNEVr2vDDx5w",
+          "kty": "oct"
+        },
+        {
+          "kid": "kYCbEIWAT7mNpNZAnKRTfg",
+          "k": "KZ3tjd9STkCYvYfTvjZcVA",
+          "kty": "oct"
+        },
+        {
+          "kid": "yeyxE1pWRBaxTczU0nX24g",
+          "k": "mvxmRb97RUGFGZUC05pKNw",
           "kty": "oct"
         }
       ]
