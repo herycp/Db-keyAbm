@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T04:12:20.306108+00:00",
+  "updated_at_utc": "2027-01-01T04:22:23.937145+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4465,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 14380,
+    "unique_kids": 14405,
     "conflicts": 0
   },
   "channels": {
@@ -300,15 +300,15 @@
       "file": "channels/late-night-anime.json",
       "slots": 55,
       "programs": 214,
-      "live_vod_keys": 114,
-      "unique_kids": 398
+      "live_vod_keys": 126,
+      "unique_kids": 410
     },
     "lovecomedy-anime": {
       "file": "channels/lovecomedy-anime.json",
       "slots": 59,
       "programs": 152,
-      "live_vod_keys": 112,
-      "unique_kids": 338
+      "live_vod_keys": 124,
+      "unique_kids": 350
     },
     "mahjong": {
       "file": "channels/mahjong.json",
@@ -377,8 +377,8 @@
       "file": "channels/pokemon-2.json",
       "slots": 39,
       "programs": 211,
-      "live_vod_keys": 38,
-      "unique_kids": 308
+      "live_vod_keys": 39,
+      "unique_kids": 309
     },
     "poker": {
       "file": "channels/poker.json",
