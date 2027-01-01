@@ -1,10 +1,10 @@
 {
   "channel_id": "mahjong",
-  "updated_at_utc": "2027-01-01T02:52:22.247844+00:00",
+  "updated_at_utc": "2027-01-01T03:02:23.779443+00:00",
   "total_slots": 5,
   "total_programs": 133,
-  "total_live_vod_keys": 43,
-  "total_unique_kids": 172,
+  "total_live_vod_keys": 44,
+  "total_unique_kids": 173,
   "slots": {
     "91MzD2rtRZVbRh": {
       "slot_id": "91MzD2rtRZVbRh",
@@ -1594,6 +1594,11 @@
   },
   "live_vod_keys": [
     {
+      "kid": "1tAABw53RAaguq2yLwCXfw",
+      "k": "RAmDjw3ETDCczheGByGzvA",
+      "kty": "oct"
+    },
+    {
       "kid": "34QgJkKXQoqOJ4FXJ4HahQ",
       "k": "xpV-WpFyQHuIQ2klbhvabA",
       "kty": "oct"
@@ -1810,6 +1815,7 @@
     }
   ],
   "kid_index": {
+    "1tAABw53RAaguq2yLwCXfw": "RAmDjw3ETDCczheGByGzvA",
     "34QgJkKXQoqOJ4FXJ4HahQ": "xpV-WpFyQHuIQ2klbhvabA",
     "3OOBavI2RqeVTf0jyz_EjA": "y_J8SSZUTcGTBDIj3EW5NA",
     "3wKND7r8RJe7hvsk6FiJlA": "N2gpX3DZQ02mB3KZvmUxeg",

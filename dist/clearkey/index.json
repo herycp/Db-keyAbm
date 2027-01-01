@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T02:52:22.247844+00:00",
+  "updated_at_utc": "2027-01-01T03:02:23.779443+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 4442,
+  "total_slots_indexed": 4445,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 14339,
+    "unique_kids": 14343,
     "conflicts": 0
   },
   "channels": {
@@ -62,8 +62,8 @@
       "file": "channels/abema-special.json",
       "slots": 92,
       "programs": 87,
-      "live_vod_keys": 46,
-      "unique_kids": 168
+      "live_vod_keys": 47,
+      "unique_kids": 169
     },
     "anime-live": {
       "file": "channels/anime-live.json",
@@ -146,8 +146,8 @@
       "file": "channels/boatrace.json",
       "slots": 5,
       "programs": 21,
-      "live_vod_keys": 11,
-      "unique_kids": 36
+      "live_vod_keys": 12,
+      "unique_kids": 37
     },
     "bungosd": {
       "file": "channels/bungosd.json",
@@ -186,7 +186,7 @@
     },
     "doraemon": {
       "file": "channels/doraemon.json",
-      "slots": 22,
+      "slots": 23,
       "programs": 17,
       "live_vod_keys": 42,
       "unique_kids": 55
@@ -284,7 +284,7 @@
     },
     "k-world": {
       "file": "channels/k-world.json",
-      "slots": 189,
+      "slots": 190,
       "programs": 124,
       "live_vod_keys": 46,
       "unique_kids": 232
@@ -314,8 +314,8 @@
       "file": "channels/mahjong.json",
       "slots": 5,
       "programs": 133,
-      "live_vod_keys": 43,
-      "unique_kids": 172
+      "live_vod_keys": 44,
+      "unique_kids": 173
     },
     "mahjong-2": {
       "file": "channels/mahjong-2.json",
@@ -370,12 +370,12 @@
       "file": "channels/pokemon-1.json",
       "slots": 92,
       "programs": 86,
-      "live_vod_keys": 39,
-      "unique_kids": 187
+      "live_vod_keys": 40,
+      "unique_kids": 188
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
-      "slots": 38,
+      "slots": 39,
       "programs": 211,
       "live_vod_keys": 38,
       "unique_kids": 308
@@ -2799,6 +2799,7 @@
     "8g5WuhCs73pFX5": "doraemon",
     "8g5WvJU5nKEjdh": "doraemon",
     "8g5WvbsvAYUebH": "doraemon",
+    "8g5WwDB5SNPX7D": "doraemon",
     "8g5WxigX7rqmLs": "doraemon",
     "9rFfDMCxsh75GT": "doraemon",
     "9rFfFmsD8WF5qq": "doraemon",
@@ -3855,6 +3856,7 @@
     "9xmehwB6384WGX": "k-world",
     "9xmehwW4AJgFTV": "k-world",
     "9xmeiEaaTBBUXy": "k-world",
+    "9xmeiEhWztH6Mu": "k-world",
     "9xmeiEkfzjRQN3": "k-world",
     "9xmeiFKNyYVqfM": "k-world",
     "9xmeiFN14TUhrF": "k-world",
@@ -4545,6 +4547,7 @@
     "9HhvDtcdZk8FHZ": "pokemon-2",
     "9HhvEnpJYreutj": "pokemon-2",
     "9HhvEnumMRFgZM": "pokemon-2",
+    "9HhvF6SbKrZiDu": "pokemon-2",
     "9HhvG1Ag41iPiP": "pokemon-2",
     "9HhvGcFsp3Ay8b": "pokemon-2",
     "9LvhUoctDQpQnB": "pokemon-2",
