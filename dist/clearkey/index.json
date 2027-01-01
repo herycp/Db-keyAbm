@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T06:12:20.233590+00:00",
+  "updated_at_utc": "2027-01-01T06:22:50.375147+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4487,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 14441,
+    "unique_kids": 14444,
     "conflicts": 0
   },
   "channels": {
@@ -118,8 +118,8 @@
       "file": "channels/asia-historical.json",
       "slots": 137,
       "programs": 143,
-      "live_vod_keys": 51,
-      "unique_kids": 301
+      "live_vod_keys": 53,
+      "unique_kids": 303
     },
     "asia-love-comedy": {
       "file": "channels/asia-love-comedy.json",
@@ -398,8 +398,8 @@
       "file": "channels/shinchan.json",
       "slots": 77,
       "programs": 55,
-      "live_vod_keys": 81,
-      "unique_kids": 107
+      "live_vod_keys": 82,
+      "unique_kids": 108
     },
     "shogi": {
       "file": "channels/shogi.json",
