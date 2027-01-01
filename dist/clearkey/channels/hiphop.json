@@ -1,9 +1,9 @@
 {
   "channel_id": "hiphop",
-  "updated_at_utc": "2027-01-01T14:42:22.724347+00:00",
+  "updated_at_utc": "2027-01-01T14:52:24.974243+00:00",
   "total_slots": 4,
   "total_programs": 276,
-  "total_live_vod_keys": 65,
+  "total_live_vod_keys": 64,
   "total_unique_kids": 302,
   "slots": {
     "9BBvkWatYaPRa7": {
@@ -760,6 +760,11 @@
         {
           "kid": "u8YnKpgXTtWr6E387894aA",
           "k": "CzTPBxDuSb2I-LX0J6-XKw",
+          "kty": "oct"
+        },
+        {
+          "kid": "uLUw-QPQQw2mOkw9MxnDEA",
+          "k": "85azeW9lQZO9ostKapA3NQ",
           "kty": "oct"
         },
         {
@@ -3597,11 +3602,6 @@
       "kty": "oct"
     },
     {
-      "kid": "uLUw-QPQQw2mOkw9MxnDEA",
-      "k": "85azeW9lQZO9ostKapA3NQ",
-      "kty": "oct"
-    },
-    {
       "kid": "vjoMSKiyQEyFBQZP9tAloA",
       "k": "nTbaQpNnRgyBbsjRPnzb-Q",
       "kty": "oct"
@@ -3691,7 +3691,6 @@
     "pG1SPEwZQYOrJDT4_3KrYQ": "8YzwIfvMRUG7GQxt_m4Ipw",
     "tPYeo_LyRSqkx_XaWMhEbw": "EK1d5BRCQfOq0HHA6xnMYw",
     "uKcftWO6RRa0dvesD0WCTA": "z8KoHFjYSb6IRJHIcSHknA",
-    "uLUw-QPQQw2mOkw9MxnDEA": "85azeW9lQZO9ostKapA3NQ",
     "vjoMSKiyQEyFBQZP9tAloA": "nTbaQpNnRgyBbsjRPnzb-Q",
     "w7Kdg068TIKp1yHGXO4mkw": "43HSmYh5R-6zp7WAWyB17g",
     "xH-xfypGTdS8uOJtKNWLZw": "MKclh4ORQceKFNh4piFHeQ",
@@ -3774,6 +3773,7 @@
     "tz6wuRMMQ82ZYTKm7UUOGg": "QyvM2j3GS1Kx95dqKUI8uw",
     "u5lYuGFCTs--3-bcKiTRvA": "N1stWjigQ_6DtdFtUAWTjQ",
     "u8YnKpgXTtWr6E387894aA": "CzTPBxDuSb2I-LX0J6-XKw",
+    "uLUw-QPQQw2mOkw9MxnDEA": "85azeW9lQZO9ostKapA3NQ",
     "wBzvZuiVReCvbIiwHu5gJg": "lI0Lik5CSaWJCu1PvbE36g",
     "wUA54VJ0SXyIRdB84k2NRw": "MSobkMRdQRyx7IorUnqMng",
     "wwfzEgGmT_CoqGJ96iJ-VA": "HTGlUDbzQaeml8qpu8nUXQ",
