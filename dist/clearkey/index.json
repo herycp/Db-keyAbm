@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T23:42:23.652801+00:00",
+  "updated_at_utc": "2027-01-01T23:52:24.612828+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4754,
   "total_programs_indexed": 8975,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 15112,
+    "unique_kids": 15153,
     "conflicts": 0
   },
   "channels": {
@@ -13,8 +13,8 @@
       "file": "channels/00s-anime-1.json",
       "slots": 86,
       "programs": 166,
-      "live_vod_keys": 64,
-      "unique_kids": 256
+      "live_vod_keys": 65,
+      "unique_kids": 257
     },
     "80s-anime-1": {
       "file": "channels/80s-anime-1.json",
@@ -48,8 +48,8 @@
       "file": "channels/abema-anime-3.json",
       "slots": 80,
       "programs": 373,
-      "live_vod_keys": 56,
-      "unique_kids": 575
+      "live_vod_keys": 69,
+      "unique_kids": 588
     },
     "abema-news": {
       "file": "channels/abema-news.json",
@@ -258,8 +258,8 @@
       "file": "channels/isekai-anime.json",
       "slots": 60,
       "programs": 232,
-      "live_vod_keys": 71,
-      "unique_kids": 389
+      "live_vod_keys": 91,
+      "unique_kids": 409
     },
     "isekai-anime-2": {
       "file": "channels/isekai-anime-2.json",
@@ -314,8 +314,8 @@
       "file": "channels/mahjong.json",
       "slots": 5,
       "programs": 157,
-      "live_vod_keys": 36,
-      "unique_kids": 179
+      "live_vod_keys": 43,
+      "unique_kids": 186
     },
     "mahjong-2": {
       "file": "channels/mahjong-2.json",
