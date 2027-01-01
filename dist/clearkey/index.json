@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T15:32:27.467649+00:00",
+  "updated_at_utc": "2027-01-01T15:42:21.480012+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4641,
   "total_programs_indexed": 8975,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 14705,
+    "unique_kids": 14706,
     "conflicts": 0
   },
   "channels": {
@@ -41,8 +41,8 @@
       "file": "channels/abema-anime-2.json",
       "slots": 45,
       "programs": 254,
-      "live_vod_keys": 72,
-      "unique_kids": 420
+      "live_vod_keys": 76,
+      "unique_kids": 424
     },
     "abema-anime-3": {
       "file": "channels/abema-anime-3.json",
@@ -167,8 +167,8 @@
       "file": "channels/chinese-drama.json",
       "slots": 159,
       "programs": 222,
-      "live_vod_keys": 53,
-      "unique_kids": 403
+      "live_vod_keys": 54,
+      "unique_kids": 404
     },
     "conan": {
       "file": "channels/conan.json",
@@ -426,8 +426,8 @@
       "file": "channels/special-plus-7.json",
       "slots": 43,
       "programs": 185,
-      "live_vod_keys": 63,
-      "unique_kids": 370
+      "live_vod_keys": 67,
+      "unique_kids": 374
     },
     "tenipuri": {
       "file": "channels/tenipuri.json",
