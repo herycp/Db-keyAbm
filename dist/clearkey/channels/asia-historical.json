@@ -1,7 +1,7 @@
 {
   "channel_id": "asia-historical",
-  "updated_at_utc": "2027-01-01T06:52:32.529578+00:00",
-  "total_slots": 137,
+  "updated_at_utc": "2027-01-01T07:02:19.415032+00:00",
+  "total_slots": 138,
   "total_programs": 143,
   "total_live_vod_keys": 53,
   "total_unique_kids": 303,
@@ -1937,6 +1937,21 @@
         {
           "kid": "Y6V3dMJqRimkilsTmdxqbg",
           "k": "mcOIgxeWTACHD0A0XdcoEg",
+          "kty": "oct"
+        }
+      ]
+    },
+    "A5XfnLb5LJxRmZ": {
+      "slot_id": "A5XfnLb5LJxRmZ",
+      "keys": [
+        {
+          "kid": "J7nsd-j2SM6oW3uG0s2AxA",
+          "k": "wB1NJ8kAQA6Es0bjAvadmw",
+          "kty": "oct"
+        },
+        {
+          "kid": "zQIuyDO0QeqE76vD_kBy3A",
+          "k": "fIiufETOQa-io8ZizVvDWg",
           "kty": "oct"
         }
       ]
