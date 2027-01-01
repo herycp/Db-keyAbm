@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T08:42:24.878980+00:00",
+  "updated_at_utc": "2027-01-01T08:52:20.104045+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4526,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 14501,
+    "unique_kids": 14503,
     "conflicts": 0
   },
   "channels": {
@@ -111,8 +111,8 @@
       "file": "channels/asia-drama-4.json",
       "slots": 147,
       "programs": 155,
-      "live_vod_keys": 60,
-      "unique_kids": 317
+      "live_vod_keys": 62,
+      "unique_kids": 319
     },
     "asia-historical": {
       "file": "channels/asia-historical.json",
@@ -230,7 +230,7 @@
       "file": "channels/family-anime-3.json",
       "slots": 32,
       "programs": 141,
-      "live_vod_keys": 102,
+      "live_vod_keys": 125,
       "unique_kids": 315
     },
     "fighting-sports": {
@@ -384,7 +384,7 @@
       "file": "channels/poker.json",
       "slots": 95,
       "programs": 48,
-      "live_vod_keys": 43,
+      "live_vod_keys": 44,
       "unique_kids": 73
     },
     "rizin": {
