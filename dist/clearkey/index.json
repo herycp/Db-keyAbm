@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T00:42:17.748550+00:00",
+  "updated_at_utc": "2027-01-01T00:52:34.573303+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4411,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 14251,
+    "unique_kids": 14253,
     "conflicts": 0
   },
   "channels": {
@@ -181,8 +181,8 @@
       "file": "channels/dailylife-anime.json",
       "slots": 52,
       "programs": 195,
-      "live_vod_keys": 112,
-      "unique_kids": 404
+      "live_vod_keys": 126,
+      "unique_kids": 418
     },
     "doraemon": {
       "file": "channels/doraemon.json",
@@ -209,8 +209,8 @@
       "file": "channels/drama-4.json",
       "slots": 160,
       "programs": 42,
-      "live_vod_keys": 21,
-      "unique_kids": 65
+      "live_vod_keys": 22,
+      "unique_kids": 66
     },
     "family-anime-1": {
       "file": "channels/family-anime-1.json",
@@ -244,8 +244,8 @@
       "file": "channels/fishing.json",
       "slots": 0,
       "programs": 68,
-      "live_vod_keys": 44,
-      "unique_kids": 84
+      "live_vod_keys": 45,
+      "unique_kids": 85
     },
     "hiphop": {
       "file": "channels/hiphop.json",
@@ -384,7 +384,7 @@
       "file": "channels/poker.json",
       "slots": 87,
       "programs": 48,
-      "live_vod_keys": 36,
+      "live_vod_keys": 37,
       "unique_kids": 73
     },
     "rizin": {
