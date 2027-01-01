@@ -1,9 +1,9 @@
 {
   "channel_id": "lovecomedy-anime",
-  "updated_at_utc": "2027-01-01T14:12:23.973143+00:00",
+  "updated_at_utc": "2027-01-01T14:22:44.528519+00:00",
   "total_slots": 61,
   "total_programs": 202,
-  "total_live_vod_keys": 102,
+  "total_live_vod_keys": 101,
   "total_unique_kids": 363,
   "slots": {
     "8conMBaUHxNC39": {
@@ -4222,6 +4222,11 @@
           "kty": "oct"
         },
         {
+          "kid": "k7N_BeGmRC-7VBRyfFz0uw",
+          "k": "GV0lVk7iRlCzOAYVF79YWg",
+          "kty": "oct"
+        },
+        {
           "kid": "la97eVC2RUe7w60omk-XkA",
           "k": "Nek5lE-lQim69WnYdx-zpw",
           "kty": "oct"
@@ -6598,11 +6603,6 @@
       "kty": "oct"
     },
     {
-      "kid": "k7N_BeGmRC-7VBRyfFz0uw",
-      "k": "GV0lVk7iRlCzOAYVF79YWg",
-      "kty": "oct"
-    },
-    {
       "kid": "kRamsLzHQeyxuVSDcB9urQ",
       "k": "MgCO5_8wQr2Dur9YMU78sQ",
       "kty": "oct"
@@ -6801,7 +6801,6 @@
     "h-gwJDrcTjG2mRsvB36csg": "cz88q5bNR-Cy5q2tmYnpvQ",
     "hej9eepbR6WyffheR8e4lw": "wGmKX-0hQOawgqUezqGnhg",
     "ioVn3TSNSx2R4AAV3ZiA5g": "IVwQeEX0Su-NFmTFXNzaQg",
-    "k7N_BeGmRC-7VBRyfFz0uw": "GV0lVk7iRlCzOAYVF79YWg",
     "kRamsLzHQeyxuVSDcB9urQ": "MgCO5_8wQr2Dur9YMU78sQ",
     "mB5-1GI-Rd2WrckbxLEWfw": "ql1I0bQfSbu89CSpy-nd3A",
     "mEJ_2Z2wTomXq0EEoOc-sQ": "5_wD-XvHQkyHETMvVlRY-Q",
@@ -6865,6 +6864,7 @@
     "Wk4IO7rpSBqPjP9Thcwpgw": "w0jqg4fxShCxU6Gb0rzRlA",
     "YqCwfaG7T0SRMnWcjdWD4w": "JaqRKrD1QmmKslend8B5jw",
     "_tnBVHb_QHKkjl2au1pnfg": "CMhzQwBNRxCNqEBbWf07GA",
+    "k7N_BeGmRC-7VBRyfFz0uw": "GV0lVk7iRlCzOAYVF79YWg",
     "la97eVC2RUe7w60omk-XkA": "Nek5lE-lQim69WnYdx-zpw",
     "oQgVe6qmT3OUuA4IRHIvxw": "d6LBIfRiRCWGCHDZRm2Z_A",
     "r_5lZW14RwG8sp85yYqkCg": "VsZ7FH9aSWSmCaD27-YblQ",
