@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T22:12:39.259306+00:00",
+  "updated_at_utc": "2027-01-01T22:22:19.084774+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4737,
   "total_programs_indexed": 8975,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 15023,
+    "unique_kids": 15043,
     "conflicts": 0
   },
   "channels": {
@@ -125,8 +125,8 @@
       "file": "channels/asia-love-comedy.json",
       "slots": 121,
       "programs": 221,
-      "live_vod_keys": 50,
-      "unique_kids": 392
+      "live_vod_keys": 54,
+      "unique_kids": 396
     },
     "asia-loveromance": {
       "file": "channels/asia-loveromance.json",
@@ -300,8 +300,8 @@
       "file": "channels/late-night-anime.json",
       "slots": 58,
       "programs": 255,
-      "live_vod_keys": 101,
-      "unique_kids": 432
+      "live_vod_keys": 113,
+      "unique_kids": 444
     },
     "lovecomedy-anime": {
       "file": "channels/lovecomedy-anime.json",
@@ -412,8 +412,8 @@
       "file": "channels/special-plus.json",
       "slots": 60,
       "programs": 107,
-      "live_vod_keys": 44,
-      "unique_kids": 143
+      "live_vod_keys": 48,
+      "unique_kids": 147
     },
     "special-plus-2": {
       "file": "channels/special-plus-2.json",
