@@ -1,7 +1,7 @@
 {
   "channel_id": "anime-live",
-  "updated_at_utc": "2027-01-01T19:32:22.234836+00:00",
-  "total_slots": 126,
+  "updated_at_utc": "2027-01-01T19:42:26.727879+00:00",
+  "total_slots": 127,
   "total_programs": 352,
   "total_live_vod_keys": 160,
   "total_unique_kids": 777,
@@ -4372,6 +4372,16 @@
         {
           "kid": "wiJdV7TxRLSGbSNDlaaVMA",
           "k": "jZ42nkvySkeK38WB20cKGw",
+          "kty": "oct"
+        }
+      ]
+    },
+    "AFJf1HxNu43cZM": {
+      "slot_id": "AFJf1HxNu43cZM",
+      "keys": [
+        {
+          "kid": "1UaHo5dMReiLL_EZ_Opibg",
+          "k": "EqXj9B9GTHekk7VTlDTCow",
           "kty": "oct"
         }
       ]
