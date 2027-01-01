@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T18:32:21.785588+00:00",
+  "updated_at_utc": "2027-01-01T18:42:23.472140+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 4682,
+  "total_slots_indexed": 4686,
   "total_programs_indexed": 8975,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 14791,
+    "unique_kids": 14792,
     "conflicts": 0
   },
   "channels": {
@@ -32,7 +32,7 @@
     },
     "abema-anime": {
       "file": "channels/abema-anime.json",
-      "slots": 145,
+      "slots": 146,
       "programs": 327,
       "live_vod_keys": 87,
       "unique_kids": 519
@@ -102,7 +102,7 @@
     },
     "asia-drama-2": {
       "file": "channels/asia-drama-2.json",
-      "slots": 205,
+      "slots": 206,
       "programs": 241,
       "live_vod_keys": 63,
       "unique_kids": 435
@@ -130,7 +130,7 @@
     },
     "asia-loveromance": {
       "file": "channels/asia-loveromance.json",
-      "slots": 129,
+      "slots": 130,
       "programs": 212,
       "live_vod_keys": 52,
       "unique_kids": 374
@@ -335,8 +335,8 @@
       "file": "channels/motor-sport.json",
       "slots": 1,
       "programs": 13,
-      "live_vod_keys": 9,
-      "unique_kids": 14
+      "live_vod_keys": 10,
+      "unique_kids": 15
     },
     "news-plus": {
       "file": "channels/news-plus.json",
@@ -396,7 +396,7 @@
     },
     "shinchan": {
       "file": "channels/shinchan.json",
-      "slots": 86,
+      "slots": 87,
       "programs": 73,
       "live_vod_keys": 90,
       "unique_kids": 108
@@ -908,6 +908,7 @@
     "AFJf4vxg8H9Qbq": "abema-anime",
     "Ah7rbEST2HLhN7": "abema-anime",
     "Ah7rdyTN6kBdFd": "abema-anime",
+    "AkdcmzCi8t2VtB": "abema-anime",
     "AkdcnHGxkD8LQf": "abema-anime",
     "8cZ21VwqjCKRXM": "abema-anime-2",
     "8cZ21oDGA9bPMq": "abema-anime-2",
@@ -1826,6 +1827,7 @@
     "9B9ixTKAJ3t5oD": "asia-drama-2",
     "9B9ixku1FtVR2P": "asia-drama-2",
     "9B9iy4UrDj6kFZ": "asia-drama-2",
+    "9B9iy4kyAw5Lhd": "asia-drama-2",
     "9B9iyxejrqF6sh": "asia-drama-2",
     "9B9iyyVJg6zrdV": "asia-drama-2",
     "9B9izGEapfrS6s": "asia-drama-2",
@@ -2476,6 +2478,7 @@
     "A5XgVrx8gpT6p7": "asia-loveromance",
     "A5Xh67u2MhN41D": "asia-loveromance",
     "A5Xh6j4iHNaiTZ": "asia-loveromance",
+    "A5Xh72eZFDC3gj": "asia-loveromance",
     "A5XhmEAvYowpJT": "asia-loveromance",
     "A5XhmXkmWeZ9Xd": "asia-loveromance",
     "EoYHJAcGFp61dZ": "asia-loveromance",
@@ -4945,6 +4948,7 @@
     "9xmekys4tAUor7": "shinchan",
     "9xmemGirJjp32f": "shinchan",
     "9xmemGk5VkjonP": "shinchan",
+    "9xmemGnWRb691y": "shinchan",
     "9xmemHCyFgTCSB": "shinchan",
     "9xmemHGwkMQywm": "shinchan",
     "9xmemHHwAcHhVy": "shinchan",

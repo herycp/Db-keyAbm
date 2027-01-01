@@ -1,10 +1,10 @@
 {
   "channel_id": "motor-sport",
-  "updated_at_utc": "2027-01-01T18:32:21.785588+00:00",
+  "updated_at_utc": "2027-01-01T18:42:23.472140+00:00",
   "total_slots": 1,
   "total_programs": 13,
-  "total_live_vod_keys": 9,
-  "total_unique_kids": 14,
+  "total_live_vod_keys": 10,
+  "total_unique_kids": 15,
   "slots": {
     "9QBhJLcJEoP4e3": {
       "slot_id": "9QBhJLcJEoP4e3",
@@ -164,6 +164,11 @@
   },
   "live_vod_keys": [
     {
+      "kid": "6tztm8vgSWSV8mQQ1dhQRw",
+      "k": "nmKaSps7T0OloXQFxfe2Pg",
+      "kty": "oct"
+    },
+    {
       "kid": "7JSx17_LR0CEJzQEuSF7tQ",
       "k": "0VncH8SATma0GEc8nMM4yw",
       "kty": "oct"
@@ -210,6 +215,7 @@
     }
   ],
   "kid_index": {
+    "6tztm8vgSWSV8mQQ1dhQRw": "nmKaSps7T0OloXQFxfe2Pg",
     "7JSx17_LR0CEJzQEuSF7tQ": "0VncH8SATma0GEc8nMM4yw",
     "BCjio8ZdTtqRvfm2lKOOfQ": "-5KV4otMTk6AhMFODT0FOw",
     "KuhrGuUKQ86o_Z7hQwmc7Q": "GcAhh6UcRECKvoSDOLz7HA",
