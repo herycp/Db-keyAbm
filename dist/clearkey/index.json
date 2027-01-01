@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T02:32:25.354957+00:00",
+  "updated_at_utc": "2027-01-01T02:42:26.009890+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4442,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 14317,
+    "unique_kids": 14320,
     "conflicts": 0
   },
   "channels": {
@@ -286,8 +286,8 @@
       "file": "channels/k-world.json",
       "slots": 189,
       "programs": 124,
-      "live_vod_keys": 45,
-      "unique_kids": 231
+      "live_vod_keys": 46,
+      "unique_kids": 232
     },
     "keirin-auto": {
       "file": "channels/keirin-auto.json",
@@ -370,15 +370,15 @@
       "file": "channels/pokemon-1.json",
       "slots": 92,
       "programs": 86,
-      "live_vod_keys": 38,
-      "unique_kids": 186
+      "live_vod_keys": 39,
+      "unique_kids": 187
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
       "slots": 38,
       "programs": 211,
-      "live_vod_keys": 37,
-      "unique_kids": 307
+      "live_vod_keys": 38,
+      "unique_kids": 308
     },
     "poker": {
       "file": "channels/poker.json",
