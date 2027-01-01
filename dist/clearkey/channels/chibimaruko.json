@@ -1,7 +1,7 @@
 {
   "channel_id": "chibimaruko",
-  "updated_at_utc": "2027-01-01T11:22:39.713078+00:00",
-  "total_slots": 52,
+  "updated_at_utc": "2027-01-01T11:32:25.411345+00:00",
+  "total_slots": 53,
   "total_programs": 104,
   "total_live_vod_keys": 51,
   "total_unique_kids": 256,
@@ -2742,6 +2742,41 @@
         {
           "kid": "y6VQb4oxQ4agWPZbPKUigA",
           "k": "K_WsHpiLT_iM-Oe5EGogNQ",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9QBhE6D9VEsTdH": {
+      "slot_id": "9QBhE6D9VEsTdH",
+      "keys": [
+        {
+          "kid": "AfeASy43Qwm9gkBzzVZVWQ",
+          "k": "Um8rmbd3Rpi5mg5FP4mG7A",
+          "kty": "oct"
+        },
+        {
+          "kid": "Eajgx0CHTryXis9K9Z1amg",
+          "k": "E_me0hAXRxSAztfl-P8VBQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "JCJKPMwkTMG-8TNUPX80CQ",
+          "k": "0_jEZ-d_QWqzLmPgtVkx5g",
+          "kty": "oct"
+        },
+        {
+          "kid": "VAw3HghqS5uojLwbmGUKgw",
+          "k": "Zw-IJIA_Sa6y-q1IRF17SQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "W2GpDf7lRf6HT4PwdhvFbA",
+          "k": "1NAQhvZoQKG9ICTlgVD0lg",
+          "kty": "oct"
+        },
+        {
+          "kid": "YfM9r9nwRX2TOogtuKzXBw",
+          "k": "DkOex-KZTvSax_I4ZZw4Dg",
           "kty": "oct"
         }
       ]
