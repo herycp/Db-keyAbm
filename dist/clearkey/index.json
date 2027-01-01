@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T18:42:23.472140+00:00",
+  "updated_at_utc": "2027-01-01T18:52:25.530090+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4686,
   "total_programs_indexed": 8975,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 14792,
+    "unique_kids": 14884,
     "conflicts": 0
   },
   "channels": {
@@ -13,29 +13,29 @@
       "file": "channels/00s-anime-1.json",
       "slots": 84,
       "programs": 166,
-      "live_vod_keys": 57,
-      "unique_kids": 249
+      "live_vod_keys": 63,
+      "unique_kids": 255
     },
     "80s-anime-1": {
       "file": "channels/80s-anime-1.json",
       "slots": 88,
       "programs": 195,
-      "live_vod_keys": 57,
-      "unique_kids": 351
+      "live_vod_keys": 65,
+      "unique_kids": 359
     },
     "90s-anime-1": {
       "file": "channels/90s-anime-1.json",
       "slots": 147,
       "programs": 182,
-      "live_vod_keys": 106,
-      "unique_kids": 321
+      "live_vod_keys": 147,
+      "unique_kids": 362
     },
     "abema-anime": {
       "file": "channels/abema-anime.json",
       "slots": 146,
       "programs": 327,
-      "live_vod_keys": 87,
-      "unique_kids": 519
+      "live_vod_keys": 99,
+      "unique_kids": 531
     },
     "abema-anime-2": {
       "file": "channels/abema-anime-2.json",
@@ -69,7 +69,7 @@
       "file": "channels/anime-live.json",
       "slots": 126,
       "programs": 352,
-      "live_vod_keys": 131,
+      "live_vod_keys": 160,
       "unique_kids": 777
     },
     "anime-live2": {
@@ -83,8 +83,8 @@
       "file": "channels/anime-live3.json",
       "slots": 28,
       "programs": 306,
-      "live_vod_keys": 63,
-      "unique_kids": 427
+      "live_vod_keys": 73,
+      "unique_kids": 437
     },
     "anime-special-2": {
       "file": "channels/anime-special-2.json",
@@ -111,8 +111,8 @@
       "file": "channels/asia-drama-4.json",
       "slots": 153,
       "programs": 175,
-      "live_vod_keys": 46,
-      "unique_kids": 324
+      "live_vod_keys": 48,
+      "unique_kids": 326
     },
     "asia-historical": {
       "file": "channels/asia-historical.json",
@@ -139,7 +139,7 @@
       "file": "channels/atashinchi.json",
       "slots": 71,
       "programs": 381,
-      "live_vod_keys": 127,
+      "live_vod_keys": 175,
       "unique_kids": 701
     },
     "boatrace": {
@@ -195,36 +195,36 @@
       "file": "channels/drama.json",
       "slots": 177,
       "programs": 87,
-      "live_vod_keys": 28,
-      "unique_kids": 142
+      "live_vod_keys": 29,
+      "unique_kids": 143
     },
     "drama-2": {
       "file": "channels/drama-2.json",
       "slots": 209,
       "programs": 49,
-      "live_vod_keys": 16,
-      "unique_kids": 89
+      "live_vod_keys": 17,
+      "unique_kids": 90
     },
     "drama-4": {
       "file": "channels/drama-4.json",
       "slots": 174,
       "programs": 47,
-      "live_vod_keys": 17,
-      "unique_kids": 66
+      "live_vod_keys": 18,
+      "unique_kids": 67
     },
     "family-anime-1": {
       "file": "channels/family-anime-1.json",
       "slots": 108,
       "programs": 152,
-      "live_vod_keys": 57,
-      "unique_kids": 307
+      "live_vod_keys": 65,
+      "unique_kids": 315
     },
     "family-anime-2": {
       "file": "channels/family-anime-2.json",
       "slots": 97,
       "programs": 228,
-      "live_vod_keys": 68,
-      "unique_kids": 399
+      "live_vod_keys": 74,
+      "unique_kids": 405
     },
     "family-anime-3": {
       "file": "channels/family-anime-3.json",
@@ -258,8 +258,8 @@
       "file": "channels/isekai-anime.json",
       "slots": 58,
       "programs": 232,
-      "live_vod_keys": 59,
-      "unique_kids": 377
+      "live_vod_keys": 67,
+      "unique_kids": 385
     },
     "isekai-anime-2": {
       "file": "channels/isekai-anime-2.json",
