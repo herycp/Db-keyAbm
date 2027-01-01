@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T18:52:25.530090+00:00",
+  "updated_at_utc": "2027-01-01T19:02:20.396260+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 4686,
+  "total_slots_indexed": 4687,
   "total_programs_indexed": 8975,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 14884,
+    "unique_kids": 14900,
     "conflicts": 0
   },
   "channels": {
@@ -27,8 +27,8 @@
       "file": "channels/90s-anime-1.json",
       "slots": 147,
       "programs": 182,
-      "live_vod_keys": 147,
-      "unique_kids": 362
+      "live_vod_keys": 154,
+      "unique_kids": 369
     },
     "abema-anime": {
       "file": "channels/abema-anime.json",
@@ -83,8 +83,8 @@
       "file": "channels/anime-live3.json",
       "slots": 28,
       "programs": 306,
-      "live_vod_keys": 73,
-      "unique_kids": 437
+      "live_vod_keys": 76,
+      "unique_kids": 440
     },
     "anime-special-2": {
       "file": "channels/anime-special-2.json",
@@ -109,7 +109,7 @@
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
-      "slots": 153,
+      "slots": 154,
       "programs": 175,
       "live_vod_keys": 48,
       "unique_kids": 326
@@ -118,7 +118,7 @@
       "file": "channels/asia-historical.json",
       "slots": 144,
       "programs": 164,
-      "live_vod_keys": 45,
+      "live_vod_keys": 49,
       "unique_kids": 312
     },
     "asia-love-comedy": {
@@ -132,14 +132,14 @@
       "file": "channels/asia-loveromance.json",
       "slots": 130,
       "programs": 212,
-      "live_vod_keys": 52,
-      "unique_kids": 374
+      "live_vod_keys": 58,
+      "unique_kids": 380
     },
     "atashinchi": {
       "file": "channels/atashinchi.json",
       "slots": 71,
       "programs": 381,
-      "live_vod_keys": 175,
+      "live_vod_keys": 179,
       "unique_kids": 701
     },
     "boatrace": {
@@ -1987,6 +1987,7 @@
     "8xEPMaC3ZcYBGj": "asia-drama-4",
     "8xEPMaTxtpmH2P": "asia-drama-4",
     "8xEPNBMjVHkqj5": "asia-drama-4",
+    "8xEPNUwaT8NAxF": "asia-drama-4",
     "8xEPzsEoJuh3xb": "asia-drama-4",
     "8xEQ1ApeGkJPBm": "asia-drama-4",
     "8xEQ1UQVEauiQw": "asia-drama-4",
