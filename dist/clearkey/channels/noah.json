@@ -1,8 +1,8 @@
 {
   "channel_id": "noah",
-  "updated_at_utc": "2027-01-01T14:02:22.280610+00:00",
+  "updated_at_utc": "2027-01-01T14:12:23.973143+00:00",
   "total_slots": 2,
-  "total_programs": 71,
+  "total_programs": 79,
   "total_live_vod_keys": 23,
   "total_unique_kids": 81,
   "slots": {
@@ -853,6 +853,94 @@
         }
       ],
       "last_slot_end": 1798578120
+    },
+    "517-18_s10_p5": {
+      "program_id": "517-18_s10_p5",
+      "keys": [
+        {
+          "kid": "NIqdj0dDSCibttGAHtFNzg",
+          "k": "ZuDyr4vbRRKS175Efola2Q",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798657800
+    },
+    "wu_pd18z_s202601_p1": {
+      "program_id": "wu_pd18z_s202601_p1",
+      "keys": [
+        {
+          "kid": "4UbNj52yQCWTlqw2Fk8JlA",
+          "k": "rRmzQnVsT2GaxEQ-5yI-iA",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798680600
+    },
+    "wu_pd18z_s202607_p105": {
+      "program_id": "wu_pd18z_s202607_p105",
+      "keys": [
+        {
+          "kid": "hyuQOW8tRQ-krJ1dgfKCHg",
+          "k": "zKSEzBD1S3izUhjU1vyT6A",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798662000
+    },
+    "wu_pd18z_s202607_p106": {
+      "program_id": "wu_pd18z_s202607_p106",
+      "keys": [
+        {
+          "kid": "496TFFmSQ02IqpB-cBhC-Q",
+          "k": "hvqTD0dpR9Wobvp4Rx3pUQ",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798662000
+    },
+    "wu_pd18z_s202610_p114": {
+      "program_id": "wu_pd18z_s202610_p114",
+      "keys": [
+        {
+          "kid": "2ERFDEtAQg6aYZN2bACLnA",
+          "k": "7W3lnUgzQ-OrYZEihOxn5g",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798662000
+    },
+    "wu_pd18z_s202610_p115": {
+      "program_id": "wu_pd18z_s202610_p115",
+      "keys": [
+        {
+          "kid": "GjaG-GKmRLygwgnbKBOlkA",
+          "k": "wALQIRsNRduJ26TOyQOQDQ",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798662000
+    },
+    "wu_pd18z_s202610_p116": {
+      "program_id": "wu_pd18z_s202610_p116",
+      "keys": [
+        {
+          "kid": "Kj9pz4e3SiqZG8HZMuBQ0Q",
+          "k": "KXPK6gUERd68lXHVvcZwXg",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798662000
+    },
+    "wu_pd18z_s202612_p1793631425": {
+      "program_id": "wu_pd18z_s202612_p1793631425",
+      "keys": [
+        {
+          "kid": "2Hy1qgdQTYS50hMsbf7uBw",
+          "k": "BAyAGnnBRTenQsjtFFQxdg",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798693200
     }
   },
   "live_vod_keys": [
