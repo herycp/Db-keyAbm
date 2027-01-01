@@ -1,7 +1,7 @@
 {
   "channel_id": "abema-anime-3",
-  "updated_at_utc": "2027-01-01T13:32:36.191915+00:00",
-  "total_slots": 78,
+  "updated_at_utc": "2027-01-01T13:42:23.199732+00:00",
+  "total_slots": 80,
   "total_programs": 359,
   "total_live_vod_keys": 86,
   "total_unique_kids": 556,
@@ -817,6 +817,66 @@
         {
           "kid": "u-K8VpELQqyojHtxZ7bmtg",
           "k": "tvXcby7YTqyMKbQsX4jykQ",
+          "kty": "oct"
+        }
+      ]
+    },
+    "8fwPuZR2q24gto": {
+      "slot_id": "8fwPuZR2q24gto",
+      "keys": [
+        {
+          "kid": "1EH8XpANTx2XuOGI98_mrQ",
+          "k": "Z5ePF_8BTLKq16eYynLuUA",
+          "kty": "oct"
+        },
+        {
+          "kid": "AeyU5aLxRge4Wyw41xtalA",
+          "k": "7Kbw0KOnRmC7yUSNvN5JbA",
+          "kty": "oct"
+        },
+        {
+          "kid": "Tch12ubVSP6l6kQ4Fh9UlQ",
+          "k": "L6_GLomlSbCLSuvhKha0_A",
+          "kty": "oct"
+        },
+        {
+          "kid": "bWzS2rWNTZ-rkf8fSRVTjg",
+          "k": "9S21Df2AQWKnv0dxmUMdwQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "czPWHmUMTOW2kmLYvQAkIg",
+          "k": "_5hEZT66RXS3D3jvoTNzUw",
+          "kty": "oct"
+        },
+        {
+          "kid": "ei0AZ9FWQpOVQD5KSQjNig",
+          "k": "TMvwlAOgTBOJtZtKzc55OA",
+          "kty": "oct"
+        },
+        {
+          "kid": "gFfYh0tSS0u9NA0_2ccx2A",
+          "k": "mHa_SEplT9OkdYxmFXQtXQ",
+          "kty": "oct"
+        },
+        {
+          "kid": "kIfJIq1bSDWKvh_ZuSfosw",
+          "k": "unLNhg8IT1uA0aCq32N-Zw",
+          "kty": "oct"
+        },
+        {
+          "kid": "r-LiDp68R9aVq9wSnYsHQg",
+          "k": "ENQE_Od7TPeKqvWNXPX96g",
+          "kty": "oct"
+        },
+        {
+          "kid": "r5RIQWuRTKK_H_dnr_Royg",
+          "k": "0_UulEawSweQLkCMsTLN7A",
+          "kty": "oct"
+        },
+        {
+          "kid": "rVhlFiMmRN-F98gx89Iw8Q",
+          "k": "2oIGv2JLQTu2E0AgzqvKoA",
           "kty": "oct"
         }
       ]
@@ -2952,6 +3012,16 @@
         {
           "kid": "kfHEcsyLTwisi2garCcjnw",
           "k": "HkH0SdBASyKdmzGoyg8WAw",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9QBhJLfuxoURrF": {
+      "slot_id": "9QBhJLfuxoURrF",
+      "keys": [
+        {
+          "kid": "sagFry_2RyS77YbxqowluQ",
+          "k": "2v09Z-L7RKq8egsmeLCGVg",
           "kty": "oct"
         }
       ]
