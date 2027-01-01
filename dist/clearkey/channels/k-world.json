@@ -1,10 +1,10 @@
 {
   "channel_id": "k-world",
-  "updated_at_utc": "2027-01-01T00:22:24.605377+00:00",
-  "total_slots": 188,
+  "updated_at_utc": "2027-01-01T00:32:24.511879+00:00",
+  "total_slots": 189,
   "total_programs": 124,
-  "total_live_vod_keys": 42,
-  "total_unique_kids": 229,
+  "total_live_vod_keys": 44,
+  "total_unique_kids": 231,
   "slots": {
     "8g5Wuh1Vg1zLzb": {
       "slot_id": "8g5Wuh1Vg1zLzb",
@@ -1237,6 +1237,16 @@
         {
           "kid": "saSKI99vR5e1cp1Fq-ZtTg",
           "k": "6BAx70q0QEaVccg8f2IznQ",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9xmejmGbKRrTuh": {
+      "slot_id": "9xmejmGbKRrTuh",
+      "keys": [
+        {
+          "kid": "OVxU7k2RTsqyi4bs_TzA-g",
+          "k": "1Bl4FvVWQrSMs5v63hyZEQ",
           "kty": "oct"
         }
       ]
@@ -3720,6 +3730,11 @@
       "kty": "oct"
     },
     {
+      "kid": "hFBZTM1YTfSgEpkfwTsehA",
+      "k": "gHJnkgZXTJq-kebsMGw1kA",
+      "kty": "oct"
+    },
+    {
       "kid": "iGNju1i5TCioGNY2nD9DNA",
       "k": "7nTU2R0ESBOCUdpxzDnJZg",
       "kty": "oct"
@@ -3742,6 +3757,11 @@
     {
       "kid": "lfcvQk3jSL2TbX9mfl4wyg",
       "k": "3t5M4JM-T_OguJdpwcvQTw",
+      "kty": "oct"
+    },
+    {
+      "kid": "oGwIeon-SgiE1ZCpV0ZeWg",
+      "k": "ARQFUvXhTvO6bryp0c509g",
       "kty": "oct"
     },
     {
@@ -3815,11 +3835,13 @@
     "eX136-XbQu2jaRcrf70Mrg": "oEsshBBLQhud7jUPUfw8qg",
     "fFgijCwISwO86GQ85RFy0Q": "sAiswvzsQxCu6vqYFrE31A",
     "gkdacEnYROuhbJ394Vee6w": "KHUkyiJYSX2Fqi1tHgnZbw",
+    "hFBZTM1YTfSgEpkfwTsehA": "gHJnkgZXTJq-kebsMGw1kA",
     "iGNju1i5TCioGNY2nD9DNA": "7nTU2R0ESBOCUdpxzDnJZg",
     "j4UmCufZR4iqzvY2ihgbzA": "hI593EzVQZe3rafdHD7Fxw",
     "jGSsCFtpSPGbmi9Lkg6NdQ": "1VUXZEs_Q3GeVbtCJwxq8A",
     "ldKWbf_sS_a6Wm-n_W71lA": "oVOrpFsgRcyCwM9TZ5u41g",
     "lfcvQk3jSL2TbX9mfl4wyg": "3t5M4JM-T_OguJdpwcvQTw",
+    "oGwIeon-SgiE1ZCpV0ZeWg": "ARQFUvXhTvO6bryp0c509g",
     "px7ZUYOrRTGOXDMhI4Eo-g": "zshgXIJnR26SRr4WBiiBCQ",
     "qFkHUzzjThONk_Pdz0O8vA": "GlCRDJQMRwu5si1apyT8sw",
     "rtrR_vseQa-OxYlN8V9DHw": "PZFXF34HQ5q39kBytVH1yA",
