@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T04:22:23.937145+00:00",
+  "updated_at_utc": "2027-01-01T04:32:21.207270+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 4465,
+  "total_slots_indexed": 4470,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 14405,
+    "unique_kids": 14412,
     "conflicts": 0
   },
   "channels": {
@@ -151,7 +151,7 @@
     },
     "bungosd": {
       "file": "channels/bungosd.json",
-      "slots": 16,
+      "slots": 17,
       "programs": 0,
       "live_vod_keys": 36,
       "unique_kids": 61
@@ -188,8 +188,8 @@
       "file": "channels/doraemon.json",
       "slots": 23,
       "programs": 17,
-      "live_vod_keys": 42,
-      "unique_kids": 55
+      "live_vod_keys": 49,
+      "unique_kids": 62
     },
     "drama": {
       "file": "channels/drama.json",
@@ -298,14 +298,14 @@
     },
     "late-night-anime": {
       "file": "channels/late-night-anime.json",
-      "slots": 55,
+      "slots": 56,
       "programs": 214,
       "live_vod_keys": 126,
       "unique_kids": 410
     },
     "lovecomedy-anime": {
       "file": "channels/lovecomedy-anime.json",
-      "slots": 59,
+      "slots": 60,
       "programs": 152,
       "live_vod_keys": 124,
       "unique_kids": 350
@@ -375,7 +375,7 @@
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
-      "slots": 39,
+      "slots": 40,
       "programs": 211,
       "live_vod_keys": 39,
       "unique_kids": 309
@@ -396,7 +396,7 @@
     },
     "shinchan": {
       "file": "channels/shinchan.json",
-      "slots": 76,
+      "slots": 77,
       "programs": 55,
       "live_vod_keys": 81,
       "unique_kids": 107
@@ -2480,6 +2480,7 @@
     "9HhvFQLPqvxNrB": "bungosd",
     "9HhvFhepFBtGi3": "bungosd",
     "9HhvG1CetXTppo": "bungosd",
+    "9HhvG1qX5jSs2w": "bungosd",
     "9HhvG1yyrbhZiw": "bungosd",
     "9LvhV7PGfyLrYX": "bungosd",
     "9LvhWcoc5zqKmq": "bungosd",
@@ -3975,6 +3976,7 @@
     "8conQWLsTUa4a3": "late-night-anime",
     "8conQoviRKBPoD": "late-night-anime",
     "8conR7WZP9nj2P": "late-night-anime",
+    "8conRR6QLzQ4FZ": "late-night-anime",
     "8coo4QHPoEiVxb": "late-night-anime",
     "8coo4hsEm5KqBm": "late-night-anime",
     "8coo51T5iuwAQw": "late-night-anime",
@@ -4029,6 +4031,7 @@
     "8conN6L1BUCBif": "lovecomedy-anime",
     "8conNPur9JoWwq": "lovecomedy-anime",
     "8conNgnwcFSDjd": "lovecomedy-anime",
+    "8conPbXS8ut95Z": "lovecomedy-anime",
     "8coo1zGXXELd7D": "lovecomedy-anime",
     "8coo2HrNV4wxLP": "lovecomedy-anime",
     "8coo2bSDSuZHZZ": "lovecomedy-anime",
@@ -4572,6 +4575,7 @@
     "9LvhV7CjBFRk1M": "pokemon-2",
     "9LvhVQna9635EX": "pokemon-2",
     "9LvhViNR6veQTh": "pokemon-2",
+    "9LvhXXj4bv9sLT": "pokemon-2",
     "9LvhXXryznDuJ7": "pokemon-2",
     "9LvhXqSpxcqEXH": "pokemon-2",
     "9LvhY92fvTSZkT": "pokemon-2",
@@ -4749,6 +4753,7 @@
     "9xmemaooBboveT": "shinchan",
     "Akdci2guru7VpT": "shinchan",
     "AkdciLBn7YUjuh": "shinchan",
+    "Akdcie3buSnuK5": "shinchan",
     "Akdcie83qZ1k9d": "shinchan",
     "AkdciehQpKaWj1": "shinchan",
     "AkdciwZQzJVYkP": "shinchan",

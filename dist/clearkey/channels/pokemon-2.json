@@ -1,7 +1,7 @@
 {
   "channel_id": "pokemon-2",
-  "updated_at_utc": "2027-01-01T04:22:23.937145+00:00",
-  "total_slots": 39,
+  "updated_at_utc": "2027-01-01T04:32:21.207270+00:00",
+  "total_slots": 40,
   "total_programs": 211,
   "total_live_vod_keys": 39,
   "total_unique_kids": 309,
@@ -792,6 +792,16 @@
         {
           "kid": "upLWRTQuSmuenXCT0Kl4rQ",
           "k": "RBOI7LDIQHq969WgD_-eGw",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9LvhXXj4bv9sLT": {
+      "slot_id": "9LvhXXj4bv9sLT",
+      "keys": [
+        {
+          "kid": "L6nEdtrxS5uUWzD1cqXSoA",
+          "k": "mM_c3OaxQYKlLaMbeA46UA",
           "kty": "oct"
         }
       ]
