@@ -1,9 +1,9 @@
 {
   "channel_id": "motor-sport",
-  "updated_at_utc": "2027-01-01T16:52:18.046492+00:00",
+  "updated_at_utc": "2027-01-01T17:02:21.450389+00:00",
   "total_slots": 1,
   "total_programs": 13,
-  "total_live_vod_keys": 6,
+  "total_live_vod_keys": 9,
   "total_unique_kids": 14,
   "slots": {
     "9QBhJLcJEoP4e3": {
@@ -169,6 +169,11 @@
       "kty": "oct"
     },
     {
+      "kid": "BCjio8ZdTtqRvfm2lKOOfQ",
+      "k": "-5KV4otMTk6AhMFODT0FOw",
+      "kty": "oct"
+    },
+    {
       "kid": "KuhrGuUKQ86o_Z7hQwmc7Q",
       "k": "GcAhh6UcRECKvoSDOLz7HA",
       "kty": "oct"
@@ -179,8 +184,18 @@
       "kty": "oct"
     },
     {
+      "kid": "QQg34bNJQLSMYwjyTxfuJA",
+      "k": "wokjWtFjTSmLcGOip0Rcgw",
+      "kty": "oct"
+    },
+    {
       "kid": "esuL74rkRmqOu0xB90fmYw",
       "k": "nMMXt1yxRcuUId-5hujISQ",
+      "kty": "oct"
+    },
+    {
+      "kid": "hmUcN4GbShSmTc4-cV89ZQ",
+      "k": "HElhXrjtSGiv8MRqqmz1Yw",
       "kty": "oct"
     },
     {
@@ -196,18 +211,18 @@
   ],
   "kid_index": {
     "7JSx17_LR0CEJzQEuSF7tQ": "0VncH8SATma0GEc8nMM4yw",
+    "BCjio8ZdTtqRvfm2lKOOfQ": "-5KV4otMTk6AhMFODT0FOw",
     "KuhrGuUKQ86o_Z7hQwmc7Q": "GcAhh6UcRECKvoSDOLz7HA",
     "PxpbRjaEScqCSeGnvcnN2A": "UYJF6Np4RWOZ0BqX-c5gbQ",
+    "QQg34bNJQLSMYwjyTxfuJA": "wokjWtFjTSmLcGOip0Rcgw",
     "esuL74rkRmqOu0xB90fmYw": "nMMXt1yxRcuUId-5hujISQ",
+    "hmUcN4GbShSmTc4-cV89ZQ": "HElhXrjtSGiv8MRqqmz1Yw",
     "pSPQHQs6RZGOC6Rzl8hiOQ": "Lz9IAIafSVed8hRJ3r53VQ",
     "sB3IsAHRTOqY6GP6URprkg": "8iym9XLdQjOzH0-oY78xmA",
-    "BCjio8ZdTtqRvfm2lKOOfQ": "-5KV4otMTk6AhMFODT0FOw",
     "SzxSPMbjTr-qFRpSKbFGOA": "Atnhq9Y8QsGFnVoHISUUng",
     "fA0NLR1dQFSX1HblU5t8dw": "aUJtvMNXROC7iEZxZAmD_Q",
-    "QQg34bNJQLSMYwjyTxfuJA": "wokjWtFjTSmLcGOip0Rcgw",
     "pryjUaKSSU6ITxXRJBZ9Eg": "p3lafSSoTgSYd-JqI1X2nA",
     "U4s1wqSySaqjTn583prX9w": "GEotlj51RGGfqJdLCEZz2A",
-    "aTZ0pvpMQ7-xgLX3yJIu0g": "Sao5FUDfRAa4v44L-NqCLQ",
-    "hmUcN4GbShSmTc4-cV89ZQ": "HElhXrjtSGiv8MRqqmz1Yw"
+    "aTZ0pvpMQ7-xgLX3yJIu0g": "Sao5FUDfRAa4v44L-NqCLQ"
   }
 }
