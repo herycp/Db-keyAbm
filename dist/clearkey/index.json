@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T00:52:34.573303+00:00",
+  "updated_at_utc": "2027-01-01T01:02:20.280009+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 4411,
+  "total_slots_indexed": 4423,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 14253,
+    "unique_kids": 14260,
     "conflicts": 0
   },
   "channels": {
@@ -53,7 +53,7 @@
     },
     "abema-news": {
       "file": "channels/abema-news.json",
-      "slots": 137,
+      "slots": 138,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -81,14 +81,14 @@
     },
     "anime-live3": {
       "file": "channels/anime-live3.json",
-      "slots": 25,
+      "slots": 26,
       "programs": 281,
       "live_vod_keys": 75,
       "unique_kids": 414
     },
     "anime-special-2": {
       "file": "channels/anime-special-2.json",
-      "slots": 44,
+      "slots": 45,
       "programs": 187,
       "live_vod_keys": 66,
       "unique_kids": 380
@@ -146,8 +146,8 @@
       "file": "channels/boatrace.json",
       "slots": 5,
       "programs": 21,
-      "live_vod_keys": 9,
-      "unique_kids": 34
+      "live_vod_keys": 10,
+      "unique_kids": 35
     },
     "bungosd": {
       "file": "channels/bungosd.json",
@@ -179,14 +179,14 @@
     },
     "dailylife-anime": {
       "file": "channels/dailylife-anime.json",
-      "slots": 52,
+      "slots": 53,
       "programs": 195,
       "live_vod_keys": 126,
       "unique_kids": 418
     },
     "doraemon": {
       "file": "channels/doraemon.json",
-      "slots": 21,
+      "slots": 22,
       "programs": 17,
       "live_vod_keys": 42,
       "unique_kids": 55
@@ -195,19 +195,19 @@
       "file": "channels/drama.json",
       "slots": 165,
       "programs": 76,
-      "live_vod_keys": 31,
-      "unique_kids": 137
+      "live_vod_keys": 33,
+      "unique_kids": 139
     },
     "drama-2": {
       "file": "channels/drama-2.json",
       "slots": 197,
       "programs": 43,
-      "live_vod_keys": 19,
-      "unique_kids": 86
+      "live_vod_keys": 21,
+      "unique_kids": 88
     },
     "drama-4": {
       "file": "channels/drama-4.json",
-      "slots": 160,
+      "slots": 161,
       "programs": 42,
       "live_vod_keys": 22,
       "unique_kids": 66
@@ -256,7 +256,7 @@
     },
     "isekai-anime": {
       "file": "channels/isekai-anime.json",
-      "slots": 54,
+      "slots": 55,
       "programs": 207,
       "live_vod_keys": 70,
       "unique_kids": 364
@@ -340,7 +340,7 @@
     },
     "news-plus": {
       "file": "channels/news-plus.json",
-      "slots": 346,
+      "slots": 347,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -370,19 +370,19 @@
       "file": "channels/pokemon-1.json",
       "slots": 91,
       "programs": 86,
-      "live_vod_keys": 35,
-      "unique_kids": 183
+      "live_vod_keys": 36,
+      "unique_kids": 184
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
-      "slots": 37,
+      "slots": 38,
       "programs": 211,
-      "live_vod_keys": 36,
-      "unique_kids": 306
+      "live_vod_keys": 37,
+      "unique_kids": 307
     },
     "poker": {
       "file": "channels/poker.json",
-      "slots": 87,
+      "slots": 88,
       "programs": 48,
       "live_vod_keys": 37,
       "unique_kids": 73
@@ -396,7 +396,7 @@
     },
     "shinchan": {
       "file": "channels/shinchan.json",
-      "slots": 74,
+      "slots": 75,
       "programs": 55,
       "live_vod_keys": 80,
       "unique_kids": 106
@@ -424,7 +424,7 @@
     },
     "special-plus-7": {
       "file": "channels/special-plus-7.json",
-      "slots": 39,
+      "slots": 40,
       "programs": 159,
       "live_vod_keys": 67,
       "unique_kids": 352
@@ -1034,6 +1034,7 @@
     "9HhvDt59ewke3Z": "abema-news",
     "9HhvDtHD9WQx9D": "abema-news",
     "9HhvDtagQ2mau5": "abema-news",
+    "9HhvDtmzuVPduy": "abema-news",
     "9HhvEVQDpMkBHZ": "abema-news",
     "9HhvEVTRkGG79q": "abema-news",
     "9HhvEVqoD14vK1": "abema-news",
@@ -1404,6 +1405,7 @@
     "8conMBLW1cAjfd": "anime-live3",
     "8conMUvLySn4to": "anime-live3",
     "8conMnWBwHPQ7y": "anime-live3",
+    "8conN662u7zjM9": "anime-live3",
     "8conQpL8gVQDs5": "anime-live3",
     "8conR7uyeL1Z6F": "anime-live3",
     "8conRRVpcActKR": "anime-live3",
@@ -1457,6 +1459,7 @@
     "9QBhHRPtvJJQYf": "anime-special-2",
     "9QBhHjSiRRimKM": "anime-special-2",
     "9QBhHjfgDtdMhH": "anime-special-2",
+    "9QBhHjje9qvzVV": "anime-special-2",
     "9QBhHjnZPBr87Z": "anime-special-2",
     "9QBhJ2VhzcYj2w": "anime-special-2",
     "9QBhJ3PVsE8i5m": "anime-special-2",
@@ -2759,6 +2762,7 @@
     "8conNPqtSR5Z9q": "dailylife-anime",
     "8conNhRjQFgtP1": "dailylife-anime",
     "8conP11aN6JDcB": "dailylife-anime",
+    "8conPJbRKvuYqM": "dailylife-anime",
     "8coo2tx6hrSezj": "dailylife-anime",
     "8coo3CXwfh3zDu": "dailylife-anime",
     "8coo3W7ndXfKT5": "dailylife-anime",
@@ -2783,6 +2787,7 @@
     "9xmemaTFvTJsYB": "dailylife-anime",
     "EoYHKykkYzddU3": "dailylife-anime",
     "8g5WuhCs73pFX5": "doraemon",
+    "8g5WvJU5nKEjdh": "doraemon",
     "8g5WvbsvAYUebH": "doraemon",
     "8g5WxigX7rqmLs": "doraemon",
     "9rFfDMCxsh75GT": "doraemon",
@@ -3295,6 +3300,7 @@
     "AFJf42nV8KYoaw": "drama-4",
     "AFJf42nz1VdJ7Z": "drama-4",
     "AFJf42oUtfhneB": "drama-4",
+    "AFJf42oymqnHAo": "drama-4",
     "AFJf4LMqCz5eHV": "drama-4",
     "AFJf4LNL6AA8p7": "drama-4",
     "AFJf4LNpyLEdLj": "drama-4",
@@ -3591,6 +3597,7 @@
     "8j5kJ5gA4ianQX": "isekai-anime",
     "8j5kJPG12ZC7dh": "isekai-anime",
     "8j5kJgqqzPoSrs": "isekai-anime",
+    "8j5kJzRgxEQn63": "isekai-anime",
     "8j5kwycgQUjDo5": "isekai-anime",
     "8j5kxanNL9wtFR": "isekai-anime",
     "8j5kyBx4FqAYhm": "isekai-anime",
@@ -4220,6 +4227,7 @@
     "ABqrAH6d9oYFu9": "news-plus",
     "ABqrAHBreEu51Z": "news-plus",
     "ABqrAHHLaEp96w": "news-plus",
+    "ABqrAHKL6w87DR": "news-plus",
     "ABqrAHL4XKWDao": "news-plus",
     "ABqrAHQJp8NCMM": "news-plus",
     "ABqrAHWXAWfNp7": "news-plus",
@@ -4518,6 +4526,7 @@
     "9HhvCNiQy5Mtn3": "pokemon-2",
     "9HhvCfmsYbb55y": "pokemon-2",
     "9HhvDtcdZk8FHZ": "pokemon-2",
+    "9HhvEnpJYreutj": "pokemon-2",
     "9HhvEnumMRFgZM": "pokemon-2",
     "9HhvG1Ag41iPiP": "pokemon-2",
     "9HhvGcFsp3Ay8b": "pokemon-2",
@@ -4591,6 +4600,7 @@
     "8conQp5Bm3zAtf": "poker",
     "8conQpG8qF6W5V": "poker",
     "8conQpNohPJk55": "poker",
+    "8conQpbcdL4awy": "poker",
     "8conQpgkpAUQnj": "poker",
     "8conR828itvgrK": "poker",
     "8conR8Ccq9zdwD": "poker",
@@ -4644,6 +4654,7 @@
     "AkdcmfoLieXUX9": "rizin",
     "AkdcnaiQYQ7cYF": "rizin",
     "EoYHLHtdWgkgHV": "rizin",
+    "8g5WuzUQD9ifcK": "shinchan",
     "8g5Wvbo3CpX1uy": "shinchan",
     "8g5Wvtr1aRrgYw": "shinchan",
     "8g5WwpJLaeVmKm": "shinchan",
@@ -4819,6 +4830,7 @@
     "9HhwahxZnkmonf": "special-plus-7",
     "9Hhwbci6gGboUB": "special-plus-7",
     "9LvhVQrVbvaNfy": "special-plus-7",
+    "9LvhVhtUmuRCy5": "special-plus-7",
     "9LvhYSJ2sQAiwh": "special-plus-7",
     "9LvhYjXx67Z4Uw": "special-plus-7",
     "9LvhZ3GnrUUwr7": "special-plus-7",
