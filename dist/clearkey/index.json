@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T23:02:34.972173+00:00",
+  "updated_at_utc": "2027-01-01T23:12:18.520959+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4753,
   "total_programs_indexed": 8975,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 15089,
+    "unique_kids": 15093,
     "conflicts": 0
   },
   "channels": {
@@ -195,8 +195,8 @@
       "file": "channels/drama.json",
       "slots": 180,
       "programs": 87,
-      "live_vod_keys": 29,
-      "unique_kids": 143
+      "live_vod_keys": 33,
+      "unique_kids": 147
     },
     "drama-2": {
       "file": "channels/drama-2.json",
