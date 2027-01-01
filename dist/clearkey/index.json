@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T17:02:21.450389+00:00",
+  "updated_at_utc": "2027-01-01T17:12:24.527046+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 4666,
+  "total_slots_indexed": 4674,
   "total_programs_indexed": 8975,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 14773,
+    "unique_kids": 14778,
     "conflicts": 0
   },
   "channels": {
@@ -67,7 +67,7 @@
     },
     "anime-live": {
       "file": "channels/anime-live.json",
-      "slots": 124,
+      "slots": 126,
       "programs": 352,
       "live_vod_keys": 131,
       "unique_kids": 777
@@ -95,21 +95,21 @@
     },
     "asia-drama": {
       "file": "channels/asia-drama.json",
-      "slots": 206,
+      "slots": 207,
       "programs": 205,
       "live_vod_keys": 48,
       "unique_kids": 349
     },
     "asia-drama-2": {
       "file": "channels/asia-drama-2.json",
-      "slots": 204,
+      "slots": 205,
       "programs": 241,
       "live_vod_keys": 61,
       "unique_kids": 433
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
-      "slots": 152,
+      "slots": 153,
       "programs": 175,
       "live_vod_keys": 46,
       "unique_kids": 324
@@ -123,14 +123,14 @@
     },
     "asia-love-comedy": {
       "file": "channels/asia-love-comedy.json",
-      "slots": 119,
+      "slots": 120,
       "programs": 221,
       "live_vod_keys": 46,
       "unique_kids": 388
     },
     "asia-loveromance": {
       "file": "channels/asia-loveromance.json",
-      "slots": 128,
+      "slots": 129,
       "programs": 212,
       "live_vod_keys": 51,
       "unique_kids": 373
@@ -165,7 +165,7 @@
     },
     "chinese-drama": {
       "file": "channels/chinese-drama.json",
-      "slots": 160,
+      "slots": 161,
       "programs": 222,
       "live_vod_keys": 57,
       "unique_kids": 407
@@ -307,8 +307,8 @@
       "file": "channels/lovecomedy-anime.json",
       "slots": 62,
       "programs": 202,
-      "live_vod_keys": 109,
-      "unique_kids": 371
+      "live_vod_keys": 114,
+      "unique_kids": 376
     },
     "mahjong": {
       "file": "channels/mahjong.json",
@@ -1318,11 +1318,13 @@
     "8frzP5a5wgx3Bm": "anime-live",
     "8frzPgjmsNAhe7": "anime-live",
     "8fwPtxhgAU8UTh": "anime-live",
+    "8fwPuGHX8Jjogs": "anime-live",
     "8fwPuZN3djAx8f": "anime-live",
     "8fwPxJ7TsWkdRy": "anime-live",
     "8fwPxbhJqMMxf9": "anime-live",
     "8fwPyCrzm2ad7V": "anime-live",
     "8fwPyWSqisBxLf": "anime-live",
+    "8fwQZmPjPk6uXm": "anime-live",
     "8fwQd6oX6nj4W3": "anime-live",
     "8fwQdQPN4dLPjD": "anime-live",
     "8fwQdhyD2TwixP": "anime-live",
@@ -1556,6 +1558,7 @@
     "8cZnC8ipgPMhZ1": "asia-drama",
     "8cZnrwQsufL8d5": "asia-drama",
     "8v6LzsVnQnUbod": "asia-drama",
+    "8xENe31vGVYruV": "asia-drama",
     "8xENe3YQQY3M6o": "asia-drama",
     "8xENhg9U1W9nym": "asia-drama",
     "8xENhybPuDPgL7": "asia-drama",
@@ -1798,6 +1801,7 @@
     "9B9iHxCx2cWyxK": "asia-drama-2",
     "9B9iHxV4ypVaQP": "asia-drama-2",
     "9B9iJFnnzT8KBV": "asia-drama-2",
+    "9B9iJG4uwf6udZ": "asia-drama-2",
     "9B9iJZNdxHjeQf": "asia-drama-2",
     "9B9iJZdZX9om75": "asia-drama-2",
     "9B9iJrNqfifLaT": "asia-drama-2",
@@ -1972,6 +1976,7 @@
     "8xENgmmufYnqxK": "asia-drama-4",
     "8xENh55qJBB5Rq": "asia-drama-4",
     "8xENhNfgG1nQf1": "asia-drama-4",
+    "8xENhgFXDrPjtB": "asia-drama-4",
     "8xEPL4Yk5dictX": "asia-drama-4",
     "8xEPLfiS1JwHLs": "asia-drama-4",
     "8xEPLyJGy9Yca3": "asia-drama-4",
@@ -2290,6 +2295,7 @@
     "9B9jcfE8UGGB1q": "asia-love-comedy",
     "9B9jcxZ3sEoPYb": "asia-love-comedy",
     "9B9jcxoyS6sWF1": "asia-love-comedy",
+    "9B9jdG8tq5Qimm": "asia-love-comedy",
     "9B9jdGPpPwUqUB": "asia-love-comedy",
     "9B9kJgFZYtfvzb": "asia-love-comedy",
     "9B9kyUwcnAeN4f": "asia-love-comedy",
@@ -2457,6 +2463,7 @@
     "A5XfkWWuu9RBs5": "asia-loveromance",
     "A5Xfkp6krz2X6F": "asia-loveromance",
     "A5Xfm7gbppdrKR": "asia-loveromance",
+    "A5XfmRGSnfFBYb": "asia-loveromance",
     "A5Xfn2t3uPabYj": "asia-loveromance",
     "A5Xfp9WYa2eg4X": "asia-loveromance",
     "A5XfpT6PXsG1Hh": "asia-loveromance",
@@ -2654,6 +2661,7 @@
     "8fs14oqX1pxPDh": "chinese-drama",
     "8fs1igwiyvsJQ7": "chinese-drama",
     "8xENdRpk9UE3SP": "chinese-drama",
+    "8xENdjQb7JqNfZ": "chinese-drama",
     "8xENdjpeVF1LYo": "chinese-drama",
     "8xENfFxKUKX82T": "chinese-drama",
     "8xENfYvjoDHjK5": "chinese-drama",
