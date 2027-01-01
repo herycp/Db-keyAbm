@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T21:22:52.418376+00:00",
+  "updated_at_utc": "2027-01-01T21:32:21.382715+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 4716,
+  "total_slots_indexed": 4725,
   "total_programs_indexed": 8975,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 14984,
+    "unique_kids": 14997,
     "conflicts": 0
   },
   "channels": {
@@ -67,10 +67,10 @@
     },
     "anime-live": {
       "file": "channels/anime-live.json",
-      "slots": 127,
+      "slots": 128,
       "programs": 352,
-      "live_vod_keys": 173,
-      "unique_kids": 790
+      "live_vod_keys": 185,
+      "unique_kids": 802
     },
     "anime-live2": {
       "file": "channels/anime-live2.json",
@@ -207,7 +207,7 @@
     },
     "drama-4": {
       "file": "channels/drama-4.json",
-      "slots": 176,
+      "slots": 177,
       "programs": 47,
       "live_vod_keys": 19,
       "unique_kids": 68
@@ -228,7 +228,7 @@
     },
     "family-anime-3": {
       "file": "channels/family-anime-3.json",
-      "slots": 33,
+      "slots": 34,
       "programs": 193,
       "live_vod_keys": 87,
       "unique_kids": 315
@@ -256,21 +256,21 @@
     },
     "isekai-anime": {
       "file": "channels/isekai-anime.json",
-      "slots": 59,
+      "slots": 60,
       "programs": 232,
       "live_vod_keys": 71,
       "unique_kids": 389
     },
     "isekai-anime-2": {
       "file": "channels/isekai-anime-2.json",
-      "slots": 49,
+      "slots": 50,
       "programs": 240,
       "live_vod_keys": 75,
       "unique_kids": 413
     },
     "isekai-anime-3": {
       "file": "channels/isekai-anime-3.json",
-      "slots": 59,
+      "slots": 60,
       "programs": 208,
       "live_vod_keys": 85,
       "unique_kids": 351
@@ -284,7 +284,7 @@
     },
     "k-world": {
       "file": "channels/k-world.json",
-      "slots": 196,
+      "slots": 197,
       "programs": 137,
       "live_vod_keys": 36,
       "unique_kids": 240
@@ -314,8 +314,8 @@
       "file": "channels/mahjong.json",
       "slots": 5,
       "programs": 157,
-      "live_vod_keys": 34,
-      "unique_kids": 177
+      "live_vod_keys": 35,
+      "unique_kids": 178
     },
     "mahjong-2": {
       "file": "channels/mahjong-2.json",
@@ -340,7 +340,7 @@
     },
     "news-plus": {
       "file": "channels/news-plus.json",
-      "slots": 366,
+      "slots": 367,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -396,7 +396,7 @@
     },
     "shinchan": {
       "file": "channels/shinchan.json",
-      "slots": 90,
+      "slots": 91,
       "programs": 73,
       "live_vod_keys": 90,
       "unique_kids": 108
@@ -1338,6 +1338,7 @@
     "8gVswsRcmKfyX5": "anime-live",
     "8j5kGaDhgAfYDD": "anime-live",
     "8j5kGsoYe1GsSP": "anime-live",
+    "8j5kHBPPbqtCfZ": "anime-live",
     "8j5kwNukuSdyHH": "anime-live",
     "8j5kwgVbsHFJWT": "anime-live",
     "91MzCReDeFTfvP": "anime-live",
@@ -3469,6 +3470,7 @@
     "AFJf2pT7Gy7UgF": "drama-4",
     "AFJf2pU73KGTjV": "drama-4",
     "AFJf2pUbvVLxG7": "drama-4",
+    "AFJf2pV6ofRSnj": "drama-4",
     "AFJf382xEoiouR": "drama-4",
     "AFJf383T7yoJS3": "drama-4",
     "AFJf383x19snxf": "drama-4",
@@ -3757,6 +3759,7 @@
     "9LvhUoZmvV25nw": "family-anime-3",
     "9LvhV6svsEeGpf": "family-anime-3",
     "9LvhVQxwUgFFCB": "family-anime-3",
+    "9LvhVhfX96ubdZ": "family-anime-3",
     "9LvhW1PpeihyGB": "family-anime-3",
     "9LvhXDseNiZJ8P": "family-anime-3",
     "9LvhXXwsHpzB27": "family-anime-3",
@@ -3804,6 +3807,7 @@
     "8j5kxanNL9wtFR": "isekai-anime",
     "8j5kyBx4FqAYhm": "isekai-anime",
     "8j5kyVXuDfmsvw": "isekai-anime",
+    "8j5kzQHS7BbscT": "isekai-anime",
     "91MzFmStamGpwq": "isekai-anime",
     "9HhvEnmLGgVSj9": "isekai-anime",
     "9LvhWd2aHPaow5": "isekai-anime",
@@ -3853,6 +3857,7 @@
     "8fwPw5edMFL631": "isekai-anime-2",
     "8fwPwgYtboLUym": "isekai-anime-2",
     "8fwPwz8jZdwpCw": "isekai-anime-2",
+    "8fwPxHiaXUZ9S7": "isekai-anime-2",
     "8fwQbHAzer5rej": "isekai-anime-2",
     "8fwQbakqcghBsu": "isekai-anime-2",
     "8fwQcVEwq5Jv3q": "isekai-anime-2",
@@ -3900,6 +3905,7 @@
     "8j5kGshDdUAkiK": "isekai-anime-3",
     "8j5kHBH4bJn5wV": "isekai-anime-3",
     "8j5kHUruZ9PRAf": "isekai-anime-3",
+    "8j5kHnSkWyzkPq": "isekai-anime-3",
     "8j5kJhBnXKkFYj": "isekai-anime-3",
     "8j5kJzmdVAMamu": "isekai-anime-3",
     "8j5kKJMUSzxv15": "isekai-anime-3",
@@ -4141,6 +4147,7 @@
     "AkdckARcdEmL79": "k-world",
     "AkdckTQ9YF6q8b": "k-world",
     "AkdckTU13G58Mm": "k-world",
+    "Akdckkzzwb8B9H": "k-world",
     "Akdcm4poxvDBzX": "k-world",
     "AkdcmNFXgWJmsd": "k-world",
     "AkdcnHdu587LBq": "k-world",
@@ -4395,6 +4402,7 @@
     "9Rg58ShDBxqjuZ": "news-plus",
     "9Rg58SuvNBVFWP": "news-plus",
     "9Rg58jXVWqpAw9": "news-plus",
+    "9Rg58kXFyYL4KR": "news-plus",
     "9Rg5935qicfCSB": "news-plus",
     "9Rg593Q1FApBZq": "news-plus",
     "9Rg593gSazS5Gs": "news-plus",
@@ -4962,6 +4970,7 @@
     "9xmejTmpwTrBkK": "shinchan",
     "9xmejTprUZW8kX": "shinchan",
     "9xmejm9FrTxnFh": "shinchan",
+    "9xmek47iPYhHod": "shinchan",
     "9xmek4KCv8ypiB": "shinchan",
     "9xmek4X84yxTtK": "shinchan",
     "9xmek4x4KYF3vP": "shinchan",
