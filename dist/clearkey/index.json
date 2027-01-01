@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T02:42:26.009890+00:00",
+  "updated_at_utc": "2027-01-01T02:52:22.247844+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4442,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 14320,
+    "unique_kids": 14339,
     "conflicts": 0
   },
   "channels": {
@@ -13,8 +13,8 @@
       "file": "channels/00s-anime-1.json",
       "slots": 77,
       "programs": 141,
-      "live_vod_keys": 73,
-      "unique_kids": 241
+      "live_vod_keys": 75,
+      "unique_kids": 243
     },
     "80s-anime-1": {
       "file": "channels/80s-anime-1.json",
@@ -111,8 +111,8 @@
       "file": "channels/asia-drama-4.json",
       "slots": 144,
       "programs": 155,
-      "live_vod_keys": 55,
-      "unique_kids": 312
+      "live_vod_keys": 57,
+      "unique_kids": 314
     },
     "asia-historical": {
       "file": "channels/asia-historical.json",
@@ -265,8 +265,8 @@
       "file": "channels/isekai-anime-2.json",
       "slots": 46,
       "programs": 217,
-      "live_vod_keys": 73,
-      "unique_kids": 400
+      "live_vod_keys": 86,
+      "unique_kids": 413
     },
     "isekai-anime-3": {
       "file": "channels/isekai-anime-3.json",
@@ -384,7 +384,7 @@
       "file": "channels/poker.json",
       "slots": 89,
       "programs": 48,
-      "live_vod_keys": 38,
+      "live_vod_keys": 39,
       "unique_kids": 73
     },
     "rizin": {
@@ -412,8 +412,8 @@
       "file": "channels/special-plus.json",
       "slots": 57,
       "programs": 101,
-      "live_vod_keys": 47,
-      "unique_kids": 136
+      "live_vod_keys": 49,
+      "unique_kids": 138
     },
     "special-plus-2": {
       "file": "channels/special-plus-2.json",
