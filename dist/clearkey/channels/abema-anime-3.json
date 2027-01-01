@@ -1,10 +1,10 @@
 {
   "channel_id": "abema-anime-3",
-  "updated_at_utc": "2027-01-01T15:12:20.063076+00:00",
+  "updated_at_utc": "2027-01-01T15:22:27.062239+00:00",
   "total_slots": 80,
   "total_programs": 373,
-  "total_live_vod_keys": 53,
-  "total_unique_kids": 572,
+  "total_live_vod_keys": 56,
+  "total_unique_kids": 575,
   "slots": {
     "8cZ1yMviJNgeEK": {
       "slot_id": "8cZ1yMviJNgeEK",
@@ -7709,6 +7709,11 @@
       "kty": "oct"
     },
     {
+      "kid": "52nlziLtQ2OrulBVUjIVXw",
+      "k": "bs4lcrRiSJyqsQ_ItVaJoA",
+      "kty": "oct"
+    },
+    {
       "kid": "76q0zOxJQCyGBeos6hsBEw",
       "k": "Ar6Y6GrISMeUXsjleXwcbA",
       "kty": "oct"
@@ -7754,8 +7759,18 @@
       "kty": "oct"
     },
     {
+      "kid": "Jh8eyQsFQwyeHr9wJcsbdA",
+      "k": "sLHQfcFaQFedJm7w_UuF9w",
+      "kty": "oct"
+    },
+    {
       "kid": "K5exnSRYRv6blGJw43sLQA",
       "k": "tj39kiZfQPCSHb1ENOTUew",
+      "kty": "oct"
+    },
+    {
+      "kid": "LltJaVkkQpa412ozKvYAEQ",
+      "k": "ciVclcpTQt-XLQQePA2HuQ",
       "kty": "oct"
     },
     {
@@ -7959,6 +7974,7 @@
     "1EH8XpANTx2XuOGI98_mrQ": "Z5ePF_8BTLKq16eYynLuUA",
     "1ME76LpmRtCdYlwiAkQ36A": "wBXxx7ziRByJ8g7zb3Lv_A",
     "4h8qVkpqRSW8fkk3H7KNAg": "Y6v8Zd6DTCSkxyCishwW_g",
+    "52nlziLtQ2OrulBVUjIVXw": "bs4lcrRiSJyqsQ_ItVaJoA",
     "76q0zOxJQCyGBeos6hsBEw": "Ar6Y6GrISMeUXsjleXwcbA",
     "7Y27kRXvTK6l8Ijf7TvqFw": "qm7067pSR0yR69Oqsi-4KQ",
     "9DXgVv1fRPOLbkg8B-OFkQ": "AY1JPVIERLuzpLwa_YbqAQ",
@@ -7968,7 +7984,9 @@
     "BcUBqvpGTRKuDv2s7CEYXw": "9J1PRvXQQb6WnqwFMZ30Sw",
     "FMFgDUL1Ts2gRoPJ8itl7w": "ZSrrirprR9yW8LvIEXPlUQ",
     "HkMta0xPRv6aePEA8is30w": "cUg9GqSsQNOFq82WyNb_2A",
+    "Jh8eyQsFQwyeHr9wJcsbdA": "sLHQfcFaQFedJm7w_UuF9w",
     "K5exnSRYRv6blGJw43sLQA": "tj39kiZfQPCSHb1ENOTUew",
+    "LltJaVkkQpa412ozKvYAEQ": "ciVclcpTQt-XLQQePA2HuQ",
     "ONstpdgkRCCiOdterxcdDQ": "67eZqqI7TUyaPnsPSIJEeQ",
     "Ogti92A9QLaKo_r2GjtfsQ": "xrN2uDsrQReV2DAwKqo9FA",
     "PG7cD2uaTyCVBpZP937C2w": "PFaFDY5wSvSu4FvF3sQpEg",
