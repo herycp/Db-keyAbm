@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T06:32:34.865282+00:00",
+  "updated_at_utc": "2027-01-01T06:42:19.316105+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4492,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 14444,
+    "unique_kids": 14450,
     "conflicts": 0
   },
   "channels": {
@@ -111,8 +111,8 @@
       "file": "channels/asia-drama-4.json",
       "slots": 146,
       "programs": 155,
-      "live_vod_keys": 58,
-      "unique_kids": 315
+      "live_vod_keys": 60,
+      "unique_kids": 317
     },
     "asia-historical": {
       "file": "channels/asia-historical.json",
@@ -167,8 +167,8 @@
       "file": "channels/chinese-drama.json",
       "slots": 155,
       "programs": 196,
-      "live_vod_keys": 70,
-      "unique_kids": 393
+      "live_vod_keys": 73,
+      "unique_kids": 396
     },
     "conan": {
       "file": "channels/conan.json",
@@ -286,8 +286,8 @@
       "file": "channels/k-world.json",
       "slots": 191,
       "programs": 124,
-      "live_vod_keys": 47,
-      "unique_kids": 233
+      "live_vod_keys": 48,
+      "unique_kids": 234
     },
     "keirin-auto": {
       "file": "channels/keirin-auto.json",
