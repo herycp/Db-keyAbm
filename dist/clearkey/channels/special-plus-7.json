@@ -1,10 +1,10 @@
 {
   "channel_id": "special-plus-7",
-  "updated_at_utc": "2027-01-01T16:12:22.967790+00:00",
+  "updated_at_utc": "2027-01-01T16:22:37.834682+00:00",
   "total_slots": 44,
   "total_programs": 185,
-  "total_live_vod_keys": 79,
-  "total_unique_kids": 386,
+  "total_live_vod_keys": 82,
+  "total_unique_kids": 389,
   "slots": {
     "8jGpddLVaHhNxw": {
       "slot_id": "8jGpddLVaHhNxw",
@@ -5831,6 +5831,11 @@
       "kty": "oct"
     },
     {
+      "kid": "Grm_sHMHT6Cur_Fzhnb22A",
+      "k": "s91385oLScmwzK-mxmyTdg",
+      "kty": "oct"
+    },
+    {
       "kid": "I3RO39k9R9O4d1unpgTdbA",
       "k": "W0GC5osYSvOzZi0lMGZlkw",
       "kty": "oct"
@@ -5991,6 +5996,11 @@
       "kty": "oct"
     },
     {
+      "kid": "htIOzuy1Sumh_6OBZtO3kw",
+      "k": "R0OxKiSuQMSJZgDo1jABAw",
+      "kty": "oct"
+    },
+    {
       "kid": "jVyTwyNDR-SyorBZZBH0pQ",
       "k": "gzTnUtfTRu2-DHFJGuuGlA",
       "kty": "oct"
@@ -5998,6 +6008,11 @@
     {
       "kid": "k31sKzXTRAu5aewva-RzNw",
       "k": "HCm2eK0yStqkOd4MLAVMXA",
+      "kty": "oct"
+    },
+    {
+      "kid": "k7VeT9wXR82VZTvKL1u4LA",
+      "k": "cj1f9R61S7-avJ-iVVpTbg",
       "kty": "oct"
     },
     {
@@ -6135,6 +6150,7 @@
     "E7hn7prXQaiX7OY2WRCUBA": "DJ_P1lZsTCykmXdvvCwjBg",
     "FhxorzIFT8yxUNslMqD4XA": "L_zR-JSXRYmCV88DvTAfVQ",
     "FsGd07QzS9uRdPd1CfGgYw": "E9O5dLfzQGqK5S_aHDzriw",
+    "Grm_sHMHT6Cur_Fzhnb22A": "s91385oLScmwzK-mxmyTdg",
     "I3RO39k9R9O4d1unpgTdbA": "W0GC5osYSvOzZi0lMGZlkw",
     "IMj2hbqJTvWTUcHTUGFmOQ": "Sx916D4lQGelXc_Fhq1utA",
     "JlZYxjdcSxqzFtXj6XrA_w": "qEwYNhQMQqqD-ZOgiKRf3g",
@@ -6167,8 +6183,10 @@
     "h8P4aJjkQ5qIwYcneNNH5g": "J5TzY2yhRDaSWVLfG-EaQg",
     "hHJqB0S7SZ6mqxBM10Y5sw": "NoBVS_1CTL6zgJtA0qmXQg",
     "hIB7XamlRSyd1CrEyI0qQA": "7lV92OG1QAG0Fqnib9l8ww",
+    "htIOzuy1Sumh_6OBZtO3kw": "R0OxKiSuQMSJZgDo1jABAw",
     "jVyTwyNDR-SyorBZZBH0pQ": "gzTnUtfTRu2-DHFJGuuGlA",
     "k31sKzXTRAu5aewva-RzNw": "HCm2eK0yStqkOd4MLAVMXA",
+    "k7VeT9wXR82VZTvKL1u4LA": "cj1f9R61S7-avJ-iVVpTbg",
     "k7zr6RnfRQSx9OXHXq3uXQ": "UtA0916_S96MAvh-8lx9wQ",
     "krIzeHvyStGgeboFx6OPeg": "hRRAp-4eRoy17Sj8SVSGMQ",
     "m1wfsRuvRsOcbP0TllptHQ": "-sL3q_lPThyd78IIa3jNBQ",
