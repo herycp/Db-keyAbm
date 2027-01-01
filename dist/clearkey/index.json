@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T23:12:18.520959+00:00",
+  "updated_at_utc": "2027-01-01T23:22:20.880881+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4753,
   "total_programs_indexed": 8975,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 15093,
+    "unique_kids": 15111,
     "conflicts": 0
   },
   "channels": {
@@ -62,7 +62,7 @@
       "file": "channels/abema-special.json",
       "slots": 95,
       "programs": 92,
-      "live_vod_keys": 41,
+      "live_vod_keys": 42,
       "unique_kids": 175
     },
     "anime-live": {
@@ -181,8 +181,8 @@
       "file": "channels/dailylife-anime.json",
       "slots": 55,
       "programs": 236,
-      "live_vod_keys": 106,
-      "unique_kids": 446
+      "live_vod_keys": 118,
+      "unique_kids": 458
     },
     "doraemon": {
       "file": "channels/doraemon.json",
@@ -237,8 +237,8 @@
       "file": "channels/fighting-sports.json",
       "slots": 4,
       "programs": 45,
-      "live_vod_keys": 19,
-      "unique_kids": 56
+      "live_vod_keys": 20,
+      "unique_kids": 57
     },
     "fishing": {
       "file": "channels/fishing.json",
@@ -293,8 +293,8 @@
       "file": "channels/keirin-auto.json",
       "slots": 0,
       "programs": 1,
-      "live_vod_keys": 8,
-      "unique_kids": 12
+      "live_vod_keys": 9,
+      "unique_kids": 13
     },
     "late-night-anime": {
       "file": "channels/late-night-anime.json",
@@ -307,8 +307,8 @@
       "file": "channels/lovecomedy-anime.json",
       "slots": 62,
       "programs": 202,
-      "live_vod_keys": 114,
-      "unique_kids": 376
+      "live_vod_keys": 118,
+      "unique_kids": 380
     },
     "mahjong": {
       "file": "channels/mahjong.json",
