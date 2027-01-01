@@ -1,9 +1,9 @@
 {
   "channel_id": "motor-sport",
-  "updated_at_utc": "2027-01-01T15:42:21.480012+00:00",
+  "updated_at_utc": "2027-01-01T15:52:42.564195+00:00",
   "total_slots": 1,
   "total_programs": 13,
-  "total_live_vod_keys": 1,
+  "total_live_vod_keys": 6,
   "total_unique_kids": 14,
   "slots": {
     "9QBhJLcJEoP4e3": {
@@ -164,23 +164,48 @@
   },
   "live_vod_keys": [
     {
+      "kid": "7JSx17_LR0CEJzQEuSF7tQ",
+      "k": "0VncH8SATma0GEc8nMM4yw",
+      "kty": "oct"
+    },
+    {
+      "kid": "KuhrGuUKQ86o_Z7hQwmc7Q",
+      "k": "GcAhh6UcRECKvoSDOLz7HA",
+      "kty": "oct"
+    },
+    {
+      "kid": "PxpbRjaEScqCSeGnvcnN2A",
+      "k": "UYJF6Np4RWOZ0BqX-c5gbQ",
+      "kty": "oct"
+    },
+    {
+      "kid": "esuL74rkRmqOu0xB90fmYw",
+      "k": "nMMXt1yxRcuUId-5hujISQ",
+      "kty": "oct"
+    },
+    {
+      "kid": "pSPQHQs6RZGOC6Rzl8hiOQ",
+      "k": "Lz9IAIafSVed8hRJ3r53VQ",
+      "kty": "oct"
+    },
+    {
       "kid": "sB3IsAHRTOqY6GP6URprkg",
       "k": "8iym9XLdQjOzH0-oY78xmA",
       "kty": "oct"
     }
   ],
   "kid_index": {
+    "7JSx17_LR0CEJzQEuSF7tQ": "0VncH8SATma0GEc8nMM4yw",
+    "KuhrGuUKQ86o_Z7hQwmc7Q": "GcAhh6UcRECKvoSDOLz7HA",
+    "PxpbRjaEScqCSeGnvcnN2A": "UYJF6Np4RWOZ0BqX-c5gbQ",
+    "esuL74rkRmqOu0xB90fmYw": "nMMXt1yxRcuUId-5hujISQ",
+    "pSPQHQs6RZGOC6Rzl8hiOQ": "Lz9IAIafSVed8hRJ3r53VQ",
     "sB3IsAHRTOqY6GP6URprkg": "8iym9XLdQjOzH0-oY78xmA",
     "BCjio8ZdTtqRvfm2lKOOfQ": "-5KV4otMTk6AhMFODT0FOw",
     "SzxSPMbjTr-qFRpSKbFGOA": "Atnhq9Y8QsGFnVoHISUUng",
     "fA0NLR1dQFSX1HblU5t8dw": "aUJtvMNXROC7iEZxZAmD_Q",
-    "KuhrGuUKQ86o_Z7hQwmc7Q": "GcAhh6UcRECKvoSDOLz7HA",
     "QQg34bNJQLSMYwjyTxfuJA": "wokjWtFjTSmLcGOip0Rcgw",
     "pryjUaKSSU6ITxXRJBZ9Eg": "p3lafSSoTgSYd-JqI1X2nA",
-    "PxpbRjaEScqCSeGnvcnN2A": "UYJF6Np4RWOZ0BqX-c5gbQ",
-    "pSPQHQs6RZGOC6Rzl8hiOQ": "Lz9IAIafSVed8hRJ3r53VQ",
-    "esuL74rkRmqOu0xB90fmYw": "nMMXt1yxRcuUId-5hujISQ",
-    "7JSx17_LR0CEJzQEuSF7tQ": "0VncH8SATma0GEc8nMM4yw",
     "U4s1wqSySaqjTn583prX9w": "GEotlj51RGGfqJdLCEZz2A",
     "aTZ0pvpMQ7-xgLX3yJIu0g": "Sao5FUDfRAa4v44L-NqCLQ",
     "hmUcN4GbShSmTc4-cV89ZQ": "HElhXrjtSGiv8MRqqmz1Yw"
