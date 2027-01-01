@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T12:32:25.782577+00:00",
+  "updated_at_utc": "2027-01-01T12:42:21.378367+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4593,
   "total_programs_indexed": 7921,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 14616,
+    "unique_kids": 14619,
     "conflicts": 0
   },
   "channels": {
@@ -146,8 +146,8 @@
       "file": "channels/boatrace.json",
       "slots": 6,
       "programs": 21,
-      "live_vod_keys": 18,
-      "unique_kids": 43
+      "live_vod_keys": 19,
+      "unique_kids": 44
     },
     "bungosd": {
       "file": "channels/bungosd.json",
@@ -370,15 +370,15 @@
       "file": "channels/pokemon-1.json",
       "slots": 95,
       "programs": 86,
-      "live_vod_keys": 46,
-      "unique_kids": 194
+      "live_vod_keys": 47,
+      "unique_kids": 195
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
       "slots": 47,
       "programs": 211,
-      "live_vod_keys": 44,
-      "unique_kids": 314
+      "live_vod_keys": 45,
+      "unique_kids": 315
     },
     "poker": {
       "file": "channels/poker.json",
