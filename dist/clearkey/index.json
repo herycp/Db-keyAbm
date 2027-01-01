@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T16:32:33.404746+00:00",
+  "updated_at_utc": "2027-01-01T16:42:42.288568+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4661,
   "total_programs_indexed": 8975,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 14748,
+    "unique_kids": 14756,
     "conflicts": 0
   },
   "channels": {
@@ -167,8 +167,8 @@
       "file": "channels/chinese-drama.json",
       "slots": 160,
       "programs": 222,
-      "live_vod_keys": 54,
-      "unique_kids": 404
+      "live_vod_keys": 57,
+      "unique_kids": 407
     },
     "conan": {
       "file": "channels/conan.json",
@@ -300,8 +300,8 @@
       "file": "channels/late-night-anime.json",
       "slots": 57,
       "programs": 255,
-      "live_vod_keys": 96,
-      "unique_kids": 428
+      "live_vod_keys": 100,
+      "unique_kids": 432
     },
     "lovecomedy-anime": {
       "file": "channels/lovecomedy-anime.json",
@@ -349,8 +349,8 @@
       "file": "channels/njpw.json",
       "slots": 2,
       "programs": 219,
-      "live_vod_keys": 68,
-      "unique_kids": 255
+      "live_vod_keys": 69,
+      "unique_kids": 256
     },
     "noah": {
       "file": "channels/noah.json",
