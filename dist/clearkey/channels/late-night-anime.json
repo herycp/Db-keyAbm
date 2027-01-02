@@ -1,9 +1,9 @@
 {
   "channel_id": "late-night-anime",
-  "updated_at_utc": "2027-01-02T14:32:18.245937+00:00",
+  "updated_at_utc": "2027-01-02T14:42:19.258611+00:00",
   "total_slots": 64,
   "total_programs": 303,
-  "total_live_vod_keys": 92,
+  "total_live_vod_keys": 91,
   "total_unique_kids": 471,
   "slots": {
     "8conPJ1Vc88jfM": {
@@ -4502,6 +4502,11 @@
           "kid": "5T88X99sQyq0a2HK4PmoTQ",
           "k": "g2hANcrzTTu2dxoElwQHaQ",
           "kty": "oct"
+        },
+        {
+          "kid": "y4pON52HR6GO5Dk9lEWdLA",
+          "k": "F-e7Ncb4QKyCyA22HAw5cg",
+          "kty": "oct"
         }
       ],
       "last_slot_end": 0
@@ -7984,11 +7989,6 @@
       "kty": "oct"
     },
     {
-      "kid": "y4pON52HR6GO5Dk9lEWdLA",
-      "k": "F-e7Ncb4QKyCyA22HAw5cg",
-      "kty": "oct"
-    },
-    {
       "kid": "yqWL_X6uTL6iatXJJKRXlw",
       "k": "bbEFEzRLT1aVaBcVEcFq1g",
       "kty": "oct"
@@ -8085,7 +8085,6 @@
     "vcTp5xY1QSWNigjFGnqUgg": "unSEjOQuQWaQ67eMr-Yklw",
     "xDndGKkrQZS2Fdy_uMdztg": "0H1ZClC2SR2bEXTiwaKfXg",
     "xnP0mgUlQC-xX-QWHhOEtA": "mFB8fhYrTj-jZe8nCjhFCQ",
-    "y4pON52HR6GO5Dk9lEWdLA": "F-e7Ncb4QKyCyA22HAw5cg",
     "yqWL_X6uTL6iatXJJKRXlw": "bbEFEzRLT1aVaBcVEcFq1g",
     "gO1DoRVFT-ySj_VXgCSZsA": "1TlxcNbcRsWlLdapM_D77A",
     "Fm6qVSxVS8qWqfvzDhVaCQ": "7ZxtXjDYQ9qTAhsTRTZ-Eg",
@@ -8114,6 +8113,7 @@
     "W4dgGTJqR0-hrHvpxo_rxA": "nS6nxhNkSxq_nN4TPRQt8Q",
     "90ZnuMFmQo6qFButJ8HMQw": "bbLofZcURSCN160ITHtkog",
     "5T88X99sQyq0a2HK4PmoTQ": "g2hANcrzTTu2dxoElwQHaQ",
+    "y4pON52HR6GO5Dk9lEWdLA": "F-e7Ncb4QKyCyA22HAw5cg",
     "QeFi1G8SSYSOU4Zzf8ncsQ": "O3PebCEzRmmVQBSEknvqEg",
     "mB5-1GI-Rd2WrckbxLEWfw": "ql1I0bQfSbu89CSpy-nd3A",
     "ClFZEH0bTE6Rn2wDgN_kTw": "55COmJyMSsOpIrZN8PjxqA",

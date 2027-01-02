@@ -1,9 +1,9 @@
 {
   "channel_id": "asia-drama",
-  "updated_at_utc": "2027-01-02T14:32:18.245937+00:00",
-  "total_slots": 215,
+  "updated_at_utc": "2027-01-02T14:42:19.258611+00:00",
+  "total_slots": 216,
   "total_programs": 221,
-  "total_live_vod_keys": 44,
+  "total_live_vod_keys": 43,
   "total_unique_kids": 367,
   "slots": {
     "8cZ1zHhsWyjj2o": {
@@ -677,6 +677,16 @@
         {
           "kid": "mIwZUnh8QieFmmQQX2WM3A",
           "k": "yC8nX-aOS2-IAKwcCDGbNA",
+          "kty": "oct"
+        }
+      ]
+    },
+    "8xENgTgfyCRWis": {
+      "slot_id": "8xENgTgfyCRWis",
+      "keys": [
+        {
+          "kid": "Lrt4lnYySbKF3e3iCqVD8g",
+          "k": "hNo7LcL_QrSBI0QIyiM7XQ",
           "kty": "oct"
         }
       ]
@@ -3425,6 +3435,11 @@
           "kty": "oct"
         },
         {
+          "kid": "c8WUvNeSQkukyc4yx39UaQ",
+          "k": "kGm1Nj1hQ9e8N6fU0J7GXQ",
+          "kty": "oct"
+        },
+        {
           "kid": "dE3HVO5jRheLD2k1B8IgUQ",
           "k": "woeu1QLAQMafDP5GQ0BK6g",
           "kty": "oct"
@@ -5652,11 +5667,6 @@
       "kty": "oct"
     },
     {
-      "kid": "c8WUvNeSQkukyc4yx39UaQ",
-      "k": "kGm1Nj1hQ9e8N6fU0J7GXQ",
-      "kty": "oct"
-    },
-    {
       "kid": "cTyaT6sHRuGovey3MwoOYQ",
       "k": "x1eSWoIGQw-M_9mztqLamQ",
       "kty": "oct"
@@ -5769,7 +5779,6 @@
     "_iZs6Fg-QnSJVsGs6dHkPQ": "JlcYILi_T-etyd2LBSrmoQ",
     "a0KBNScJTp2h2faZ2wJcBA": "d9LsOjQ2T5q-kWtT9UWUmw",
     "bBDxZZE2TD-YlTQGoM6tfA": "w8p4GcckTRKabu81B-IEfA",
-    "c8WUvNeSQkukyc4yx39UaQ": "kGm1Nj1hQ9e8N6fU0J7GXQ",
     "cTyaT6sHRuGovey3MwoOYQ": "x1eSWoIGQw-M_9mztqLamQ",
     "eS0lOq75S826_xTPjKxu6g": "BeT1txWRQhyMp2kROX0VJg",
     "gFISN08ORwuIzkpwvTKo7Q": "vosGFh8hSZGlo4WjbG2H3A",
@@ -5833,6 +5842,7 @@
     "XG2L7-JPRI6IeN8okKbgVQ": "OHaZYia2SVOMvf7gVAYazQ",
     "ZQbxIFk8TEKYtAVHdrt0Pg": "2NwtIa2zTueJAYLZIgwKoA",
     "Z_Mj8QbZTsSX0Y79twVvJA": "daRA2m8LSIGcfasuSeYbAA",
+    "c8WUvNeSQkukyc4yx39UaQ": "kGm1Nj1hQ9e8N6fU0J7GXQ",
     "dE3HVO5jRheLD2k1B8IgUQ": "woeu1QLAQMafDP5GQ0BK6g",
     "iYrRcxTeTKqug2kZiJBATw": "1VxTWmK_QBiCGJ4etVagmw",
     "m5TuzROoRKC7cVU0e87bSA": "faV2-2CoSLOrpntxj3-_6Q",

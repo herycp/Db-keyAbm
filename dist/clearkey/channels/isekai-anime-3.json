@@ -1,9 +1,9 @@
 {
   "channel_id": "isekai-anime-3",
-  "updated_at_utc": "2027-01-02T14:32:18.245937+00:00",
+  "updated_at_utc": "2027-01-02T14:42:19.258611+00:00",
   "total_slots": 64,
   "total_programs": 256,
-  "total_live_vod_keys": 86,
+  "total_live_vod_keys": 85,
   "total_unique_kids": 364,
   "slots": {
     "8cZ1xTUAF9jjoV": {
@@ -4709,6 +4709,11 @@
           "kty": "oct"
         },
         {
+          "kid": "MnqhXnH1Ry-LRZS-18h_Qw",
+          "k": "nvYXpSjUQuaok4flnwvHhg",
+          "kty": "oct"
+        },
+        {
           "kid": "Tf6er1tOSJuEoHFEA8dzyw",
           "k": "AHXjj-kuRmuW1g2Mg7xkXg",
           "kty": "oct"
@@ -7292,11 +7297,6 @@
       "kty": "oct"
     },
     {
-      "kid": "MnqhXnH1Ry-LRZS-18h_Qw",
-      "k": "nvYXpSjUQuaok4flnwvHhg",
-      "kty": "oct"
-    },
-    {
       "kid": "N34eO5xXSkKydqDWUabMtw",
       "k": "JEVwHgNAQeyD-xuElI-Mpg",
       "kty": "oct"
@@ -7611,7 +7611,6 @@
     "LudDHM9YTCGFV7EoK9SDIA": "YoD8cjkbSLq1vEOvHH5YfQ",
     "M50bVjMiQLWDCyoIxW2qdQ": "1eRYfymjTEOMG5OqkL8SwQ",
     "MJMjTInqR-a0EMLFT7fFwg": "WHAwds1sRB-9KzNSdl-70Q",
-    "MnqhXnH1Ry-LRZS-18h_Qw": "nvYXpSjUQuaok4flnwvHhg",
     "N34eO5xXSkKydqDWUabMtw": "JEVwHgNAQeyD-xuElI-Mpg",
     "NI3ghNbER7yTGVD67yf4-Q": "NeliOim8RcewoKJFoho8og",
     "O3W768bcSjCkbI4dpJoiFg": "udnnq97aTZ2v_mevU6kNSA",
@@ -7697,6 +7696,7 @@
     "A7ptMKZqT0i0XjsiB-xnhQ": "eHg77ks9QrGU-ZC7u6GzRQ",
     "K4fzz2aeSOiw56XUmivcZQ": "R79IRGt0T2edAwJtk_QRHw",
     "Kyn_60nLToOgbeCwA-oikA": "WuODssDPQyeLG9yugHt9tg",
+    "MnqhXnH1Ry-LRZS-18h_Qw": "nvYXpSjUQuaok4flnwvHhg",
     "Tf6er1tOSJuEoHFEA8dzyw": "AHXjj-kuRmuW1g2Mg7xkXg",
     "Xk-BMN2aS_iaQb2xNCBr2A": "HSvgZ34ESeKyutbSjDwEhw",
     "Z-XTu7FsQo6Yrb2qv3qkCw": "ZX2O8J_GRBmmf_lF2uChTg",
