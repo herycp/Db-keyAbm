@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2027-01-02T10:32:23.083749+00:00",
+  "updated_at_utc": "2027-01-02T10:42:24.398485+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 4890,
+  "total_slots_indexed": 4897,
   "total_programs_indexed": 8975,
   "super_db": {
     "file": "super_db.json",
@@ -11,7 +11,7 @@
   "channels": {
     "00s-anime-1": {
       "file": "channels/00s-anime-1.json",
-      "slots": 91,
+      "slots": 92,
       "programs": 166,
       "live_vod_keys": 76,
       "unique_kids": 268
@@ -67,14 +67,14 @@
     },
     "anime-live": {
       "file": "channels/anime-live.json",
-      "slots": 129,
+      "slots": 130,
       "programs": 352,
       "live_vod_keys": 187,
       "unique_kids": 804
     },
     "anime-live2": {
       "file": "channels/anime-live2.json",
-      "slots": 49,
+      "slots": 50,
       "programs": 302,
       "live_vod_keys": 135,
       "unique_kids": 591
@@ -116,14 +116,14 @@
     },
     "asia-historical": {
       "file": "channels/asia-historical.json",
-      "slots": 147,
+      "slots": 148,
       "programs": 164,
       "live_vod_keys": 60,
       "unique_kids": 323
     },
     "asia-love-comedy": {
       "file": "channels/asia-love-comedy.json",
-      "slots": 124,
+      "slots": 125,
       "programs": 221,
       "live_vod_keys": 64,
       "unique_kids": 406
@@ -186,14 +186,14 @@
     },
     "doraemon": {
       "file": "channels/doraemon.json",
-      "slots": 31,
+      "slots": 32,
       "programs": 34,
       "live_vod_keys": 59,
       "unique_kids": 80
     },
     "drama": {
       "file": "channels/drama.json",
-      "slots": 187,
+      "slots": 188,
       "programs": 87,
       "live_vod_keys": 38,
       "unique_kids": 152
@@ -475,6 +475,7 @@
     "8coo47K5yNVFLB": "00s-anime-1",
     "8coo4QtvwD6aZM": "00s-anime-1",
     "8coo4iUH1sdRFu": "00s-anime-1",
+    "8coo4iUmu3hunX": "00s-anime-1",
     "8coo5247yiEkV5": "00s-anime-1",
     "8coo5KdxwYr5iF": "00s-anime-1",
     "8coo5dDouPTQwR": "00s-anime-1",
@@ -1373,6 +1374,7 @@
     "91N1aTRHof62gX": "anime-live",
     "91N2FG7M2w4Tkb": "anime-live",
     "9B9iHx7fA55ApP": "anime-live",
+    "9CRYAz6Ke4tfFu": "anime-live",
     "9CRYAzZwvvWzRM": "anime-live",
     "9CRYD75ysc1hTD": "anime-live",
     "9CRYD7nK7bDsvw": "anime-live",
@@ -1441,6 +1443,7 @@
     "8fwRFnvWcauUVD": "anime-live2",
     "9B9iKAD6wALzVV": "anime-live2",
     "9FgXy1jdLcMt3q": "anime-live2",
+    "9FgXyKLXLZYGUF": "anime-live2",
     "9FgXyvagkdL375": "anime-live2",
     "9HnM9JiSC9UX7M": "anime-live2",
     "9HnMAqF15xMx1u": "anime-live2",
@@ -2258,6 +2261,7 @@
     "A5Xfn2Tq6NVf99": "asia-historical",
     "A5Xfn31ENUM6YP": "asia-historical",
     "A5XfnLb5LJxRmZ": "asia-historical",
+    "A5XfnwkmFzB6Du": "asia-historical",
     "A5Xfpkhvsju9f5": "asia-historical",
     "A5Xfq4HmqaWUtF": "asia-historical",
     "A5XgRKEfWTRS5M": "asia-historical",
@@ -2323,6 +2327,7 @@
     "9B9iGkGB3shyeX": "asia-love-comedy",
     "9B9iH3b6SrFCBH": "asia-love-comedy",
     "9B9iH3r21iKJsh": "asia-love-comedy",
+    "9B9iHLtGkjzg9D": "asia-love-comedy",
     "9B9iHMAwQgrXQT": "asia-love-comedy",
     "9B9iHMRryYve6s": "asia-love-comedy",
     "9B9iHeknNXTrdd": "asia-love-comedy",
@@ -2998,6 +3003,7 @@
     "8g5Wy1qrXtnSQF": "doraemon",
     "8g5WydupK1QwHq": "doraemon",
     "9rFfDMCxsh75GT": "doraemon",
+    "9rFfEFo4MRqgdV": "doraemon",
     "9rFfFmsD8WF5qq": "doraemon",
     "9rFfFmvDDMRr1V": "doraemon",
     "9rFfFnZVwhb8eK": "doraemon",
@@ -3174,6 +3180,7 @@
     "9QBhJeMarKb3VH": "drama",
     "9QBhJeN5jVfY1u": "drama",
     "9QBhtuGysgGX6X": "drama",
+    "9QBhtuJyQNaVD1": "drama",
     "9QBhuCrpqWsrKh": "drama",
     "9QBhuWSfoMVBYs": "drama",
     "9QBhup2WmC6Wn3": "drama",
