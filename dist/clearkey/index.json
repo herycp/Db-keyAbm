@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-02T01:22:21.528338+00:00",
+  "updated_at_utc": "2027-01-02T01:32:26.442144+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 4775,
+  "total_slots_indexed": 4776,
   "total_programs_indexed": 8975,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 15222,
+    "unique_kids": 15223,
     "conflicts": 0
   },
   "channels": {
@@ -200,7 +200,7 @@
     },
     "drama-2": {
       "file": "channels/drama-2.json",
-      "slots": 213,
+      "slots": 214,
       "programs": 49,
       "live_vod_keys": 22,
       "unique_kids": 95
@@ -293,8 +293,8 @@
       "file": "channels/keirin-auto.json",
       "slots": 0,
       "programs": 1,
-      "live_vod_keys": 9,
-      "unique_kids": 13
+      "live_vod_keys": 10,
+      "unique_kids": 14
     },
     "late-night-anime": {
       "file": "channels/late-night-anime.json",
@@ -3351,6 +3351,7 @@
     "AFJf439mxZseab": "drama-2",
     "AFJf43AGqjx97D": "drama-2",
     "AFJf43Amiv2ddq": "drama-2",
+    "AFJf43BGc678AT": "drama-2",
     "AFJf4LjcvQUyom": "drama-2",
     "AFJf4Lk7oaZULP": "drama-2",
     "AFJf4eKxmRAoZZ": "drama-2",
