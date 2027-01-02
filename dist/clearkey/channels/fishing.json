@@ -1,9 +1,9 @@
 {
   "channel_id": "fishing",
-  "updated_at_utc": "2027-01-02T15:12:22.738485+00:00",
+  "updated_at_utc": "2027-01-02T15:22:20.492862+00:00",
   "total_slots": 0,
   "total_programs": 81,
-  "total_live_vod_keys": 30,
+  "total_live_vod_keys": 32,
   "total_unique_kids": 96,
   "slots": {},
   "programs": {
@@ -1081,6 +1081,11 @@
       "kty": "oct"
     },
     {
+      "kid": "hjGwqNgSTSag8B4s0-36lQ",
+      "k": "LyRF0zuWTY2roUUjDPT18A",
+      "kty": "oct"
+    },
+    {
       "kid": "koQgssHAThak7QN30AOn6g",
       "k": "PhEEtDRzQCWUJuziVHMB4Q",
       "kty": "oct"
@@ -1103,6 +1108,11 @@
     {
       "kid": "r2kWkV3NTASfvs269p-TLg",
       "k": "yrw8bRQIR4uhwN9n57bP6w",
+      "kty": "oct"
+    },
+    {
+      "kid": "sWOHRJ1zSH2mWs-v6zO5Mg",
+      "k": "MJzA1FPxQJWSu9HSzDZx7g",
       "kty": "oct"
     },
     {
@@ -1152,11 +1162,13 @@
     "e_D7J4cUQPu0t2BAassChA": "sIjSSbV2R2SSEsKRskyugA",
     "fp43SWD8QMam61KHKLkRBA": "NlmRcPmwSrK3Ui1mnvqZBw",
     "gl3ybYbzQfaE7oNdGs39iA": "Ufs2u6TwTGqaUnqldRo-xw",
+    "hjGwqNgSTSag8B4s0-36lQ": "LyRF0zuWTY2roUUjDPT18A",
     "koQgssHAThak7QN30AOn6g": "PhEEtDRzQCWUJuziVHMB4Q",
     "l6K9A_7SSDm_-8veEhf_NQ": "r2g9aGmrRgCD4uy1EyNN4A",
     "mcBmPCvjRbmNptT1-plHGg": "BUik7kJVTRK8L3UhS6hWdQ",
     "pH8sqhA2RWCGOKjfeWgKuA": "X_64KnlGSFuVOSxldOgQJA",
     "r2kWkV3NTASfvs269p-TLg": "yrw8bRQIR4uhwN9n57bP6w",
+    "sWOHRJ1zSH2mWs-v6zO5Mg": "MJzA1FPxQJWSu9HSzDZx7g",
     "uJfA0GBxTruJOMb2xanlpA": "PO7JusdGTPC-ptJvVzFUpg",
     "v_XLVa4TRaiKHqeU69HF7A": "cpNc5TS5T5a7n18J4bzArg",
     "wnRqnoQjTNi7L8bAMzBWqg": "IASNWYdATRWMJjaUdJIU3w",
@@ -1204,13 +1216,11 @@
     "QtS7EB-gRIy_ajACim8Oow": "N79TMuS4R1WGurYRFlKC3A",
     "oTNapd1wQcmrp19rGGPsIA": "UdAmZs0jTAubIThQdpB3DQ",
     "_RP9UxJPS26maVi4ti3Kmw": "iOROYWo5QBqULNPJFAP_4w",
-    "hjGwqNgSTSag8B4s0-36lQ": "LyRF0zuWTY2roUUjDPT18A",
     "TWxdzoiPSGi9UvX6UCKS5w": "rgHffaeSTAGhrkVRNJeaqw",
     "NX9nBhokRtmluO_V1d17vA": "b_m4ZxcxSmGx6Lz3876f4A",
     "6PHi92NxSY-7ZL-sWgOQng": "5bzICuFLQJiZGlyz2xXj5Q",
     "J9qaGxyfRDKFcvBjo1EZdw": "I9xUzi8eRGipX6xvT7_eSg",
     "HkaLjAJqQ-ayYYZJ6pKQSA": "3hHHmCZPTdOp0kNDBPQKEg",
-    "sWOHRJ1zSH2mWs-v6zO5Mg": "MJzA1FPxQJWSu9HSzDZx7g",
     "gjAXtMmSRmi4PWOyX8wyZA": "MQD5y7NyRZS3-zSfgffoXA",
     "pRHdJiQbTTqrwYRu9vsnuw": "bOrIiXJSRNC9YHfL9PLUIg",
     "UoBGurBLQDKpJq208Ms2VQ": "SQu_VTcPTU23oXGrBRdDRQ",
