@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-02T04:12:22.147412+00:00",
+  "updated_at_utc": "2027-01-02T04:22:32.906744+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4808,
   "total_programs_indexed": 8975,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 15329,
+    "unique_kids": 15356,
     "conflicts": 0
   },
   "channels": {
@@ -76,8 +76,8 @@
       "file": "channels/anime-live2.json",
       "slots": 48,
       "programs": 302,
-      "live_vod_keys": 120,
-      "unique_kids": 576
+      "live_vod_keys": 132,
+      "unique_kids": 588
     },
     "anime-live3": {
       "file": "channels/anime-live3.json",
@@ -111,8 +111,8 @@
       "file": "channels/asia-drama-4.json",
       "slots": 156,
       "programs": 175,
-      "live_vod_keys": 58,
-      "unique_kids": 336
+      "live_vod_keys": 61,
+      "unique_kids": 339
     },
     "asia-historical": {
       "file": "channels/asia-historical.json",
@@ -300,8 +300,8 @@
       "file": "channels/late-night-anime.json",
       "slots": 59,
       "programs": 255,
-      "live_vod_keys": 113,
-      "unique_kids": 444
+      "live_vod_keys": 125,
+      "unique_kids": 456
     },
     "lovecomedy-anime": {
       "file": "channels/lovecomedy-anime.json",
