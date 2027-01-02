@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-02T11:02:52.288630+00:00",
+  "updated_at_utc": "2027-01-02T11:12:18.392876+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4897,
   "total_programs_indexed": 8975,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 15516,
+    "unique_kids": 15522,
     "conflicts": 0
   },
   "channels": {
@@ -118,8 +118,8 @@
       "file": "channels/asia-historical.json",
       "slots": 148,
       "programs": 164,
-      "live_vod_keys": 60,
-      "unique_kids": 323
+      "live_vod_keys": 62,
+      "unique_kids": 325
     },
     "asia-love-comedy": {
       "file": "channels/asia-love-comedy.json",
@@ -167,8 +167,8 @@
       "file": "channels/chinese-drama.json",
       "slots": 165,
       "programs": 222,
-      "live_vod_keys": 74,
-      "unique_kids": 424
+      "live_vod_keys": 78,
+      "unique_kids": 428
     },
     "conan": {
       "file": "channels/conan.json",
