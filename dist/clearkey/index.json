@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-02T15:22:20.492862+00:00",
+  "updated_at_utc": "2027-01-02T15:32:19.990777+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 4967,
+  "total_slots_indexed": 4969,
   "total_programs_indexed": 10034,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 15718,
+    "unique_kids": 15735,
     "conflicts": 0
   },
   "channels": {
@@ -41,8 +41,8 @@
       "file": "channels/abema-anime-2.json",
       "slots": 45,
       "programs": 282,
-      "live_vod_keys": 96,
-      "unique_kids": 468
+      "live_vod_keys": 112,
+      "unique_kids": 484
     },
     "abema-anime-3": {
       "file": "channels/abema-anime-3.json",
@@ -60,7 +60,7 @@
     },
     "abema-special": {
       "file": "channels/abema-special.json",
-      "slots": 96,
+      "slots": 97,
       "programs": 98,
       "live_vod_keys": 32,
       "unique_kids": 162
@@ -116,7 +116,7 @@
     },
     "asia-historical": {
       "file": "channels/asia-historical.json",
-      "slots": 150,
+      "slots": 151,
       "programs": 183,
       "live_vod_keys": 46,
       "unique_kids": 329
@@ -370,8 +370,8 @@
       "file": "channels/pokemon-1.json",
       "slots": 98,
       "programs": 112,
-      "live_vod_keys": 35,
-      "unique_kids": 212
+      "live_vod_keys": 36,
+      "unique_kids": 213
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
@@ -1239,6 +1239,7 @@
     "9QBhE6QxjYFhpT": "abema-special",
     "9QBhE6jybMYwPM": "abema-special",
     "9QBhEPkTZAx7EF": "abema-special",
+    "9QBhEh9tbafX4T": "abema-special",
     "9QBhEhJHNJT1rf": "abema-special",
     "9QBhEhrkav68A3": "abema-special",
     "9QBhFJCwDxdw4j": "abema-special",
@@ -2285,6 +2286,7 @@
     "A5Xfn31ENUM6YP": "asia-historical",
     "A5XfnLb5LJxRmZ": "asia-historical",
     "A5XfnwkmFzB6Du": "asia-historical",
+    "A5XfoFLcDpnRT5": "asia-historical",
     "A5Xfpkhvsju9f5": "asia-historical",
     "A5Xfq4HmqaWUtF": "asia-historical",
     "A5XgRKEfWTRS5M": "asia-historical",
