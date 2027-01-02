@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-02T13:12:23.171497+00:00",
+  "updated_at_utc": "2027-01-02T13:22:16.952006+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4941,
   "total_programs_indexed": 8975,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 15663,
+    "unique_kids": 15698,
     "conflicts": 0
   },
   "channels": {
@@ -48,8 +48,8 @@
       "file": "channels/abema-anime-3.json",
       "slots": 82,
       "programs": 373,
-      "live_vod_keys": 82,
-      "unique_kids": 601
+      "live_vod_keys": 104,
+      "unique_kids": 623
     },
     "abema-news": {
       "file": "channels/abema-news.json",
@@ -174,8 +174,8 @@
       "file": "channels/conan.json",
       "slots": 68,
       "programs": 97,
-      "live_vod_keys": 49,
-      "unique_kids": 194
+      "live_vod_keys": 50,
+      "unique_kids": 195
     },
     "dailylife-anime": {
       "file": "channels/dailylife-anime.json",
@@ -307,8 +307,8 @@
       "file": "channels/lovecomedy-anime.json",
       "slots": 65,
       "programs": 202,
-      "live_vod_keys": 142,
-      "unique_kids": 404
+      "live_vod_keys": 154,
+      "unique_kids": 416
     },
     "mahjong": {
       "file": "channels/mahjong.json",
