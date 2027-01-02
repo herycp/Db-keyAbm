@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-02T07:32:21.782162+00:00",
+  "updated_at_utc": "2027-01-02T07:42:23.109761+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4855,
   "total_programs_indexed": 8975,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 15438,
+    "unique_kids": 15439,
     "conflicts": 0
   },
   "channels": {
@@ -293,8 +293,8 @@
       "file": "channels/keirin-auto.json",
       "slots": 0,
       "programs": 1,
-      "live_vod_keys": 10,
-      "unique_kids": 14
+      "live_vod_keys": 11,
+      "unique_kids": 15
     },
     "late-night-anime": {
       "file": "channels/late-night-anime.json",
