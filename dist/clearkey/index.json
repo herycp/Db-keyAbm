@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-02T14:12:19.170294+00:00",
+  "updated_at_utc": "2027-01-02T14:22:24.049011+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4947,
   "total_programs_indexed": 10034,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 15696,
+    "unique_kids": 15690,
     "conflicts": 0
   },
   "channels": {
@@ -62,8 +62,8 @@
       "file": "channels/abema-special.json",
       "slots": 96,
       "programs": 98,
-      "live_vod_keys": 33,
-      "unique_kids": 176
+      "live_vod_keys": 32,
+      "unique_kids": 162
     },
     "anime-live": {
       "file": "channels/anime-live.json",
@@ -132,14 +132,14 @@
       "file": "channels/asia-loveromance.json",
       "slots": 135,
       "programs": 240,
-      "live_vod_keys": 67,
+      "live_vod_keys": 66,
       "unique_kids": 408
     },
     "atashinchi": {
       "file": "channels/atashinchi.json",
       "slots": 74,
       "programs": 434,
-      "live_vod_keys": 136,
+      "live_vod_keys": 134,
       "unique_kids": 701
     },
     "boatrace": {
@@ -189,13 +189,13 @@
       "slots": 33,
       "programs": 56,
       "live_vod_keys": 50,
-      "unique_kids": 87
+      "unique_kids": 84
     },
     "drama": {
       "file": "channels/drama.json",
       "slots": 189,
       "programs": 98,
-      "live_vod_keys": 29,
+      "live_vod_keys": 28,
       "unique_kids": 152
     },
     "drama-2": {
@@ -238,7 +238,7 @@
       "slots": 4,
       "programs": 47,
       "live_vod_keys": 15,
-      "unique_kids": 58
+      "unique_kids": 60
     },
     "fishing": {
       "file": "channels/fishing.json",
@@ -251,7 +251,7 @@
       "file": "channels/hiphop.json",
       "slots": 4,
       "programs": 287,
-      "live_vod_keys": 53,
+      "live_vod_keys": 52,
       "unique_kids": 315
     },
     "isekai-anime": {
@@ -286,21 +286,21 @@
       "file": "channels/k-world.json",
       "slots": 207,
       "programs": 152,
-      "live_vod_keys": 32,
-      "unique_kids": 249
+      "live_vod_keys": 33,
+      "unique_kids": 250
     },
     "keirin-auto": {
       "file": "channels/keirin-auto.json",
       "slots": 0,
       "programs": 1,
       "live_vod_keys": 9,
-      "unique_kids": 13
+      "unique_kids": 12
     },
     "late-night-anime": {
       "file": "channels/late-night-anime.json",
       "slots": 64,
       "programs": 303,
-      "live_vod_keys": 93,
+      "live_vod_keys": 92,
       "unique_kids": 471
     },
     "lovecomedy-anime": {
@@ -399,7 +399,7 @@
       "slots": 106,
       "programs": 73,
       "live_vod_keys": 71,
-      "unique_kids": 106
+      "unique_kids": 111
     },
     "shogi": {
       "file": "channels/shogi.json",
@@ -413,7 +413,7 @@
       "slots": 63,
       "programs": 117,
       "live_vod_keys": 37,
-      "unique_kids": 147
+      "unique_kids": 148
     },
     "special-plus-2": {
       "file": "channels/special-plus-2.json",
@@ -426,8 +426,8 @@
       "file": "channels/special-plus-7.json",
       "slots": 45,
       "programs": 221,
-      "live_vod_keys": 59,
-      "unique_kids": 389
+      "live_vod_keys": 84,
+      "unique_kids": 414
     },
     "tenipuri": {
       "file": "channels/tenipuri.json",
