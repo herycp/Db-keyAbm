@@ -1,7 +1,7 @@
 {
   "channel_id": "late-night-anime",
-  "updated_at_utc": "2027-01-02T12:22:22.108422+00:00",
-  "total_slots": 62,
+  "updated_at_utc": "2027-01-02T12:32:21.818603+00:00",
+  "total_slots": 63,
   "total_programs": 255,
   "total_live_vod_keys": 128,
   "total_unique_kids": 459,
@@ -3047,6 +3047,16 @@
         {
           "kid": "zAl98WrlRYeVvzvIUjW95Q",
           "k": "ic15FOrgThKMoBjWC7LysQ",
+          "kty": "oct"
+        }
+      ]
+    },
+    "9QBhE6RwQuRCW3": {
+      "slot_id": "9QBhE6RwQuRCW3",
+      "keys": [
+        {
+          "kid": "Q_BMYcC9QmCN4wfq1sGGTg",
+          "k": "MGOxteEqTOKVZSZhKzpLrg",
           "kty": "oct"
         }
       ]
