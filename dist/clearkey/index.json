@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-02T17:12:27.218388+00:00",
+  "updated_at_utc": "2027-01-02T17:22:22.653517+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4990,
   "total_programs_indexed": 10034,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 15751,
+    "unique_kids": 15766,
     "conflicts": 0
   },
   "channels": {
@@ -104,7 +104,7 @@
       "file": "channels/asia-drama-2.json",
       "slots": 210,
       "programs": 268,
-      "live_vod_keys": 61,
+      "live_vod_keys": 62,
       "unique_kids": 462
     },
     "asia-drama-4": {
@@ -174,8 +174,8 @@
       "file": "channels/conan.json",
       "slots": 69,
       "programs": 97,
-      "live_vod_keys": 31,
-      "unique_kids": 195
+      "live_vod_keys": 44,
+      "unique_kids": 208
     },
     "dailylife-anime": {
       "file": "channels/dailylife-anime.json",
@@ -314,8 +314,8 @@
       "file": "channels/mahjong.json",
       "slots": 5,
       "programs": 165,
-      "live_vod_keys": 28,
-      "unique_kids": 187
+      "live_vod_keys": 30,
+      "unique_kids": 189
     },
     "mahjong-2": {
       "file": "channels/mahjong-2.json",
