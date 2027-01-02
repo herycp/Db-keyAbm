@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-02T09:22:24.859329+00:00",
+  "updated_at_utc": "2027-01-02T09:32:29.735265+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 4874,
+  "total_slots_indexed": 4875,
   "total_programs_indexed": 8975,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 15466,
+    "unique_kids": 15468,
     "conflicts": 0
   },
   "channels": {
@@ -97,8 +97,8 @@
       "file": "channels/asia-drama.json",
       "slots": 213,
       "programs": 205,
-      "live_vod_keys": 61,
-      "unique_kids": 362
+      "live_vod_keys": 63,
+      "unique_kids": 364
     },
     "asia-drama-2": {
       "file": "channels/asia-drama-2.json",
@@ -284,7 +284,7 @@
     },
     "k-world": {
       "file": "channels/k-world.json",
-      "slots": 203,
+      "slots": 204,
       "programs": 137,
       "live_vod_keys": 44,
       "unique_kids": 248
@@ -4175,6 +4175,7 @@
     "9xmejTvKrMQomR": "k-world",
     "9xmejkbPBEHAtX": "k-world",
     "9xmejkjnLbbMtK": "k-world",
+    "9xmejknHsxG6Ws": "k-world",
     "9xmejmGbKRrTuh": "k-world",
     "9xmejmHjmcTNfq": "k-world",
     "9xmejmTCRNPtZM": "k-world",
