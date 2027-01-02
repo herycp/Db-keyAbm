@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-02T03:42:20.736624+00:00",
+  "updated_at_utc": "2027-01-02T03:52:25.335242+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4808,
   "total_programs_indexed": 8975,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 15309,
+    "unique_kids": 15329,
     "conflicts": 0
   },
   "channels": {
@@ -13,8 +13,8 @@
       "file": "channels/00s-anime-1.json",
       "slots": 89,
       "programs": 166,
-      "live_vod_keys": 70,
-      "unique_kids": 262
+      "live_vod_keys": 76,
+      "unique_kids": 268
     },
     "80s-anime-1": {
       "file": "channels/80s-anime-1.json",
@@ -223,8 +223,8 @@
       "file": "channels/family-anime-2.json",
       "slots": 99,
       "programs": 228,
-      "live_vod_keys": 87,
-      "unique_kids": 418
+      "live_vod_keys": 99,
+      "unique_kids": 430
     },
     "family-anime-3": {
       "file": "channels/family-anime-3.json",
@@ -237,8 +237,8 @@
       "file": "channels/fighting-sports.json",
       "slots": 4,
       "programs": 45,
-      "live_vod_keys": 21,
-      "unique_kids": 58
+      "live_vod_keys": 22,
+      "unique_kids": 59
     },
     "fishing": {
       "file": "channels/fishing.json",
@@ -286,8 +286,8 @@
       "file": "channels/k-world.json",
       "slots": 201,
       "programs": 137,
-      "live_vod_keys": 40,
-      "unique_kids": 244
+      "live_vod_keys": 41,
+      "unique_kids": 245
     },
     "keirin-auto": {
       "file": "channels/keirin-auto.json",
