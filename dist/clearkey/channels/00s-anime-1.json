@@ -1,7 +1,7 @@
 {
   "channel_id": "00s-anime-1",
-  "updated_at_utc": "2027-01-02T02:22:17.232362+00:00",
-  "total_slots": 88,
+  "updated_at_utc": "2027-01-02T02:32:26.536104+00:00",
+  "total_slots": 89,
   "total_programs": 166,
   "total_live_vod_keys": 70,
   "total_unique_kids": 262,
@@ -857,6 +857,16 @@
         {
           "kid": "s70RoWUTShWnX7hyTwJq2Q",
           "k": "RJ-dCh3DTjGtMCsELKO7zQ",
+          "kty": "oct"
+        }
+      ]
+    },
+    "8coo4QtvwD6aZM": {
+      "slot_id": "8coo4QtvwD6aZM",
+      "keys": [
+        {
+          "kid": "7ASzsCsnSo6q5SLAzHEi4g",
+          "k": "D-rovkJnQ1WOWeZIepAOAA",
           "kty": "oct"
         }
       ]
