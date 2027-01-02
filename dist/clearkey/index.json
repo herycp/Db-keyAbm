@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2027-01-02T15:52:18.530614+00:00",
+  "updated_at_utc": "2027-01-02T16:02:21.451658+00:00",
   "total_channels": 62,
-  "total_slots_indexed": 4974,
+  "total_slots_indexed": 4982,
   "total_programs_indexed": 10034,
   "super_db": {
     "file": "super_db.json",
@@ -11,7 +11,7 @@
   "channels": {
     "00s-anime-1": {
       "file": "channels/00s-anime-1.json",
-      "slots": 95,
+      "slots": 96,
       "programs": 191,
       "live_vod_keys": 52,
       "unique_kids": 268
@@ -53,7 +53,7 @@
     },
     "abema-news": {
       "file": "channels/abema-news.json",
-      "slots": 155,
+      "slots": 156,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -109,7 +109,7 @@
     },
     "asia-drama-4": {
       "file": "channels/asia-drama-4.json",
-      "slots": 159,
+      "slots": 160,
       "programs": 198,
       "live_vod_keys": 48,
       "unique_kids": 347
@@ -158,7 +158,7 @@
     },
     "chibimaruko": {
       "file": "channels/chibimaruko.json",
-      "slots": 56,
+      "slots": 57,
       "programs": 142,
       "live_vod_keys": 51,
       "unique_kids": 271
@@ -200,7 +200,7 @@
     },
     "drama-2": {
       "file": "channels/drama-2.json",
-      "slots": 223,
+      "slots": 224,
       "programs": 56,
       "live_vod_keys": 17,
       "unique_kids": 96
@@ -221,7 +221,7 @@
     },
     "family-anime-2": {
       "file": "channels/family-anime-2.json",
-      "slots": 101,
+      "slots": 102,
       "programs": 264,
       "live_vod_keys": 70,
       "unique_kids": 430
@@ -340,7 +340,7 @@
     },
     "news-plus": {
       "file": "channels/news-plus.json",
-      "slots": 385,
+      "slots": 386,
       "programs": 0,
       "live_vod_keys": 1,
       "unique_kids": 1
@@ -368,7 +368,7 @@
     },
     "pokemon-1": {
       "file": "channels/pokemon-1.json",
-      "slots": 98,
+      "slots": 99,
       "programs": 112,
       "live_vod_keys": 36,
       "unique_kids": 213
@@ -534,6 +534,7 @@
     "9LviCwdLuNPuS7": "00s-anime-1",
     "9LviDYo2q3cZtT": "00s-anime-1",
     "9LviE9xikiqELo": "00s-anime-1",
+    "AFJezQEcRaDCZ5": "00s-anime-1",
     "AFJf11SnRVDqDh": "00s-anime-1",
     "AFJf2Cr2DFXh7u": "00s-anime-1",
     "AFJf37dujv2VLB": "00s-anime-1",
@@ -1068,6 +1069,7 @@
     "91MzEEgXTTBFxb": "abema-news",
     "91MzEFFsSi1tU7": "abema-news",
     "91MzEFXGCYE4zK": "abema-news",
+    "91MzEYv4Dy3tB1": "abema-news",
     "91MzEZHUGAUbUs": "abema-news",
     "91MzFT4vyHixK9": "abema-news",
     "91MzFTjfhTaWWK": "abema-news",
@@ -2067,6 +2069,7 @@
     "8xEQ2gTwkj7wZy": "asia-drama-4",
     "8xEQ2z3niZjGo9": "asia-drama-4",
     "8xEQ3HddgQLc2K": "asia-drama-4",
+    "8xEQ3bDUeEwwFV": "asia-drama-4",
     "8xEQfyWhW2GpFq": "asia-drama-4",
     "8xEQgtGEPY6owM": "asia-drama-4",
     "8xEQhV9zz16Ne3": "asia-drama-4",
@@ -2732,6 +2735,7 @@
     "B2frQc2AD5tnrT": "chibimaruko",
     "B2frRDBr8m7TJo": "chibimaruko",
     "B2frRWmh6binXy": "chibimaruko",
+    "EoYHKgiPebVPFV": "chibimaruko",
     "8cZkoVKXFn1XWf": "chinese-drama",
     "8frxyr2Bmbyc8X": "chinese-drama",
     "8fry2s1p99kufV": "chinese-drama",
@@ -3413,6 +3417,7 @@
     "AFJf11KqDMrpqV": "drama-2",
     "AFJf11LL6XwKN7": "drama-2",
     "AFJf11Lpyi1otj": "drama-2",
+    "AFJf11MKrt6JRM": "drama-2",
     "AFJf1JvfwYd97u": "drama-2",
     "AFJf1cV2FrzzmD": "drama-2",
     "AFJf1cVX935VHq": "drama-2",
@@ -3829,6 +3834,7 @@
     "8g5WwWS39YxExo": "family-anime-2",
     "8g5Wwp1t7PZaBy": "family-anime-2",
     "8g5Wx7bj5EAuR9": "family-anime-2",
+    "8g5WxRBa34nEeK": "family-anime-2",
     "8g5XcK86Npvg2s": "family-anime-2",
     "8g5XcchwLfY1G3": "family-anime-2",
     "8g5XcvHnJW9LVD": "family-anime-2",
@@ -4681,6 +4687,7 @@
     "ABqrBVnBBtip3R": "news-plus",
     "ABqrBVoQwdJjWX": "news-plus",
     "ABqrBVpQpWzYi3": "news-plus",
+    "ABqrBVpfiJe6po": "news-plus",
     "ABqrBnptZAt6RM": "news-plus",
     "ABqrBnu8HG5vUX": "news-plus",
     "ABqrBo2LxiCEhu": "news-plus",
@@ -4958,6 +4965,7 @@
     "9rFfDfVFAr9RPu": "pokemon-1",
     "9rFfFBQxsDGa4P": "pokemon-1",
     "9rFfFBSxPuaYAs": "pokemon-1",
+    "9rFfFnd9Cksh9q": "pokemon-1",
     "9rFfG69VzNwagf": "pokemon-1",
     "9rFfGPmLUurt2K": "pokemon-1",
     "9rFfGztXzih5qZ": "pokemon-1",
