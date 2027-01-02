@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-02T14:22:24.049011+00:00",
+  "updated_at_utc": "2027-01-02T14:32:18.245937+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4947,
   "total_programs_indexed": 10034,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 15690,
+    "unique_kids": 15692,
     "conflicts": 0
   },
   "channels": {
@@ -34,8 +34,8 @@
       "file": "channels/abema-anime.json",
       "slots": 150,
       "programs": 368,
-      "live_vod_keys": 86,
-      "unique_kids": 558
+      "live_vod_keys": 87,
+      "unique_kids": 559
     },
     "abema-anime-2": {
       "file": "channels/abema-anime-2.json",
@@ -370,8 +370,8 @@
       "file": "channels/pokemon-1.json",
       "slots": 98,
       "programs": 112,
-      "live_vod_keys": 33,
-      "unique_kids": 210
+      "live_vod_keys": 34,
+      "unique_kids": 211
     },
     "pokemon-2": {
       "file": "channels/pokemon-2.json",
