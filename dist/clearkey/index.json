@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-02T12:12:24.741579+00:00",
+  "updated_at_utc": "2027-01-02T12:22:22.108422+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4924,
   "total_programs_indexed": 8975,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 15580,
+    "unique_kids": 15582,
     "conflicts": 0
   },
   "channels": {
@@ -146,8 +146,8 @@
       "file": "channels/boatrace.json",
       "slots": 7,
       "programs": 21,
-      "live_vod_keys": 28,
-      "unique_kids": 52
+      "live_vod_keys": 29,
+      "unique_kids": 53
     },
     "bungosd": {
       "file": "channels/bungosd.json",
@@ -300,8 +300,8 @@
       "file": "channels/late-night-anime.json",
       "slots": 62,
       "programs": 255,
-      "live_vod_keys": 127,
-      "unique_kids": 458
+      "live_vod_keys": 128,
+      "unique_kids": 459
     },
     "lovecomedy-anime": {
       "file": "channels/lovecomedy-anime.json",
