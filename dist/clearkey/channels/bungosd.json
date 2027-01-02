@@ -1,8 +1,8 @@
 {
   "channel_id": "bungosd",
-  "updated_at_utc": "2027-01-02T13:52:21.918697+00:00",
+  "updated_at_utc": "2027-01-02T14:02:23.780413+00:00",
   "total_slots": 19,
-  "total_programs": 13,
+  "total_programs": 26,
   "total_live_vod_keys": 29,
   "total_unique_kids": 61,
   "slots": {
@@ -1400,6 +1400,149 @@
         }
       ],
       "last_slot_end": 0
+    },
+    "25-55_s4_p38": {
+      "program_id": "25-55_s4_p38",
+      "keys": [
+        {
+          "kid": "3TIbs27ARNmzyNPtUn_mpA",
+          "k": "0FYPWlRBRNiJfRgQTAVU4g",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798741800
+    },
+    "25-55_s4_p39": {
+      "program_id": "25-55_s4_p39",
+      "keys": [
+        {
+          "kid": "MAqcMUNiQuqQMYJVIl5tvw",
+          "k": "dFgyjS5iRmux9maxnTyldQ",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798741800
+    },
+    "25-55_s4_p40": {
+      "program_id": "25-55_s4_p40",
+      "keys": [
+        {
+          "kid": "SOHC-wAzTzisJQWWMWmCjg",
+          "k": "DIDZnzgJQu-pekuF3GiHeQ",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798741800
+    },
+    "25-55_s4_p41": {
+      "program_id": "25-55_s4_p41",
+      "keys": [
+        {
+          "kid": "KCAfA73YRcSxFeCKu_5o1A",
+          "k": "TTe3JEjcTGOipv6LM73gAg",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798741800
+    },
+    "25-55_s4_p42": {
+      "program_id": "25-55_s4_p42",
+      "keys": [
+        {
+          "kid": "cX2zDWfIRF69Z-ygBXCaCQ",
+          "k": "gjmEmWHST5W3ru5_A-rExg",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798741800
+    },
+    "25-55_s4_p43": {
+      "program_id": "25-55_s4_p43",
+      "keys": [
+        {
+          "kid": "Ib0SBU61TryJq_N0zP1AFQ",
+          "k": "g5VV7iuVS4mkqGPBcoVfKg",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798741800
+    },
+    "25-55_s4_p44": {
+      "program_id": "25-55_s4_p44",
+      "keys": [
+        {
+          "kid": "coFMJX6FRNyjkhr27GH0oQ",
+          "k": "3yuMTYnZQD6CF6MbddQZaw",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798741800
+    },
+    "25-55_s4_p45": {
+      "program_id": "25-55_s4_p45",
+      "keys": [
+        {
+          "kid": "FwgS2yUZSJWBOG4Gr8_uaQ",
+          "k": "PE1jWBLiQUy-4B5TM2ezDw",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798741800
+    },
+    "25-55_s4_p46": {
+      "program_id": "25-55_s4_p46",
+      "keys": [
+        {
+          "kid": "AFQPp3o-QMax1fPphLbt8g",
+          "k": "sgcF3QuaSHuZr1ZNkxg_kQ",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798741800
+    },
+    "25-55_s4_p47": {
+      "program_id": "25-55_s4_p47",
+      "keys": [
+        {
+          "kid": "zPjonyy8SQ2UKtOQkvUBGw",
+          "k": "ugt3t5IqTBqBnCtifX8lqg",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798741800
+    },
+    "25-55_s4_p48": {
+      "program_id": "25-55_s4_p48",
+      "keys": [
+        {
+          "kid": "4y6AND_cQUWbgdvKlKPZKA",
+          "k": "TgzThiT_QruSIZdKWnXHXQ",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798741800
+    },
+    "25-55_s4_p49": {
+      "program_id": "25-55_s4_p49",
+      "keys": [
+        {
+          "kid": "6UaY6owVSPqrpAUrV-vhow",
+          "k": "qo3UV-_mSHmFKkRtv0l82Q",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798741800
+    },
+    "25-55_s4_p50": {
+      "program_id": "25-55_s4_p50",
+      "keys": [
+        {
+          "kid": "qNYvRfpeSJeq7NDHE1VWMg",
+          "k": "yPmusQEjQkesJLGmJeNQcw",
+          "kty": "oct"
+        }
+      ],
+      "last_slot_end": 1798741800
     }
   },
   "live_vod_keys": [
