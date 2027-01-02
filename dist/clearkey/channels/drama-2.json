@@ -1,7 +1,7 @@
 {
   "channel_id": "drama-2",
-  "updated_at_utc": "2027-01-02T17:22:22.653517+00:00",
-  "total_slots": 224,
+  "updated_at_utc": "2027-01-02T17:32:22.480501+00:00",
+  "total_slots": 225,
   "total_programs": 56,
   "total_live_vod_keys": 17,
   "total_unique_kids": 96,
@@ -1662,6 +1662,16 @@
         {
           "kid": "CsFywVDjRyCy4BxgZ41Xbg",
           "k": "pfnItx1cQRSGIYXRodorMw",
+          "kty": "oct"
+        }
+      ]
+    },
+    "AFJf1JwApihdeX": {
+      "slot_id": "AFJf1JwApihdeX",
+      "keys": [
+        {
+          "kid": "2sTVEUmkQuiPGcEgH2AKIA",
+          "k": "QZ6DN1csTCekC1TVuubbbQ",
           "kty": "oct"
         }
       ]
