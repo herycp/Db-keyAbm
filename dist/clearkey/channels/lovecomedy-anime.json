@@ -1,7 +1,7 @@
 {
   "channel_id": "lovecomedy-anime",
-  "updated_at_utc": "2027-01-02T01:52:20.350604+00:00",
-  "total_slots": 63,
+  "updated_at_utc": "2027-01-02T02:02:21.587040+00:00",
+  "total_slots": 64,
   "total_programs": 202,
   "total_live_vod_keys": 130,
   "total_unique_kids": 392,
@@ -592,6 +592,31 @@
         {
           "kid": "y-mMjqlTS_yOYuBpsNqrkw",
           "k": "jC-w4reRRSOD1rVr9B1cvA",
+          "kty": "oct"
+        }
+      ]
+    },
+    "8conQCh84b6oXu": {
+      "slot_id": "8conQCh84b6oXu",
+      "keys": [
+        {
+          "kid": "0jsiUI-3QE6Tg8TvzbR4bQ",
+          "k": "8HOeqcreR-a_Pe1Gqiv1Gw",
+          "kty": "oct"
+        },
+        {
+          "kid": "3Rxzl4QlQmy3QCI7VUrLvg",
+          "k": "SSVz34CnTSSQXmEStphHCw",
+          "kty": "oct"
+        },
+        {
+          "kid": "Cc8MNi2GQk2v7JVMmtCkog",
+          "k": "wjjM64--RJGTUXahnpos5A",
+          "kty": "oct"
+        },
+        {
+          "kid": "_uzlyKKMQzilqvormdJeNQ",
+          "k": "KmpzxqkzTcqTIeBJbVfCcg",
           "kty": "oct"
         }
       ]
