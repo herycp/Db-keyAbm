@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-02T00:32:21.253327+00:00",
+  "updated_at_utc": "2027-01-02T00:42:31.583791+00:00",
   "total_channels": 62,
   "total_slots_indexed": 4767,
   "total_programs_indexed": 8975,
   "super_db": {
     "file": "super_db.json",
-    "unique_kids": 15155,
+    "unique_kids": 15163,
     "conflicts": 0
   },
   "channels": {
@@ -188,8 +188,8 @@
       "file": "channels/doraemon.json",
       "slots": 28,
       "programs": 34,
-      "live_vod_keys": 41,
-      "unique_kids": 62
+      "live_vod_keys": 49,
+      "unique_kids": 70
     },
     "drama": {
       "file": "channels/drama.json",
