@@ -1,9 +1,9 @@
 {
   "channel_id": "world-sports",
-  "updated_at_utc": "2027-01-02T16:42:24.001090+00:00",
+  "updated_at_utc": "2027-01-02T16:52:21.134395+00:00",
   "total_slots": 4,
   "total_programs": 71,
-  "total_live_vod_keys": 23,
+  "total_live_vod_keys": 25,
   "total_unique_kids": 79,
   "slots": {
     "8cZkqd9HEBm54b": {
@@ -987,8 +987,18 @@
       "kty": "oct"
     },
     {
+      "kid": "v1CTnRmnQOC_tQMbsDOCwg",
+      "k": "mV2qqil5SkCZ0d3ePhuR9w",
+      "kty": "oct"
+    },
+    {
       "kid": "zJRwFsHSRwiMjyCot8uBZw",
       "k": "mfrKzMKbSzaUleR3g4b18g",
+      "kty": "oct"
+    },
+    {
+      "kid": "zvTTJHwtTtG8lrWibB1Sgg",
+      "k": "yMwEy5owQJqrlEk1A0C0Qg",
       "kty": "oct"
     }
   ],
@@ -1015,10 +1025,11 @@
     "ksFcmLs1TeeyeqQ5kzKaKw": "UYUV6vQJTOiY2F0VFckziA",
     "pBTc8lWdRTmedH2JZOfPEA": "GVyn15JmQfmwSLmIBm0B2Q",
     "sB3IsAHRTOqY6GP6URprkg": "8iym9XLdQjOzH0-oY78xmA",
+    "v1CTnRmnQOC_tQMbsDOCwg": "mV2qqil5SkCZ0d3ePhuR9w",
     "zJRwFsHSRwiMjyCot8uBZw": "mfrKzMKbSzaUleR3g4b18g",
+    "zvTTJHwtTtG8lrWibB1Sgg": "yMwEy5owQJqrlEk1A0C0Qg",
     "KwXWnHa3Qg-wLqgWaNiBXQ": "XMMy60C2S86c9gwAQu3YvA",
     "KuhrGuUKQ86o_Z7hQwmc7Q": "GcAhh6UcRECKvoSDOLz7HA",
-    "v1CTnRmnQOC_tQMbsDOCwg": "mV2qqil5SkCZ0d3ePhuR9w",
     "jdT6uJDtTI-2MB2JlZJFFg": "6rA7jf7MRFOG1p1qk2R0XA",
     "Gy5tLYPLQSqP4_hBqGqmMA": "0AfwLYsQRb6pqjvjqgfz9w",
     "8iW4I-C-RBS7hAt_i11dNQ": "g03jxheuRBGhgGZwm_VQ5w",
@@ -1045,7 +1056,6 @@
     "uJSVsqbDQfi-mV-0sc8egA": "78a04G3yQWyhZTPZBrLsnQ",
     "NC5KpGaoRWOIQ779xQS2YQ": "FaVMM-_7RCG2__yjU0ZIlw",
     "AZuOeM-QQ6uHv-8DF3U3Sw": "ih6Ld1aGR0GUh-8UppEW4w",
-    "zvTTJHwtTtG8lrWibB1Sgg": "yMwEy5owQJqrlEk1A0C0Qg",
     "E6SI5wkiQ2G8j7lIo7KKkg": "untRnD3tSGeJoGjP_I54kg",
     "8yWdCj5SR0OmiJwX3wrzNw": "nrbGxW7iQaWAKGQGVEvaPA",
     "LeTTTcU_R0GkrlpcSkdVgQ": "d5rpNtMnTRmd_cFAGY8LBw",
